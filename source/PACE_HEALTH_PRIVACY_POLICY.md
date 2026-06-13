@@ -1,8 +1,8 @@
 # Pace Consumer Health Data Privacy Policy
 
 **Effective date:** May 3, 2026
-**Last updated:** May 3, 2026
-**Version:** 1.0
+**Last updated:** June 12, 2026
+**Version:** 1.1
 **Applies to:** Washington State residents and consumers whose consumer health data is collected in Washington
 
 <!--
@@ -133,19 +133,19 @@ The following named third parties receive consumer health data from Pace. We nam
 
 | Third party | What we send | Purpose |
 |---|---|---|
-| **Anthropic, PBC** (anthropic.com) | Coaching conversation text; profile and training context relevant to the question being answered; nutrition label photo bytes you submit | Anthropic's Claude model generates Pace coach responses and reads nutrition labels you photograph |
-| **xAI Corp.** (x.ai) | Food photos you submit, encoded as base64 image data | xAI's Grok Vision model identifies food items in your photos and estimates nutrition information |
+| **Anthropic, PBC** (anthropic.com) | Coaching conversation text; profile and training context relevant to the question being answered; nutrition label photo bytes you submit; food photos you submit (only as the backup food-photo processor when the primary provider is unavailable) | Anthropic's Claude model generates Pace coach responses, reads nutrition labels you photograph, and serves as the backup processor for food-photo analysis |
+| **Google LLC** (ai.google.dev) | Food photos you submit, encoded as base64 image data | Google's Gemini model identifies food items in your photos and estimates nutrition information |
 | **OpenAI, OpC** (openai.com) | Selected text snippets from your coaching conversations and stored memory summaries | OpenAI's text-embedding-3-small model converts the text into numerical vector embeddings, which Pace uses to retrieve relevant context across coaching conversations |
-| **OpenRouter, Inc.** (openrouter.ai) | Where used as a routing layer, OpenRouter receives the same request content being transmitted to the underlying provider (currently xAI for food vision) | OpenRouter routes AI requests to the disclosed provider only. For Pace's current AI features, OpenRouter routes only to the providers expressly identified in this Section. We will not route data through OpenRouter to any other provider without first updating this policy and obtaining your affirmative consent for the new disclosure (RCW 19.373.020(1)(c)) |
+| **OpenRouter, Inc.** (openrouter.ai) | Where used as a routing layer, OpenRouter receives the same request content being transmitted to the underlying provider (currently Google for food vision, with Anthropic as the backup food-photo processor) | OpenRouter routes AI requests to the disclosed provider only. For Pace's current AI features, OpenRouter routes only to the providers expressly identified in this Section. We will not route data through OpenRouter to any other provider without first updating this policy and obtaining your affirmative consent for the new disclosure (RCW 19.373.020(1)(c)) |
 
 **Feature-to-provider mapping for clarity:**
 
-- Food-photo analysis requests are sent to **xAI Corp.** Where these requests pass through **OpenRouter, Inc.**, OpenRouter acts only as the routing layer to xAI as the disclosed provider.
+- Food-photo analysis requests are sent to **Google LLC.** Where these requests pass through **OpenRouter, Inc.**, OpenRouter acts only as the routing layer to Google as the disclosed provider. If the primary provider is unavailable, food-photo analysis requests are sent to **Anthropic, PBC** as the disclosed backup processor.
 - Coach response generation, AI-generated daily briefings, and exercise log parsing requests are sent to **Anthropic, PBC**.
 - Nutrition label OCR requests are sent to **Anthropic, PBC**.
 - Embedding generation requests are sent to **OpenAI, OpC**.
 
-**About AI provider data handling.** Pace contracts with each of these providers as a processor under RCW 19.373.060 — meaning the provider may process consumer health data only as Pace instructs and only for the purposes described above. For their commercial API offerings, Anthropic, xAI, and OpenAI publicly state that they do not use customer API content to train their models by default or without explicit permission. Some providers retain request and response data for limited periods for abuse prevention, security, or legal compliance reasons under their applicable terms. Where settings are available to minimize or eliminate such retention, Pace configures them. We will continue to verify these configurations as provider terms evolve.
+**About AI provider data handling.** Pace contracts with each of these providers as a processor under RCW 19.373.060 — meaning the provider may process consumer health data only as Pace instructs and only for the purposes described above. For their commercial (paid) API offerings, Anthropic, Google, and OpenAI publicly state that they do not use customer API content to train their models by default or without explicit permission. Some providers retain request and response data for limited periods for abuse prevention, security, or legal compliance reasons under their applicable terms. Where settings are available to minimize or eliminate such retention, Pace configures them. We will continue to verify these configurations as provider terms evolve.
 
 ### 4.1.1 HealthKit-derived context transmitted to Anthropic
 

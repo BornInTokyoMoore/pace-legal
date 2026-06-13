@@ -1,8 +1,8 @@
 # Pace Privacy Policy
 
 **Effective date:** May 3, 2026
-**Last updated:** May 3, 2026
-**Version:** 1.0
+**Last updated:** June 12, 2026
+**Version:** 1.1
 **Operator:** Born in Tokyo Digital LLC, a Minnesota limited liability company
 
 ---
@@ -111,7 +111,7 @@ We share the minimum information each recipient needs to perform a specific func
 
 ### 4.1 AI service providers (covered in detail in the Consumer Health Data Privacy Policy)
 
-For consumer health data flows to Anthropic, xAI, OpenRouter, and OpenAI, our Consumer Health Data Privacy Policy at <https://usepace.fit/health-privacy> describes what we send to whom and why. The same flows are governed by this policy where they involve information that is not consumer health data, with the same disclosures and the same processor commitments.
+For consumer health data flows to Anthropic, Google, OpenRouter, and OpenAI, our Consumer Health Data Privacy Policy at <https://usepace.fit/health-privacy> describes what we send to whom and why. The same flows are governed by this policy where they involve information that is not consumer health data, with the same disclosures and the same processor commitments.
 
 ### 4.2 Infrastructure providers
 
@@ -383,7 +383,7 @@ We may update this policy. When we do:
 
 ## 14. Automated decision-making and AI processing
 
-The Pace coach is an AI feature that generates personalized wellness guidance. Pace uses Claude (Anthropic), Grok Vision (xAI), and OpenAI text-embedding-3-small to power Pace features as described in our Consumer Health Data Privacy Policy.
+The Pace coach is an AI feature that generates personalized wellness guidance. Pace uses Claude (Anthropic), Gemini (Google), and OpenAI text-embedding-3-small to power Pace features as described in our Consumer Health Data Privacy Policy.
 
 **Pace's AI does not make decisions producing legal or similarly significant effects.** Specifically, Pace's AI coach does not determine, and is not a basis for the determination of, your access to financial services, lending, housing, insurance, education enrollment, employment opportunities, healthcare services, or access to essential goods or services. Pace's coach is informational and offers general wellness guidance, not medical diagnosis, prescription, or treatment.
 

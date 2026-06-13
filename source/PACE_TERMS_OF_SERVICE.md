@@ -1,8 +1,8 @@
 # Pace Terms of Service
 
 **Effective date:** May 3, 2026
-**Last updated:** May 3, 2026
-**Version:** 1.0
+**Last updated:** June 12, 2026
+**Version:** 1.1
 **Operator:** Born in Tokyo Digital LLC, a Minnesota limited liability company
 
 ---
@@ -16,7 +16,7 @@ These Terms govern your use of the Pace app, the Pace backend services, and the 
 > **Quick summary of the key things in these Terms (the full text below is the contract):**
 >
 > - **Eligibility.** You must be at least 18 years old (or older if your jurisdiction has a higher age of legal majority).
-> - **Subscription.** Pace is a paid subscription. After a 14-day free trial, Apple will charge you $14.99 per month or $89.99 per year (depending on the plan you choose), automatically, until you cancel through your Apple subscription settings. **To avoid being charged at the end of the trial, you must cancel through Apple at least 24 hours before the trial period ends.**
+> - **Subscription.** Pace is a paid subscription. After a 3-day free trial, Apple will charge you $2.99 per week or $119.99 per year (depending on the plan you choose), automatically, until you cancel through your Apple subscription settings. **To avoid being charged at the end of the trial, you must cancel through Apple at least 24 hours before the trial period ends.**
 > - **Cancellation.** You cancel through Apple. We cannot cancel your Subscription for you. We tell you exactly how to cancel in Section 5.
 > - **AI is informational only.** Pace's AI coach and AI food features are informational. They are not medical, nutritional, fitness, legal, or financial advice. They can be wrong. You decide what to do with them.
 > - **Health is your responsibility.** Pace is not a doctor, dietitian, trainer, or therapist. Talk to a licensed professional about your health.
@@ -100,8 +100,8 @@ Use of the Services beyond initial onboarding requires a paid Subscription. Afte
 
 Subscription pricing is, for U.S. customers as of the effective date of these Terms:
 
-- **$14.99 per month**, billed monthly through Apple, with a 14-day free trial available to first-time subscribers; or
-- **$89.99 per year**, billed annually through Apple, with a 14-day free trial available to first-time subscribers.
+- **$2.99 per week**, billed weekly through Apple, with a 3-day free trial available to first-time subscribers; or
+- **$119.99 per year**, billed annually through Apple, with a 3-day free trial available to first-time subscribers.
 
 Pricing in other countries and regions may differ and is set by Apple based on Apple's pricing tiers. The exact price you will be charged in your region is displayed by Apple before you complete the in-app purchase.
 
@@ -113,17 +113,17 @@ Your purchase is also subject to the Apple Media Services Terms and Conditions, 
 
 ### 5.4 Free trial and free-to-pay conversion
 
-If you are a first-time subscriber and you select a Subscription plan that includes a free trial, you will not be charged during the 14-day trial period.
+If you are a first-time subscriber and you select a Subscription plan that includes a free trial, you will not be charged during the 3-day trial period.
 
-**At the end of the 14-day trial period, your Subscription will automatically convert to a paid Subscription, and Apple will charge you the price of the plan you selected, unless you cancel through Apple at least 24 hours before the trial period ends.** This 24-hour rule is set by Apple and applies to all Apple in-app purchase free trials.
+**At the end of the 3-day trial period, your Subscription will automatically convert to a paid Subscription, and Apple will charge you the price of the plan you selected, unless you cancel through Apple at least 24 hours before the trial period ends.** This 24-hour rule is set by Apple and applies to all Apple in-app purchase free trials.
 
 You can review the trial end date and the date you will first be charged in your Apple subscription settings.
 
 ### 5.5 Automatic renewal
 
-**Your Subscription will automatically renew at the end of each billing period at the then-current price**, charged by Apple, unless you cancel before the renewal date. **Monthly Subscriptions renew monthly. Annual Subscriptions renew annually.** To avoid being charged at the next renewal, you must cancel through Apple at least 24 hours before the renewal date.
+**Your Subscription will automatically renew at the end of each billing period at the then-current price**, charged by Apple, unless you cancel before the renewal date. **Weekly Subscriptions renew weekly. Annual Subscriptions renew annually.** To avoid being charged at the next renewal, you must cancel through Apple at least 24 hours before the renewal date.
 
-Apple sends pre-renewal notifications in accordance with Apple's standard practice. As of the effective date of these Terms, Apple's standard practice is to notify subscribers approximately 30 days before annual renewals, approximately 24 hours before trial-to-paid conversions, and (in some cases) before monthly renewals.
+Apple sends pre-renewal notifications in accordance with Apple's standard practice. As of the effective date of these Terms, Apple's standard practice is to notify subscribers approximately 30 days before annual renewals, approximately 24 hours before trial-to-paid conversions, and (in some cases) before other renewals.
 
 We may also send additional in-app or email reminders.
 
@@ -317,7 +317,7 @@ Pace provides the Services for general wellness purposes only. We do not warrant
 
 The Services depend on third-party services. As of the effective date of these Terms, our principal third-party providers include:
 
-- **AI service providers:** Anthropic PBC (Claude), xAI Corp. (Grok, accessed via OpenRouter, Inc.), OpenRouter, Inc., and OpenAI, OpC. (text embeddings)
+- **AI service providers:** Anthropic PBC (Claude), Google LLC (Gemini, accessed via OpenRouter, Inc.), OpenRouter, Inc., and OpenAI, OpC. (text embeddings)
 - **Infrastructure providers:** Supabase, Inc. (database and authentication), Render Services, Inc. (backend hosting)
 - **Subscription state aggregator:** RevenueCat, Inc.
 - **Analytics:** PostHog Inc. (anonymous usage events)
