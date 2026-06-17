@@ -1,7 +1,7 @@
 # Pace Terms of Service
 
 **Effective date:** May 3, 2026
-**Last updated:** June 12, 2026
+**Last updated:** June 17, 2026
 **Version:** 1.1
 **Operator:** Born in Tokyo Digital LLC, a Minnesota limited liability company
 
@@ -320,7 +320,7 @@ The Services depend on third-party services. As of the effective date of these T
 - **AI service providers:** Anthropic PBC (Claude), Google LLC (Gemini, accessed via OpenRouter, Inc.), OpenRouter, Inc., and OpenAI, OpC. (text embeddings)
 - **Infrastructure providers:** Supabase, Inc. (database and authentication), Render Services, Inc. (backend hosting)
 - **Subscription state aggregator:** RevenueCat, Inc.
-- **Analytics:** PostHog Inc. (anonymous usage events)
+- **Analytics:** PostHog Inc. (product-usage events, pseudonymous; tied to a random account identifier, never health data)
 - **Crash reporting:** Functional Software, Inc. d/b/a Sentry
 - **Apple, Inc.** for App Store distribution, Sign in with Apple, in-app purchase, and HealthKit
 
