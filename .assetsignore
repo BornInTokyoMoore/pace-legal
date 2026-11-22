@@ -1,0 +1,24 @@
+# Cloudflare uploads only the public site files listed below.
+# Wrangler reads this file from the assets directory (the repo root) with .gitignore syntax.
+# To publish a new file, add a "!/path" line for it. A file that is not listed is never uploaded.
+/*
+!/index.html
+!/styles.css
+!/privacy.html
+!/health-privacy.html
+!/terms.html
+!/assets/
+/assets/*
+!/assets/pace-app-icon.svg
+!/assets/apple-touch-icon.png
+!/assets/pace-share.png
+!/assets/app-store-badge.svg
+!/assets/fonts/
+/assets/fonts/*
+!/assets/fonts/Inter-latin.woff2
+!/assets/fonts/InterVariable.woff2
+!/assets/fonts/OFL.txt
+# Real app captures, when they exist: uncomment the next three lines and list each file.
+# !/assets/captures/
+# /assets/captures/*
+# !/assets/captures/score-home.webp
