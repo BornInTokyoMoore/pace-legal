@@ -73,12 +73,12 @@
 </ul>
 <p>We use these derived inferences only to provide the Services to you. We do not share them as a category of data separate from the source data — they exist as part of your coaching conversations and are stored alongside that content.</p>
 <h3 id="section-1-4">1.4 Vector embeddings</h3>
-<p>To give the coach memory across conversations, we generate <strong>vector embeddings</strong> of each message you send the coach, the memory notes the coach saves about you, and short daily summaries of your food intake that can include food names and calories. A vector embedding is a numerical representation of text that encodes meaning. Pace stores both the original text and the embedding. Embeddings are themselves linked to your account, and we treat them as consumer health data input.</p>
+<p>To give the coach memory across conversations, we generate <strong>vector embeddings</strong> of each message you send the coach, the memory notes the coach saves about you, and short summaries of your days that can include food names and calories. A vector embedding is a numerical representation of text that encodes meaning. Pace stores both the original text and the embedding. Embeddings are themselves linked to your account, and we treat them as consumer health data input.</p>
 <h3 id="section-1-5">1.5 Purposes for collection</h3>
 <p>We collect and use consumer health data for these purposes, and no others:</p>
 <ul>
 <li><strong>To operate the Services:</strong> display your nutrition, activity, and recovery information; generate personalized coach responses; identify food in photos you submit; track your progress over time; sync your data across your iOS devices.</li>
-<li><strong>To improve the Services:</strong> debug failures, evaluate AI quality, review how features are used at the aggregate level. Where we use data for service improvement, we use de-identified data (as defined in Cal. Civ. Code § 1798.140(m), the most rigorous statutory definition we are aware of) wherever doing so is reasonably possible.</li>
+<li><strong>To improve the Services:</strong> debug failures, evaluate AI quality, review how features are used at the aggregate level. Where we use data for service improvement, we use de-identified data wherever doing so is reasonably possible. By de-identified data, we mean data that does not identify you: your name, email address, account ID, and anything else that identifies you have been removed from it.</li>
 <li><strong>To communicate with you about your account:</strong> respond to your support requests, deliver transactional notifications (account creation, password reset, billing receipts when applicable).</li>
 <li><strong>To comply with law:</strong> respond to lawful regulatory or law enforcement requests and defend our legal rights.</li>
 </ul>
@@ -116,7 +116,7 @@
 <tbody>
 <tr>
 <td><strong>Anthropic, PBC</strong> (anthropic.com)</td>
-<td>Coaching conversation text; the name you entered and profile details (age, height, weight, activity level, dietary restrictions, goals, and preferences); summaries of your Apple Health data; your recent food and workout logs; the memory notes the coach has saved about you; any photo you attach to a coach message; nutrition label photo bytes you submit; food photos you submit (only as the backup for food-photo analysis: if the request to Google through OpenRouter fails, or Pace has paused OpenRouter after repeated failures, Pace sends the photo to Anthropic directly, not through OpenRouter)</td>
+<td>Coaching conversation text; the name you entered and profile details (age, height, weight, activity level, dietary restrictions, goals, and preferences); summaries of your Apple Health data; what you log in Pace; the memory notes the coach has saved about you; any photo you attach to a coach message; nutrition label photo bytes you submit; food photos you submit, which Pace sends to Anthropic directly, not through OpenRouter, only as the backup for food-photo analysis when Google is unavailable (for example, when the request through OpenRouter fails)</td>
 <td>Anthropic&rsquo;s Claude model generates Pace coach responses, including the daily briefing Pace prepares when you open the Home or Coach screen, reads nutrition labels you photograph, picks out notes for the coach to remember, and serves as the backup provider for food-photo analysis</td>
 </tr>
 <tr>
@@ -126,12 +126,12 @@
 </tr>
 <tr>
 <td><strong>OpenAI OpCo, LLC</strong> (openai.com)</td>
-<td>Each message you send the coach, the memory notes the coach saves about you, and short daily summaries of your food intake that can include food names and calories</td>
+<td>Each message you send the coach, the memory notes the coach saves about you, and short summaries of your days that can include food names and calories</td>
 <td>OpenAI&rsquo;s text-embedding-3-small model converts the text into numerical vector embeddings, which Pace uses to retrieve relevant context across coaching conversations</td>
 </tr>
 <tr>
 <td><strong>OpenRouter, Inc.</strong> (openrouter.ai)</td>
-<td>OpenRouter receives the same request content that is sent to Google: the food photos and typed meal descriptions you submit. Pace restricts these requests to Google endpoints and tells OpenRouter not to send them to any other provider. If a request fails, Pace sends a food photo (not a typed description) to Anthropic directly, not through OpenRouter</td>
+<td>OpenRouter receives the same request content that is sent to Google: the food photos and typed meal descriptions you submit. Pace restricts these requests to Google endpoints and tells OpenRouter not to send them to any other provider. When Google is unavailable (for example, when the request through OpenRouter fails), Pace sends a food photo (not a typed description) to Anthropic directly, not through OpenRouter</td>
 <td>OpenRouter routes AI requests to the disclosed provider only. For Pace&rsquo;s current AI features, OpenRouter routes only to the providers expressly identified in this Section. We will not route data through OpenRouter to any other provider without first updating this policy and obtaining your affirmative consent for the new disclosure (RCW 19.373.020(1)(c))</td>
 </tr>
 </tbody>
@@ -139,12 +139,12 @@
 </div>
 <p><strong>Feature-to-provider mapping for clarity:</strong></p>
 <ul>
-<li>Food-photo analysis requests and typed meal description requests are sent to <strong>Google LLC</strong> through <strong>OpenRouter, Inc.</strong>, which acts only as the routing layer to Google. If the request to OpenRouter fails, or Pace has paused OpenRouter after repeated failures, the food photo (not a typed description) is sent directly to <strong>Anthropic, PBC</strong> as the disclosed backup provider. Typed meal descriptions have no backup provider.</li>
+<li>Food-photo analysis requests and typed meal description requests are sent to <strong>Google LLC</strong> through <strong>OpenRouter, Inc.</strong>, which acts only as the routing layer to Google. When Google is unavailable (for example, when the request through OpenRouter fails), the food photo (not a typed description) is sent directly to <strong>Anthropic, PBC</strong> as the disclosed backup provider. Typed meal descriptions have no backup provider.</li>
 <li>Coach response generation, the coach briefing that Pace requests when you open the Home or Coach screen, exercise log parsing, and the background jobs that run after your coach messages to pick out and summarize notes for the coach to remember are sent to <strong>Anthropic, PBC</strong>.</li>
 <li>Nutrition label OCR requests are sent to <strong>Anthropic, PBC</strong>.</li>
 <li>Embedding generation requests are sent to <strong>OpenAI OpCo, LLC</strong>, the company named as the contracting party in OpenAI&rsquo;s published services agreement.</li>
 </ul>
-<p><strong>About AI provider data handling.</strong> Pace sends consumer health data to these providers to provide the features described in this policy. Anthropic and OpenAI each publish data processing terms that apply to customers of their commercial API services and limit how each may use the content it receives. Under their business terms and the settings Pace has chosen, these providers do not use your data to train their AI models. Pace reaches Google only through OpenRouter and is not Google&rsquo;s direct API customer. Some providers retain request and response data for limited periods for abuse prevention, security, or legal compliance reasons under their applicable terms. Food photo and typed meal description requests go to Google through OpenRouter. Google and OpenRouter may keep these requests for a limited time to detect and investigate abuse, and for longer if their safety systems flag the content. They do not use them to train AI models. Pace does not store your food photos. OpenRouter states that flagged prompts can be kept for up to 90 days. The Pace app keeps a copy of the food photos you log on your phone for up to 30 days. Anthropic keeps API requests for 30 days by default. OpenAI keeps requests for a limited period under its own terms, and both may keep content that their safety systems flag for longer. Pace does not send these providers an account identifier or email address, but the coach prompt includes the name you entered and profile details. Deleting your Pace account does not delete the providers&rsquo; copies. Those copies expire under the providers&rsquo; own retention periods. We will review this description as provider terms change.</p>
+<p><strong>About AI provider data handling.</strong> Pace sends consumer health data to these providers to provide the features described in this policy. Anthropic and OpenAI each publish data processing terms that apply to customers of their commercial API services and limit how each may use the content it receives. Under their business terms and the settings Pace has chosen, these providers do not use your data to train their AI models. Pace reaches Google only through OpenRouter and is not Google&rsquo;s direct API customer. Some providers retain request and response data for limited periods for abuse prevention, security, or legal compliance reasons under their applicable terms, and for longer if their safety systems flag the content. Food photo and typed meal description requests go to Google through OpenRouter. Google and OpenRouter may keep these requests for a limited time to detect and investigate abuse, and for longer if their safety systems flag the content. They do not use them to train AI models. Pace does not store your food photos. OpenRouter states that flagged prompts can be kept for up to 90 days. The Pace app keeps a copy of the food photos you log on your phone for up to 30 days. Anthropic keeps API requests for 30 days by default. OpenAI keeps requests for a limited period under its own terms, and both may keep content that their safety systems flag for longer. Pace does not send these providers an account identifier or email address, but the coach prompt includes the name you entered and profile details. Deleting your Pace account does not delete the providers&rsquo; copies. Those copies expire under the providers&rsquo; own retention periods. We will review this description as provider terms change.</p>
 <h3 id="section-4-1-1">4.1.1 HealthKit-derived context transmitted to Anthropic</h3>
 <p>When you authorize Pace to read HealthKit data through iOS, Pace transmits to Anthropic, PBC processed contextual summaries derived from your HealthKit data. Examples are recent sleep summaries (typical hours of sleep for the past several days), recent activity summaries (steps and active calories trends), recent recovery markers (resting heart rate range, HRV range), and similar daily summaries. <strong>We do not transmit raw, full-history HealthKit exports.</strong> Pace sends summaries of your Apple Health data to Anthropic when you message the coach and when you open the Home or Coach screen and Pace prepares a briefing. After you message the coach, Pace&rsquo;s servers also process that conversation to save notes and summaries. Pace does not send Apple Health data to an AI provider while the app is closed.</p>
 <p><strong>What we never do with HealthKit data.</strong> We never use HealthKit data — including any HealthKit-derived context transmitted to Anthropic — for: advertising, marketing, profiling for any purpose unrelated to providing the Services to you, training AI models (ours or third parties&rsquo;), sale, sharing for cross-context behavioral advertising, or any purpose other than the AI processing described in this Section 4.1. We do not transmit HealthKit data to any third party other than the AI providers and infrastructure providers identified in Sections 4.1 and 4.2.</p>
@@ -255,7 +255,7 @@
 <h2 id="section-6">6. Security of consumer health data</h2>
 <p>Under RCW 19.373.050, we maintain administrative, technical, and physical data security practices that are appropriate to the volume and nature of the consumer health data we process. These practices currently include:</p>
 <ul>
-<li>TLS encryption for all data in transit between the Pace app, the Pace backend, and our processors</li>
+<li>TLS encryption for all data in transit between the Pace app, the Pace backend, and our service providers</li>
 <li>Encryption at rest in our Supabase database</li>
 <li>PostgreSQL row-level security policies that limit consumer health data access to your account and authorized Pace systems</li>
 <li>Sign in with Apple as the authentication mechanism — Pace never sees or stores your Apple ID password</li>
@@ -278,7 +278,7 @@ ATTN: Privacy / Consumer Health Data
 Minnetrista, MN 55331</p>
 <p>To file a complaint with the State of Washington, contact the Washington Attorney General&rsquo;s Office at <strong>www.atg.wa.gov/file-complaint</strong>.</p>
 <hr>
-<p><em>Born in Tokyo Digital LLC, EIN 42-2068679. D-U-N-S 145W007149.</em></p>
+<p><em>Born in Tokyo Digital LLC. D-U-N-S 145007149.</em></p>
   </main>
   <footer class="site-footer">
     <p><a href="https://usepace.fit">usepace.fit</a></p>
