@@ -26,7 +26,7 @@ These Terms govern your use of the Pace app, the Pace backend services, and the 
 
 ## 1. Acceptance of these Terms
 
-You accept these Terms when you take any of the following affirmative actions: (a) tap the agreement control on the Pace consent screen during onboarding; or (b) start a paid Subscription or free trial of Pace through Apple's in-app purchase system after these Terms have been presented to you with a link from the paywall. Each of those actions is a clear and affirmative act of agreement.
+You accept these Terms when you take any of the following affirmative actions: (a) continue past a sign-in screen in the Pace app that states you agree to these Terms; or (b) start a paid Subscription or free trial of Pace through Apple's in-app purchase system after these Terms have been presented to you with a link from the paywall. Each of those actions is a clear and affirmative act of agreement.
 
 If you do not agree to these Terms, do not use the Services and delete the Pace app from your device.
 
