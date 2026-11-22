@@ -78,7 +78,7 @@ def render_markdown(source: str) -> str:
         },
         output_format="html5",
     )
-    return TABLE_RE.sub(r'<div class="table-wrapper">\n\1\n</div>', rendered)
+    return TABLE_RE.sub(r'<div class="table-wrapper" tabindex="0" role="region" aria-label="Scrollable table">\n\1\n</div>', rendered)
 
 
 def apply_template(
@@ -95,10 +95,10 @@ def apply_template(
         "{{description}}": html.escape(description, quote=True),
         "{{canonical_url}}": html.escape(canonical_url, quote=True),
         "{{content}}": content,
-        "{{home_active}}": ' class="active"' if nav == "home" else "",
-        "{{privacy_active}}": ' class="active"' if nav == "privacy" else "",
-        "{{health_active}}": ' class="active"' if nav == "health" else "",
-        "{{terms_active}}": ' class="active"' if nav == "terms" else "",
+        "{{home_active}}": ' class="active" aria-current="page"' if nav == "home" else "",
+        "{{privacy_active}}": ' class="active" aria-current="page"' if nav == "privacy" else "",
+        "{{health_active}}": ' class="active" aria-current="page"' if nav == "health" else "",
+        "{{terms_active}}": ' class="active" aria-current="page"' if nav == "terms" else "",
     }
     page = template
     for placeholder, value in replacements.items():
