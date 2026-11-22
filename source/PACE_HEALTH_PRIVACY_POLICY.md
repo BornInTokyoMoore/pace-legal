@@ -2,7 +2,7 @@
 
 **Effective date:** May 3, 2026
 **Last updated:** June 12, 2026
-**Version:** 1.1
+**Version:** 1.2
 **Applies to:** Washington State residents and consumers whose consumer health data is collected in Washington
 
 <!--
@@ -47,8 +47,8 @@ We collect the following categories of consumer health data when you provide the
 - **Body measurements:** age (in whole years; we do not collect your date of birth), weight, height, biological sex
 - **Activity self-assessment:** activity level (sedentary, light, moderate, active, or very active), daily step goal preference, daily sleep target preference
 - **Fitness goals:** lose fat, gain muscle, maintain, or improve energy
-- **Dietary information:** dietary preferences and restrictions (free text and tag-based), food allergies, food log entries (food name, portion size, time of meal, meal type), food photos you submit, photographs of nutrition labels you submit, scanned barcodes you submit, free-text food searches
-- **Coaching conversation content:** any health-related information you share with the Pace coach, including symptoms, sensations, training context, recovery state, dietary patterns, or related observations
+- **Dietary information:** dietary preferences and restrictions (free text and tag-based), food allergies, food log entries (food name, portion size, time of meal, meal type), food photos you submit, meals you describe in words, photographs of nutrition labels you submit, scanned barcodes you submit, free-text food searches
+- **Coaching conversation content:** any health-related information you share with the Pace coach, including symptoms, sensations, training context, recovery state, dietary patterns, or related observations, and any photo you attach to a coach message
 - **Exercise records:** workouts you log through the coach, including exercise name, sets, reps, weight, weight unit, RPE (rating of perceived exertion), duration, distance, and any notes you add
 - **Calculated targets derived from your inputs:** daily macro targets (calories, protein, carbohydrates, fat) computed from your profile
 
@@ -58,20 +58,22 @@ When you authorize Pace to read Apple HealthKit data through iOS, we may receive
 
 - Step count
 - Active energy burned
+- Resting energy burned
 - Heart rate (current and daily averages)
 - Heart rate variability (HRV SDNN)
 - Resting heart rate
-- Sleep stages (asleep, awake, REM, deep, core, in bed) and sleep duration
+- Sleep duration (total hours of sleep for each night). The Pace app also reads your sleep stages on your phone to show them to you. Pace does not store sleep stages on its servers and does not send them to any third party.
 - Body weight history
-- Workouts (workout type, start time, end time, duration, calories, distance, source app or device, and route GPS only if you separately permit it)
-- Cardio fitness (VO2 max)
+- Workouts (workout type, start time, end time, duration, calories, distance, heart rate, source app or device, and the workout route, which Pace reads only if you separately permit it, uses on your phone to draw a map, and does not send to its servers)
 - Cardio recovery (heart rate recovery measured one minute after exercise)
+
+Pace sends daily summaries and workout summaries to its servers, not raw readings or workout routes, and keeps sleep as hours only.
 
 You control which HealthKit data types are shared with Pace through iOS Settings → Privacy & Security → Health. You can change or revoke your HealthKit permissions at any time.
 
 ### 1.3 Information we derive or infer
 
-Under RCW 19.373.010(8)(b)(viii), consumer health data includes information we derive or extrapolate from non-health data when we use that information to identify your health status. The Pace coach generates the following derived or inferred consumer health data:
+Under RCW 19.373.010(8)(b)(xiii), consumer health data includes information we derive or extrapolate from non-health data when we use that information to identify your health status. The Pace coach generates the following derived or inferred consumer health data:
 
 - **Recovery state estimates** synthesized from sleep, HRV, and resting heart rate
 - **Training-load assessments** synthesized from workout volume and recovery markers
@@ -82,7 +84,7 @@ We use these derived inferences only to provide the Services to you. We do not s
 
 ### 1.4 Vector embeddings
 
-To give the coach memory across conversations, we generate **vector embeddings** of your coaching messages and stored memory summaries. A vector embedding is a numerical representation of text that encodes meaning. Pace stores both the original text and the embedding. Embeddings are themselves linked to your account, and we treat them as consumer health data input.
+To give the coach memory across conversations, we generate **vector embeddings** of each message you send the coach, the memory notes the coach saves about you, and short daily summaries of your food intake that can include food names and calories. A vector embedding is a numerical representation of text that encodes meaning. Pace stores both the original text and the embedding. Embeddings are themselves linked to your account, and we treat them as consumer health data input.
 
 ### 1.5 Purposes for collection
 
@@ -95,9 +97,9 @@ We collect and use consumer health data for these purposes, and no others:
 
 We do not use consumer health data for advertising, marketing, profiling for purposes unrelated to the Services, or any other purpose not listed above.
 
-### 1.6 What we do not collect
+### 1.6 What we do not ask for
 
-For clarity, we do not collect: precise geolocation data outside what HealthKit provides for workouts you've authorized, browsing or search history outside the app, contacts, biometric identifiers (such as fingerprints or face scans) under RCW 19.375, genetic data, gender-affirming care information, reproductive or sexual health information, mental health diagnoses, medications, or any other category of consumer health data not listed in Sections 1.1, 1.2, 1.3, or 1.4.
+For clarity, Pace does not ask for or look for: precise geolocation data outside what HealthKit provides for workouts you've authorized, browsing or search history outside the app, contacts, biometric identifiers (such as fingerprints or face scans) under RCW 19.375, genetic data, gender-affirming care information, reproductive or sexual health information, mental health diagnoses, or medications. You decide what you type into the coach or into a meal description. If you type information in one of these categories, Pace stores it with that message and sends it to the AI providers in Section 4 as part of your request. Pace tells the coach's memory feature not to save diagnoses, mental health information, medications, reproductive health information, or gender-affirming care details as memory notes, but that is an instruction to an AI model and not a technical block.
 
 ---
 
@@ -115,9 +117,9 @@ We do not purchase consumer health data from data brokers, receive consumer heal
 
 ## 3. Categories of consumer health data we share
 
-We share the categories of consumer health data described in Section 1 with the third parties identified in Section 4, for the purposes identified in Section 4. We share the minimum each provider needs to perform its specific function.
+We share the categories of consumer health data described in Section 1 with the third parties identified in Section 4, for the purposes identified in Section 4. We share with each provider the information described in Section 4 so that it can perform its specific function.
 
-**We do not sell consumer health data.** Under RCW 19.373.030(2), the sale of consumer health data requires separate, written authorization from the consumer that is "separate and distinct from the consent obtained to collect or share." We have never sold consumer health data, and we have no business reason to. If we ever change that, we will obtain the separate written authorization the statute requires.
+**We do not sell consumer health data.** Under RCW 19.373.070, the sale of consumer health data requires separate, written authorization from the consumer that is "separate and distinct from the consent obtained to collect or share." We have never sold consumer health data, and we have no business reason to. If we ever change that, we will obtain the separate written authorization the statute requires.
 
 **We do not share consumer health data with advertising networks.** We do not run advertising in the Pace app. We do not use consumer health data for cross-context behavioral advertising under any state's framework.
 
@@ -129,41 +131,48 @@ We share the categories of consumer health data described in Section 1 with the 
 
 The following named third parties receive consumer health data from Pace. We name each one explicitly because RCW 19.373.020(1)(a)(iv) requires "a list of the categories of third parties **and specific affiliates** with whom" we share — and because vague disclosure language is the disclosure failure plaintiffs' lawyers attack.
 
-### 4.1 AI service providers (processors)
+### 4.1 AI service providers
 
 | Third party | What we send | Purpose |
 |---|---|---|
-| **Anthropic, PBC** (anthropic.com) | Coaching conversation text; profile and training context relevant to the question being answered; nutrition label photo bytes you submit; food photos you submit (only as the backup food-photo processor when the primary provider is unavailable) | Anthropic's Claude model generates Pace coach responses, reads nutrition labels you photograph, and serves as the backup processor for food-photo analysis |
-| **Google LLC** (ai.google.dev) | Food photos you submit, encoded as base64 image data | Google's Gemini model identifies food items in your photos and estimates nutrition information |
-| **OpenAI, OpC** (openai.com) | Selected text snippets from your coaching conversations and stored memory summaries | OpenAI's text-embedding-3-small model converts the text into numerical vector embeddings, which Pace uses to retrieve relevant context across coaching conversations |
-| **OpenRouter, Inc.** (openrouter.ai) | Where used as a routing layer, OpenRouter receives the same request content being transmitted to the underlying provider (currently Google for food vision, with Anthropic as the backup food-photo processor) | OpenRouter routes AI requests to the disclosed provider only. For Pace's current AI features, OpenRouter routes only to the providers expressly identified in this Section. We will not route data through OpenRouter to any other provider without first updating this policy and obtaining your affirmative consent for the new disclosure (RCW 19.373.020(1)(c)) |
+| **Anthropic, PBC** (anthropic.com) | Coaching conversation text; the name you entered and profile details (age, height, weight, activity level, dietary restrictions, goals, and preferences); summaries of your Apple Health data; your recent food and workout logs; the memory notes the coach has saved about you; any photo you attach to a coach message; nutrition label photo bytes you submit; food photos you submit (only as the backup for food-photo analysis: if the request to Google through OpenRouter fails, or Pace has paused OpenRouter after repeated failures, Pace sends the photo to Anthropic directly, not through OpenRouter) | Anthropic's Claude model generates Pace coach responses, including the daily briefing Pace prepares when you open the Home or Coach screen, reads nutrition labels you photograph, picks out notes for the coach to remember, and serves as the backup provider for food-photo analysis |
+| **Google LLC** (Gemini model, reached through OpenRouter) | Food photos you submit, encoded as base64 image data, and meal descriptions you type (up to 300 characters); it receives no other information from your account | Google's Gemini model identifies food items in your photos and typed meal descriptions and estimates nutrition information. What Google and OpenRouter may keep is described under "About AI provider data handling" below |
+| **OpenAI OpCo, LLC** (openai.com) | Each message you send the coach, the memory notes the coach saves about you, and short daily summaries of your food intake that can include food names and calories | OpenAI's text-embedding-3-small model converts the text into numerical vector embeddings, which Pace uses to retrieve relevant context across coaching conversations |
+| **OpenRouter, Inc.** (openrouter.ai) | OpenRouter receives the same request content that is sent to Google: the food photos and typed meal descriptions you submit. Pace restricts these requests to Google endpoints and tells OpenRouter not to send them to any other provider. If a request fails, Pace sends a food photo (not a typed description) to Anthropic directly, not through OpenRouter | OpenRouter routes AI requests to the disclosed provider only. For Pace's current AI features, OpenRouter routes only to the providers expressly identified in this Section. We will not route data through OpenRouter to any other provider without first updating this policy and obtaining your affirmative consent for the new disclosure (RCW 19.373.020(1)(c)) |
 
 **Feature-to-provider mapping for clarity:**
 
-- Food-photo analysis requests are sent to **Google LLC.** Where these requests pass through **OpenRouter, Inc.**, OpenRouter acts only as the routing layer to Google as the disclosed provider. If the primary provider is unavailable, food-photo analysis requests are sent to **Anthropic, PBC** as the disclosed backup processor.
-- Coach response generation, AI-generated daily briefings, and exercise log parsing requests are sent to **Anthropic, PBC**.
+- Food-photo analysis requests and typed meal description requests are sent to **Google LLC** through **OpenRouter, Inc.**, which acts only as the routing layer to Google. If the request to OpenRouter fails, or Pace has paused OpenRouter after repeated failures, the food photo (not a typed description) is sent directly to **Anthropic, PBC** as the disclosed backup provider. Typed meal descriptions have no backup provider.
+- Coach response generation, the coach briefing that Pace requests when you open the Home or Coach screen, exercise log parsing, and the background jobs that run after your coach messages to pick out and summarize notes for the coach to remember are sent to **Anthropic, PBC**.
 - Nutrition label OCR requests are sent to **Anthropic, PBC**.
-- Embedding generation requests are sent to **OpenAI, OpC**.
+- Embedding generation requests are sent to **OpenAI OpCo, LLC**, the company named as the contracting party in OpenAI's published services agreement.
 
-**About AI provider data handling.** Pace contracts with each of these providers as a processor under RCW 19.373.060 — meaning the provider may process consumer health data only as Pace instructs and only for the purposes described above. For their commercial (paid) API offerings, Anthropic, Google, and OpenAI publicly state that they do not use customer API content to train their models by default or without explicit permission. Some providers retain request and response data for limited periods for abuse prevention, security, or legal compliance reasons under their applicable terms. Where settings are available to minimize or eliminate such retention, Pace configures them. We will continue to verify these configurations as provider terms evolve.
+**About AI provider data handling.** Pace sends consumer health data to these providers to provide the features described in this policy. Anthropic and OpenAI each publish data processing terms that apply to customers of their commercial API services and limit how each may use the content it receives. Under their business terms and the settings Pace has chosen, these providers do not use your data to train their AI models. Pace reaches Google only through OpenRouter and is not Google's direct API customer. Some providers retain request and response data for limited periods for abuse prevention, security, or legal compliance reasons under their applicable terms. Food photo and typed meal description requests go to Google through OpenRouter. Google and OpenRouter may keep these requests for a limited time to detect and investigate abuse, and for longer if their safety systems flag the content. They do not use them to train AI models. Pace does not store your food photos. OpenRouter states that flagged prompts can be kept for up to 90 days. The Pace app keeps a copy of the food photos you log on your phone for up to 30 days. Anthropic keeps API requests for 30 days by default. OpenAI keeps requests for a limited period under its own terms, and both may keep content that their safety systems flag for longer. Pace does not send these providers an account identifier or email address, but the coach prompt includes the name you entered and profile details. Deleting your Pace account does not delete the providers' copies. Those copies expire under the providers' own retention periods. We will review this description as provider terms change.
 
 ### 4.1.1 HealthKit-derived context transmitted to Anthropic
 
-When you authorize Pace to read HealthKit data through iOS and you interact with the Pace coach, Pace transmits to Anthropic, PBC processed contextual summaries derived from your HealthKit data — for example, recent sleep summaries (typical hours and stage breakdown for the past several days), recent activity summaries (steps and active calories trends), recent recovery markers (resting heart rate range, HRV range), and similar context relevant to the question you have asked the coach. **We do not transmit raw, full-history HealthKit exports.** Transmission occurs in response to your active interaction with the coach; Pace does not transmit HealthKit-derived context to Anthropic passively or in the background.
+When you authorize Pace to read HealthKit data through iOS, Pace transmits to Anthropic, PBC processed contextual summaries derived from your HealthKit data. Examples are recent sleep summaries (typical hours of sleep for the past several days), recent activity summaries (steps and active calories trends), recent recovery markers (resting heart rate range, HRV range), and similar daily summaries. **We do not transmit raw, full-history HealthKit exports.** Pace sends summaries of your Apple Health data to Anthropic when you message the coach and when you open the Home or Coach screen and Pace prepares a briefing. After you message the coach, Pace's servers also process that conversation to save notes and summaries. Pace does not send Apple Health data to an AI provider while the app is closed.
 
-**What we never do with HealthKit data.** We never use HealthKit data — including any HealthKit-derived context transmitted to Anthropic — for: advertising, marketing, profiling for any purpose unrelated to providing the Services to you, training AI models (ours or third parties'), sale, sharing for cross-context behavioral advertising, or any purpose other than the AI processing described in this Section 4.1. We do not transmit HealthKit data to any third party other than the AI processors and infrastructure providers identified in Sections 4.1 and 4.2.
+**What we never do with HealthKit data.** We never use HealthKit data — including any HealthKit-derived context transmitted to Anthropic — for: advertising, marketing, profiling for any purpose unrelated to providing the Services to you, training AI models (ours or third parties'), sale, sharing for cross-context behavioral advertising, or any purpose other than the AI processing described in this Section 4.1. We do not transmit HealthKit data to any third party other than the AI providers and infrastructure providers identified in Sections 4.1 and 4.2.
 
-**Compliance with Apple's HealthKit terms.** Apple's App Review Guideline 5.1.3 permits the use of HealthKit data to "[improve] health, medical, and fitness management." Pace's transmission of HealthKit-derived context to Anthropic is for exactly that purpose: enabling the Pace coach to provide you with personalized, informed coaching responses about your training, recovery, and nutrition. Anthropic operates as Pace's processor under a written agreement under RCW 19.373.060. Anthropic's commercial API terms state that customer API content is not used to train Anthropic's models by default; Pace does not opt in to model training.
+**Use of HealthKit data.** Pace uses HealthKit data to provide the features described in this policy. Pace's transmission of HealthKit-derived context to Anthropic is for exactly that purpose: enabling the Pace coach to provide you with personalized, informed coaching responses about your training, recovery, and nutrition. Anthropic's Commercial Terms of Service, which govern use of its API, incorporate its data processing addendum. Anthropic's commercial API terms state that customer API content is not used to train Anthropic's models by default; Pace does not opt in to model training.
 
-**Affirmative consent.** Your acceptance of Pace's consent screen during onboarding — including the AI-sharing acknowledgment — is your affirmative consent under RCW 19.373.030 to Pace's transmission of HealthKit-derived context to the AI providers identified in this Section. You may revoke specific HealthKit permissions at any time in iOS Settings → Privacy & Security → Health, and you may withdraw your consent at any time as described in Section 5.3.
+**Affirmative consent.** Pace's consent screen during onboarding asks for two separate permissions, and it also offers the optional "Help improve Pace" setting described in Section 4.2. By tapping Agree & Continue, you confirm you are 18 or older and you give your explicit permission for Pace to collect and process the consumer health data described in this policy so Pace can coach you. By turning on the separate permission to share with AI providers, you give your explicit permission for Pace to share this data with Anthropic, Google (through OpenRouter), and OpenAI for the purposes described in this Section. This permission is separate from your permission for Pace to collect your data. The consent screen comes after the onboarding questions, the subscription step, Sign in with Apple (which gives Pace the name and email Apple provides), and the Apple Health permission prompt. Pace reads no Apple Health data and sends nothing to an AI provider before you give both permissions. You may revoke specific HealthKit permissions at any time in iOS Settings → Privacy & Security → Health, and you may withdraw your consent at any time as described in Section 5.3.
 
-### 4.2 Infrastructure providers (processors)
+### 4.2 Infrastructure providers
+
+Pace uses infrastructure providers (a database, app hosting, subscription billing, and error reporting) under their business terms to operate the app. Pace's servers send technical error reports, with names, email addresses, account IDs, and message text removed, to Sentry for every account, so Pace can find and fix faults.
 
 | Third party | What is shared | Purpose |
 |---|---|---|
-| **Supabase, Inc.** (supabase.com) | All persistent consumer health data: user profiles, food logs, exercise logs, coaching messages, embeddings, HealthKit snapshots, consent records | Database hosting on US-located PostgreSQL, authentication, file storage, with Postgres row-level security limiting data access to you and authorized Pace systems |
-| **Render Services, Inc.** (render.com) | Consumer health data may transit through Pace's backend during request processing; Render does not store consumer health data persistently | Backend application hosting |
-| **Apple, Inc.** | Sign in with Apple authentication tokens, HealthKit permission scopes, App Store in-app purchase transaction identifiers (no consumer health data is shared with Apple beyond the HealthKit permission boundary, which Apple controls on-device) | Authentication, on-device HealthKit access, subscription billing |
+| **Supabase, Inc.** (supabase.com) | All persistent consumer health data: user profiles, food logs, exercise logs, coaching messages, embeddings, HealthKit snapshots, consent records | Database hosting on US-located PostgreSQL, authentication, with Postgres row-level security limiting data access to you and authorized Pace systems |
+| **Render Services, Inc.** (render.com) | Consumer health data may transit through Pace's backend during request processing, and through Cloudflare, which provides the network edge for Render; Render does not store consumer health data in a database. Render's server logs may hold request details, such as food search terms you type, and your account identifier in some error lines, for as long as Render's own log retention allows | Backend application hosting |
+| **Apple, Inc.** | Sign in with Apple authentication tokens, HealthKit permission scopes, App Store in-app purchase transaction identifiers (no consumer health data is shared with Apple beyond the HealthKit permission boundary, which Apple controls on-device, except that when the app draws a map of a workout route, Apple's map service on your phone may load map imagery for the area of that route) | Authentication, on-device HealthKit access, subscription billing |
+| **RevenueCat, Inc.** (revenuecat.com) | Your Pace account ID and your subscription transactions (no health data) | Subscription management |
+| **Functional Software, Inc. (Sentry)** (sentry.io) | Technical error reports from Pace's servers for every account, as described above; technical crash and error details from the app only if you turn on "Help improve Pace", as described below | Finding and fixing errors |
+| **PostHog, Inc.** (posthog.com) | Only if you turn on "Help improve Pace": which screens and features you use, tied to your Pace account ID, not your name or email | Product improvement |
+
+**"Help improve Pace" (optional).** This setting is off by default, and Pace works fully whether or not you turn it on. With it on, PostHog receives which screens and features you use, tied to your Pace account ID, not your name or email, and Sentry receives technical crash and error details from the app, with no name, email address, or account ID, but with a number that identifies this installation of the app. Pace does not send the contents of your health or food logs to PostHog or Sentry, and this data is never used for advertising. You can turn this on or off anytime in Settings > Privacy.
 
 ### 4.3 Specific affiliates
 
@@ -171,7 +180,7 @@ Pace is operated by Born in Tokyo Digital LLC. Born in Tokyo Digital LLC has no 
 
 ### 4.4 Other recipients
 
-- **With your specific consent** (separate from the consent obtained at sign-up), we may share consumer health data with another service you affirmatively authorize.
+- **With your specific consent** (separate from the permissions you give on Pace's consent screen during onboarding), we may share consumer health data with another service you affirmatively authorize.
 - **Legal compliance:** to regulators or law enforcement in response to a lawful request, or as necessary to defend our legal rights.
 - **Business transactions:** to an acquiring party in a sale of Pace or a merger involving Born in Tokyo Digital LLC, in which case the recipient must continue to honor this policy or obtain new consent.
 
@@ -192,21 +201,21 @@ You have the right to confirm whether Pace is collecting, sharing, or selling yo
 You have the right to request deletion of your consumer health data. When you exercise this right, under RCW 19.373.040(1)(c), Pace will:
 
 - Delete your consumer health data from our active records and systems.
-- Notify all affiliates, processors, contractors, and other third parties with whom Pace has shared your consumer health data of your deletion request and direct them to delete the data they received from us.
-- Delete or overwrite archived and backup copies in the ordinary backup cycle, in any case not exceeding the period permitted by RCW 19.373.040 (which permits archive and backup deletion to be completed within a reasonable time).
+- Ask RevenueCat and PostHog, which hold a Pace account identifier for you, to delete their records. Pace does not send an account identifier to Anthropic, Google, OpenRouter, or OpenAI, so it cannot ask them to find and delete your data by account. Deleting your Pace account does not delete these providers' copies. Their copies expire under their own retention periods described in Section 4.1. Pace also sends no deletion request to Sentry; Sentry error reports carry no account identifier.
+- Delete or overwrite archived and backup copies in the ordinary backup cycle, in any case within the period RCW 19.373.040 permits (which allows a deletion request to be delayed to restore archived or backup systems, for no longer than six months after your request is authenticated).
 
 You may delete your account at any time through Pace's in-app Settings, which initiates the deletion process described above. You may also request deletion by emailing legal@usepace.fit.
 
-We may decline a deletion request only where RCW 19.373.040(2) permits — for example, where retention is required to comply with another legal obligation. If we decline, we will explain why and inform you of your right to appeal under Section 5.5.
+We may decline a deletion request only where the Act permits, for example where we cannot authenticate the request using commercially reasonable efforts (RCW 19.373.040(1)(e)). If we decline, we will explain why and inform you of your right to appeal under Section 5.5.
 
 ### 5.3 Right to withdraw consent
 
-Under RCW 19.373.040(1)(b), you have the right to withdraw your consent for Pace's collection and sharing of your consumer health data at any time. Withdrawing consent will limit your use of the Services because Pace requires consumer health data to provide its core features.
+Under RCW 19.373.040(1)(b), you have the right to withdraw your consent for Pace's collection and sharing of your consumer health data at any time. You can withdraw the two permissions described in Section 4.1.1 at any time in Settings, under Privacy, with Withdraw consent; that one control withdraws both. Pace cannot coach you without them.
 
-You can withdraw consent by:
+You can also withdraw consent by:
 
 - Revoking specific HealthKit permissions in iOS Settings → Privacy & Security → Health
-- Adjusting consent toggles in Pace's in-app Settings
+- Turning off "Help improve Pace" with the matching setting under Privacy in the app's Settings, which stops the optional product-usage and crash data described in Section 4.2
 - Deleting your account
 - Emailing legal@usepace.fit
 
@@ -224,7 +233,7 @@ We will not require you to create a new account to exercise these rights. We may
 We will:
 
 - Acknowledge receipt of your request within 5 business days
-- Respond substantively within 45 days of receipt of the request, or notify you of an extension of up to an additional 45 days for complex requests, as permitted by RCW 19.373.040(1)(d)
+- Respond substantively within 45 days of receipt of the request, or notify you of an extension of up to an additional 45 days for complex requests, as permitted by RCW 19.373.040(1)(g)
 - Respond at no charge to you and without discriminating against you for exercising your rights
 
 If we cannot verify your identity from the information you provide, we will tell you what additional information is needed to authenticate the request.
@@ -249,7 +258,7 @@ Under RCW 19.373.050, we maintain administrative, technical, and physical data s
 - Encryption at rest in our Supabase database
 - PostgreSQL row-level security policies that limit consumer health data access to your account and authorized Pace systems
 - Sign in with Apple as the authentication mechanism — Pace never sees or stores your Apple ID password
-- Processor contracts with each third party named in Section 4 that bind them to appropriate confidentiality and use limitations under RCW 19.373.060
+- Use of Anthropic, OpenAI, Supabase, and Render under their published terms, which include data processing terms that limit how each may use the data Pace sends it, and signed data processing agreements with Sentry and PostHog
 - No advertising trackers in the iOS app
 
 We are a small company. We do not currently hold SOC 2, ISO 27001, or HIPAA certifications, and we do not claim to. We will improve our security posture over time and update this policy as those practices evolve.
@@ -260,7 +269,7 @@ We are a small company. We do not currently hold SOC 2, ISO 27001, or HIPAA cert
 
 ## 7. Updates to this policy
 
-We may update this policy. For any material change to how we collect, use, or share consumer health data, we will obtain your affirmative consent before applying the change to data we already hold, as required by RCW 19.373.030(1)(c)–(d). For non-material changes (typo corrections, contact information updates, clarifying language), we will update the "Last updated" date at the top of this policy and the version number.
+We may update this policy. For any material change to how we collect, use, or share consumer health data, we will obtain your affirmative consent before applying the change to data we already hold, as required by RCW 19.373.020(1)(c) and (d). For non-material changes (typo corrections, contact information updates, clarifying language), we will update the "Last updated" date at the top of this policy and the version number.
 
 ---
 
