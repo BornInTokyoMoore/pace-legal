@@ -37,6 +37,14 @@ PAGES = [
         "canonical_url": "https://usepace.fit/terms",
         "strip_first_comment": False,
     },
+    {
+        "source": SOURCE_DIR / "PACE_SAFETY.md",
+        "output": ROOT / "safety.html",
+        "nav": "safety",
+        "description": "Crisis and eating disorder helplines, and what the Pace coach is and is not.",
+        "canonical_url": "https://usepace.fit/safety",
+        "strip_first_comment": False,
+    },
 ]
 
 TABLE_RE = re.compile(r"(<table>.*?</table>)", re.DOTALL)
