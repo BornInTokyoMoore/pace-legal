@@ -154,9 +154,9 @@ Nothing in this Section 5.8 limits any non-waivable refund or cancellation right
 
 Deleting your Pace account does not cancel your Subscription. To cancel your Subscription, follow the steps in Section 5.7. If you delete your Pace account without canceling your Subscription, Apple will continue to charge you until you cancel through Apple's system.
 
-### 5.10 State autorenewal law compliance
+### 5.10 Automatic renewal
 
-We design our Subscription disclosures, paywall flow, and cancellation paths to comply with the U.S. federal Restore Online Shoppers' Confidence Act (15 U.S.C. § 8401 et seq.) and state automatic renewal laws (including the California Automatic Renewal Law, Cal. Bus. & Prof. Code §§ 17600 et seq., as amended). Apple's in-app purchase system handles billing and cancellation under Apple's own rules.
+Before you buy, the Pace paywall shows the price of each plan, its billing period (weekly or annual), and that your Subscription renews. You can cancel at any time in your Apple account settings, as described in Section 5.7. Apple's in-app purchase system handles billing and cancellation under Apple's own rules.
 
 ---
 
@@ -195,7 +195,7 @@ You retain all ownership rights you have in your Content. We do not claim owners
 
 ### 8.2 License you grant to Pace
 
-By submitting Content to the Services, you grant Pace a **worldwide, royalty-free, non-exclusive, sublicensable** (only to our processors as described in our Privacy Policy) **license** to host, store, reproduce, transmit, display, process, and otherwise use your Content **only for the purposes of providing, maintaining, and improving the Services to you**, including by transmitting your Content to the AI service providers and infrastructure providers identified in our Privacy Policy.
+By submitting Content to the Services, you grant Pace a **worldwide, royalty-free, non-exclusive, sublicensable** (only to our service providers as described in our Privacy Policy) **license** to host, store, reproduce, transmit, display, process, and otherwise use your Content **only for the purposes of providing, maintaining, and improving the Services to you**, including by transmitting your Content to the AI service providers and infrastructure providers identified in our Privacy Policy.
 
 This license terminates when you delete the Content from your account or delete your account, except to the extent we are required to retain the Content to comply with legal obligations or to defend legal claims.
 
@@ -261,7 +261,7 @@ The AI Features do not make decisions producing legal or similarly significant e
 
 ### 9.6 We may modify or discontinue AI Features
 
-AI Features depend on third-party AI service providers. Their availability, performance, and pricing can change. We reserve the right to modify, replace, or discontinue any AI Feature at any time. We will use reasonable efforts to provide notice through the Pace app of material changes.
+AI Features depend on third-party AI service providers. Their availability, performance, and pricing can change. We reserve the right to modify, replace, or discontinue any AI Feature at any time. We will use reasonable efforts to provide notice of material changes on usepace.fit. When a change affects what you consented to in the Pace app, the app shows you a new consent screen before the change applies.
 
 If we permanently discontinue all AI Features, you may cancel your Subscription through Apple under Section 5.7 and we will not impose any cancellation fee. Any refund for previously charged Subscription periods is governed by Apple's refund policies under Section 5.8.
 
@@ -368,7 +368,7 @@ If there is a conflict between these Terms and our Privacy Policy or Consumer He
 
 Pace is operated by a small startup. We use commercially reasonable efforts to keep the Services available, but we do not guarantee uptime, performance, or availability of any particular feature. The Services depend on third-party providers (including hosting providers, database providers, and AI service providers), and outages or performance issues at those providers may cause the Services to be unavailable or to perform poorly.
 
-We may modify, suspend, or discontinue any part of the Services at any time, with or without notice. We will use reasonable efforts to provide notice of material changes through the Pace app or by email.
+We may modify, suspend, or discontinue any part of the Services at any time, with or without notice. We will use reasonable efforts to provide notice of material changes on usepace.fit. When a change affects what you consented to in the Pace app, the app shows you a new consent screen before the change applies.
 
 ### 14.2 No warranty
 
@@ -465,7 +465,7 @@ Termination of your account by you or by Pace does not entitle you to a refund o
 We may update these Terms from time to time. When we do:
 
 - For **non-material changes** (such as clarifications, contact information updates, typo corrections, or updates to third-party provider lists), we will update the "Last updated" date and the version number at the top of these Terms. Such non-material changes take effect when posted.
-- For **material changes** (such as changes to the Subscription terms in Section 5, the AI Features section, the dispute resolution section, or other provisions that materially affect your rights or obligations), we will provide you with at least **thirty (30) days' advance notice** before the change takes effect, through one or more of: (a) an in-app notice; (b) an email to the email address associated with your account; or (c) a prominent notice on usepace.fit.
+- For **material changes** (such as changes to the Subscription terms in Section 5, the AI Features section, the dispute resolution section, or other provisions that materially affect your rights or obligations), we will provide you with at least **thirty (30) days' advance notice** before the change takes effect, through a prominent notice on usepace.fit. When a change affects what you consented to in the Pace app, the app also shows you a new consent screen before the change applies.
 - For material changes, you have the right to terminate your account before the effective date by deleting your account through in-app Settings and canceling your Subscription through Apple per Section 5.7. **If you continue to use the Services after the effective date of a material change, you accept the changed Terms.**
 
 We will not apply material changes retroactively to disputes that have already arisen at the time of the change.
@@ -684,4 +684,4 @@ Minnetrista, MN 55331
 
 ---
 
-*Born in Tokyo Digital LLC. D-U-N-S 145W007149.*
+*Born in Tokyo Digital LLC. D-U-N-S 145007149.*
