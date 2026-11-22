@@ -2,7 +2,7 @@
 
 **Effective date:** May 3, 2026
 **Last updated:** June 17, 2026
-**Version:** 1.1
+**Version:** 1.2
 **Operator:** Born in Tokyo Digital LLC, a Minnesota limited liability company
 
 ---
@@ -39,7 +39,7 @@ We are a small startup, not a large company. Several sections of this policy ref
 
 This policy applies to personal information we collect about you when you use Pace or interact with us. "Personal information" in this policy means any information that is linked or reasonably linkable to you. We use the term broadly — different state laws use slightly different terms ("personal data," "personally identifiable information," "personal information"), but in this policy we treat them all the same.
 
-**Geographic scope.** Pace is operated from the United States. The Pace app is distributed through the Apple App Store and is generally available in App Store regions, but Pace markets and supports the app in US English only. If you access Pace from outside the United States, your information will be processed in the United States, where data protection laws may differ from those in your country. By using Pace, you understand and agree to that processing.
+**Geographic scope.** Pace is operated from, and offered in, the United States. Pace offers the Pace app only for use in the United States. If you access Pace from outside the United States, your information will be processed in the United States, where Pace's database is hosted and where data protection laws may differ from those in your country. Wherever you are, Pace's service providers, including the AI service providers named in Section 4.1, may also process your information outside the United States. By using Pace, you understand and agree to that processing.
 
 **Relationship to the Consumer Health Data Privacy Policy.** Our Consumer Health Data Privacy Policy at <https://usepace.fit/health-privacy> covers consumer health data of Washington State residents and consumers whose consumer health data is collected in Washington, as required by the Washington My Health My Data Act (RCW 19.373). Where that policy and this one address the same data, the more protective treatment applies; where they address different data, each governs its scope.
 
@@ -51,29 +51,30 @@ This policy applies to personal information we collect about you when you use Pa
 
 When you create an account and use Pace, we collect:
 
-- **Profile information you provide at onboarding:** display name (free text), email address (provided through Sign in with Apple, which may be Apple's relay address), age in whole years (we do not collect your date of birth), self-reported weight and height, biological sex, activity level, dietary preferences and restrictions, food allergies, fitness goals, calculated daily macro targets derived from this information, step goal preference, sleep target preference.
-- **Food and meal logs:** food entries, food photos you submit, photographs of nutrition labels you submit, scanned barcodes, free-text food searches, saved meals you create.
-- **Coaching conversation content:** every message you send to the Pace coach and every coach response.
+- **Profile information you provide at onboarding:** display name (free text), your name and email address from Sign in with Apple, as Apple provides them (the email address may be Apple's relay address), age in whole years (we do not collect your date of birth), self-reported weight and height, biological sex, activity level, eating pattern, dietary preferences and restrictions, any food allergies you tell us about, fitness goals, target weight and pace, answers to the onboarding questions (your identity goal, first win and timeline, training days and style, how you rate your sleep, how you prefer to log food, your main obstacle, your preferred coaching tone, and which devices or apps your health data comes from), calculated daily macro targets derived from this information, step goal preference, sleep target preference.
+- **Food and meal logs:** food entries, food photos you submit (Pace's server reads them in memory and does not store them; the Pace app keeps a copy on your phone for up to 30 days), meals you describe in words, photographs of nutrition labels you submit, scanned barcodes, free-text food searches, saved meals you create.
+- **Coaching conversation content:** every message you send to the Pace coach, any photo you attach to a message (which Pace does not store), every coach response, the notes the coach keeps to remember context (which can include goals, injuries, routines, and preferences you mention), and short summaries of your days (which can include food names and calories).
 - **Exercise records:** workout entries you log through the coach (exercise name, sets, reps, weight, weight unit, RPE, duration, distance, notes).
 - **Account and feature preferences:** notification preferences, units of measurement, app theme.
 - **Consent and acknowledgment records:** the consent state recorded by the consent screen described in our Consumer Health Data Privacy Policy.
 
 ### 2.2 Information from your iOS device, with your authorization
 
-Apple HealthKit data flows to Pace only when you grant permission through iOS system controls. The categories that Pace requests are listed in the iOS health permission prompts and described in detail in our Consumer Health Data Privacy Policy. They include: step count, active energy burned, heart rate, heart rate variability, resting heart rate, sleep stages, body weight, workouts (and route GPS only if you separately permit it), VO₂ max, and cardio recovery. You can change or revoke any HealthKit permission at any time in iOS Settings → Privacy & Security → Health.
+Apple HealthKit data flows to Pace only when you grant permission through iOS system controls. The categories that Pace requests are listed in the iOS health permission prompts and described in detail in our Consumer Health Data Privacy Policy. They include: step count, active energy burned, resting energy burned, heart rate, heart rate variability, resting heart rate, sleep (Pace stores and sends hours of sleep, not sleep stages), body weight, heart rate recovery, distance for activities such as walking, running, cycling, and swimming, and workouts (type, start and end time, duration, calories, distance, the name of the app or device that recorded it, and heart rate details). Pace also asks to read workout routes so it can draw a map on your device. Pace sends daily summaries and workout summaries to its servers, not raw readings or workout routes, and keeps sleep as hours only. You can change or revoke any HealthKit permission at any time in iOS Settings → Privacy & Security → Health.
 
-### 2.3 Information collected automatically
+### 2.3 Information collected automatically, and optional analytics
 
-When you use Pace, we and our infrastructure providers automatically receive:
+When you use Pace, we and our infrastructure providers automatically receive the device and request metadata and the IP address described below. Crash reports and product-usage events from your device are sent only if you turn on "Help improve Pace" on the consent screen or the matching setting under Privacy in the app's Settings, and you can turn that off at any time. "Help improve Pace" is optional and off by default. Pace works fully whether or not you turn this on. Pace's server also sends error reports to Sentry for every account, as described below.
 
 - **Device and request metadata:** device timezone (IANA), UTC offset, app version, iOS version, iOS device model.
 - **IP address:** logged by our hosting provider (Render Services, Inc.) for security, abuse-prevention, and debugging. IP addresses rotate with normal log retention.
-- **Crash reports:** generated by Sentry when the app crashes, with personally identifying information scrubbed before transmission.
-- **Product-usage events:** generated by PostHog (which feature was opened, which button was pressed), tied to a random identifier associated with your Pace account. These events do not include health data, your name, or your email. Because they are linked to your account identifier, they are pseudonymous, not anonymous.
+- **Crash reports from the app:** generated by Sentry when the app crashes, only if you turn on "Help improve Pace." Before a report leaves your phone, the app removes messages, free-text values, user fields, and device names, and attaches no account identifier. Sentry receives technical crash and error details from the app, with no name, email address, or account ID, but with a number that identifies this installation of the app. These details can include the device model and operating system version. Pace has set Sentry not to store IP addresses.
+- **Server error reports:** Pace's servers send technical error reports, with names, email addresses, account IDs, and message text removed, to Sentry for every account, so Pace can find and fix faults.
+- **Product-usage events:** generated by PostHog (which feature was opened, which button was pressed), only if you turn on "Help improve Pace" on the consent screen or the matching setting under Privacy in the app's Settings, and tied to your Pace account identifier. PostHog receives which screens and features you use, tied to your Pace account ID, not your name or email. These events do not include your name, your email, or the health, food, or goal values you log. Because they are linked to your account identifier, they are pseudonymous, not anonymous. Pace has set PostHog to discard your device's IP address and has turned off PostHog's AI training on anonymized data.
 
 ### 2.4 Information from Apple's subscription system
 
-When you start a subscription, Apple's in-app purchase system processes the transaction. The Pace app forwards your subscription receipt to RevenueCat, which validates it with Apple and makes your subscription state available to Pace. Through this flow, RevenueCat receives the validated subscription receipt, the Pace internal user ID associated with the purchase, and a record of subscription transactions over time. Pace does not see your Apple ID password, your payment card, or your billing address — Apple processes those directly.
+When you start a subscription, Apple's in-app purchase system processes the transaction. The Pace app forwards your subscription receipt to RevenueCat, which validates it with Apple and makes your subscription state available to Pace. Through this flow, RevenueCat receives the validated subscription receipt, the Pace internal user ID associated with the purchase, a record of subscription transactions over time, and a device identifier (Apple's identifier for vendor) that RevenueCat's software sends with each request. Pace does not see your Apple ID password, your payment card, or your billing address — Apple processes those directly.
 
 ### 2.5 What we do not collect
 
@@ -90,53 +91,60 @@ We use personal information for these purposes, and no others:
 - **To operate the Services.** Display your nutrition, activity, and recovery information; generate coach responses; identify food in photos and on labels; track your progress over time; sync your data across your iOS devices; provide search.
 - **To authenticate you and protect your account.** Verify your identity via Sign in with Apple; detect and prevent abuse and fraud.
 - **To handle subscriptions and billing.** Manage your trial, paid subscription, and any refunds. Apple processes payments; we receive subscription state from Apple via RevenueCat.
-- **To diagnose technical problems.** Analyze crash reports to find and fix bugs.
-- **To understand product use at the aggregate level.** Product-usage events tell us which features are used and how often. We use this to make decisions about what to build and what to fix. These events are tied to a random account identifier (pseudonymous) and do not include health data, your name, or your email.
+- **To diagnose technical problems.** Analyze crash reports and server error reports to find and fix bugs.
+- **To understand product use at the aggregate level.** If you turn on "Help improve Pace," product-usage events tell us which features are used and how often. We use this to make decisions about what to build and what to fix. These events are tied to your Pace account identifier (pseudonymous) and do not include your name, your email, or the health, food, or goal values you log.
 - **To improve the Services.** Where we use your information to improve Pace beyond bug-fixing — for example, evaluating the quality of food-photo identification — we use de-identified data (within the meaning of California Civil Code § 1798.140(m)) wherever doing so is reasonably possible.
 - **To communicate with you about your account.** Respond to your support emails. Send transactional notifications about your account or your data.
 - **To comply with law.** Respond to lawful regulatory or law enforcement requests, defend our legal rights, and meet legal obligations.
 
 We do **not**:
+
 - Sell your personal information to anyone.
 - Share your personal information for cross-context behavioral advertising.
 - Use your personal information for targeted advertising.
 - Use your personal information for profiling that produces legal or similarly significant effects (decisions about credit, employment, housing, insurance, education enrollment, healthcare services, or access to essential goods or services).
-- Use your personal information to train AI models — we use commercial AI APIs from providers who, under their applicable commercial terms, do not use customer API content to train their models by default.
+- Use your personal information to train AI models. Under their business terms and the settings Pace has chosen, the AI service providers named in Section 4.1 do not use your data to train their AI models. They may keep requests for a limited time, under their own terms, to detect and investigate abuse and keep the service secure, and for longer if their safety systems flag the content. Anthropic states that it deletes API inputs and outputs within 30 days by default, but may keep inputs and outputs of sessions that its safety systems flag for up to 2 years, and safety scores for up to 7 years. OpenAI states that it keeps abuse-monitoring logs for up to 30 days by default, or longer where the law requires or where needed to protect its services. Food photos and the meals you describe in words go to Google through OpenRouter. Google and OpenRouter may keep these requests for a limited time to detect and investigate abuse, and for longer if their safety systems flag the content. They do not use them to train AI models. Pace does not store your food photos. OpenRouter states that flagged prompts can be kept for up to 90 days. The Pace app keeps a copy of the food photos you log on your phone for up to 30 days, as described in Section 2.1.
 
 ---
 
 ## 4. How we share personal information
 
-We share the minimum information each recipient needs to perform a specific function, and only with the recipients named below.
+We share with each recipient the information described in this section so that it can perform a specific function, and only with the recipients named below and in our Consumer Health Data Privacy Policy. Pace's server also looks up the food names and barcodes you enter in two public nutrition databases, USDA FoodData Central and Open Food Facts; these lookups do not include your name or account identifier.
 
 ### 4.1 AI service providers (covered in detail in the Consumer Health Data Privacy Policy)
 
-For consumer health data flows to Anthropic, Google, OpenRouter, and OpenAI, our Consumer Health Data Privacy Policy at <https://usepace.fit/health-privacy> describes what we send to whom and why. The same flows are governed by this policy where they involve information that is not consumer health data, with the same disclosures and the same processor commitments.
+Pace's coaching runs on AI services from other companies. To coach you, Pace shares data with them:
+
+- **Anthropic** generates your coaching, including the daily briefing Pace prepares when you open the Home or Coach screen, reads nutrition labels, and picks out notes for the coach to remember. It receives your messages and any photo you attach to one, your profile (including the name you entered, age, height, weight, activity level, goals, and preferences), what you log in Pace, summaries of your Apple Health data, and food photos when Google is unavailable. It also receives your eating pattern, the notes the coach keeps, and the nutrition label photos you submit.
+- **Google** (Gemini, through OpenRouter) estimates the nutrition in the food photos you take and the meals you describe in words. It receives those photos and descriptions and no other information from your account. OpenRouter, the service that routes these requests, handles them too. If Google is unavailable for a food photo, Anthropic estimates it instead.
+- **OpenAI** turns your text into numerical representations (embeddings) so Pace can recall relevant context. It receives each message you send the coach, the coach's memory notes, and short summaries of your days that can include food names and calories.
+
+We do not send these providers your account identifier, but the content can include things you tell the coach, such as your name. These providers may keep requests for a limited time, under their own terms, to detect and investigate abuse and keep the service secure, and for longer if their safety systems flag the content (see Section 3). Our Consumer Health Data Privacy Policy at <https://usepace.fit/health-privacy> gives more detail. The same flows are governed by this policy where they involve information that is not consumer health data.
 
 ### 4.2 Infrastructure providers
 
 | Provider | What is shared | Purpose |
 |---|---|---|
 | **Apple, Inc.** | Sign in with Apple identifier; HealthKit permission scopes (data flows on-device through Apple's permission framework); App Store in-app purchase transaction identifiers | Authentication, on-device HealthKit boundary, subscription billing |
-| **Supabase, Inc.** | All persistent personal information described in Section 2 | Database hosting on US-located PostgreSQL with row-level security; authentication; file storage |
-| **Render Services, Inc.** | Personal information transits through Pace's backend during request processing; persistent storage is not on Render | Backend application hosting |
-| **RevenueCat, Inc.** | Validated Apple subscription receipts, Pace internal user ID, subscription transaction history; no health data | Subscription state management |
-| **PostHog, Inc.** | Product-usage events tied to a random account identifier (pseudonymous); no health data; no name or email | Product analytics |
-| **Functional Software, Inc. (Sentry)** | App crash reports with personally identifying information scrubbed before transmission | Crash diagnostics |
+| **Supabase, Inc.** | All persistent personal information described in Section 2 | Database hosting on US-located PostgreSQL with row-level security; authentication (Pace's app and server do not use Supabase file storage) |
+| **Render Services, Inc.** | Personal information transits through Pace's backend during request processing, and through Cloudflare, which provides the network edge for Render; persistent storage is not on Render, although Render keeps logs | Backend application hosting |
+| **RevenueCat, Inc.** | Validated Apple subscription receipts, Pace internal user ID, subscription transaction history, device identifier (Apple's identifier for vendor); no health data | Subscription state management |
+| **PostHog, Inc.** | Only if you turn on "Help improve Pace": product-usage events tied to your Pace account identifier (pseudonymous); no health, food, or goal values; no name or email. | Product analytics |
+| **Functional Software, Inc. (Sentry)** | App crash and error details (only if you turn on "Help improve Pace"), with no name, email address, or account ID, but with a number that identifies this installation of the app; technical error reports from Pace's servers for every account, with names, email addresses, account IDs, and message text removed | Crash and error diagnostics |
 
-We have written agreements with each of these providers that limit their use of the personal information to the purpose for which we engage them.
+Pace uses infrastructure providers (a database, app hosting, subscription billing, and error reporting) under their business terms to operate the app. Pace uses PostHog, also under its business terms, for the optional product analytics described in Section 2.3. The published terms of Supabase, Render, and RevenueCat include data processing terms that apply when their terms are accepted. We have signed the data processing agreements that Sentry and PostHog offer. Each provider's terms set out how it may use the personal information we send it, and some allow the provider to use information for its own purposes, such as improving its service. Apple acts under its own terms as the operator of Sign in with Apple, HealthKit, and the App Store.
 
 ### 4.3 HealthKit data flows — disclosure required by Apple
 
 When you authorize Pace to read HealthKit data through iOS, Pace uses that data on-device and on Pace's backend for the purposes described in Section 3.
 
-**What we transmit to Anthropic, PBC.** As part of providing AI-driven coaching responses, Pace transmits to Anthropic processed contextual summaries derived from your HealthKit data — for example, recent sleep summaries (typical hours and stage breakdown for the past several days), recent activity summaries (steps and active calories trends), and recent recovery markers (such as resting heart rate range and HRV range) relevant to the question you have asked the coach. **We do not transmit raw, full-history HealthKit exports.** Transmission occurs in response to your active interaction with the coach, not passively or in the background.
+**What we transmit to Anthropic, PBC.** As part of providing AI-driven coaching responses, Pace transmits to Anthropic processed contextual summaries derived from your HealthKit data — for example, recent sleep summaries (typical hours of sleep for the past several days), recent activity summaries (steps and active calories trends), and recent recovery markers (such as resting heart rate range and HRV range) relevant to the coaching you receive. **We do not transmit raw, full-history HealthKit exports.** Pace sends summaries of your Apple Health data to Anthropic when you message the coach and when you open the Home or Coach screen and Pace prepares a briefing. After you message the coach, Pace's servers also process that conversation to save notes and summaries. Pace does not send Apple Health data to an AI provider while the app is closed.
 
 **What we never do with HealthKit data.** We do not use HealthKit data for: advertising, marketing, profiling for any purpose unrelated to providing the Services to you, training AI models (ours or third parties'), sale, sharing for cross-context behavioral advertising, or any purpose other than the AI processing described in this Section. We do not transmit HealthKit data to any third party other than the processors identified in Section 4.1 and our Consumer Health Data Privacy Policy.
 
-**Why this complies with Apple's HealthKit terms.** Apple's App Review Guideline 5.1.3 permits the use of HealthKit data to "[improve] health, medical, and fitness management." Pace's transmission of HealthKit-derived context to Anthropic is for exactly that purpose: enabling the Pace coach to give you personalized, informed coaching responses about your training, recovery, and nutrition. Anthropic operates as Pace's processor under a written agreement; Anthropic's commercial API terms state that customer API content is not used to train Anthropic's models by default, and Pace does not opt in to model training.
+**How Pace uses HealthKit data.** Apple's App Review Guideline 5.1.3 sets rules for how apps may use and share health and fitness data from HealthKit. Pace uses HealthKit-derived data to give you personalized, informed coaching responses about your training, recovery, and nutrition, and sends summaries of it to Anthropic for that purpose. Anthropic's Commercial Terms of Service, which govern use of its API, incorporate its data processing addendum, under which Anthropic acts as a processor of the content its customers send; under its business terms and the settings Pace has chosen, Anthropic does not use your data to train its AI models.
 
-**Your affirmative consent.** Your acceptance of Pace's consent screen during onboarding — including the AI-sharing acknowledgment — constitutes your affirmative consent to Pace's sharing of HealthKit-derived context with the AI service providers described in this policy and in our Consumer Health Data Privacy Policy. You may revoke specific HealthKit permissions at any time in iOS Settings → Privacy & Security → Health.
+**Your affirmative consent.** Pace's consent screen during onboarding asks for two separate permissions. By tapping Agree & Continue, you confirm you are 18 or older and you give your explicit permission for Pace to collect and process your data so Pace can coach you. By turning on the AI-sharing permission on that screen, you give your explicit permission for Pace to share this data with Anthropic, Google (through OpenRouter), and OpenAI for the purposes described in Section 4.1. This permission covers the HealthKit-derived summaries that Pace sends to Anthropic, as described in this Section. This permission is separate from your permission for Pace to collect your data. You can withdraw these permissions at any time in Settings, under Privacy, with Withdraw consent. Pace cannot coach you without them. You may revoke specific HealthKit permissions at any time in iOS Settings → Privacy & Security → Health.
 
 ### 4.4 Other recipients
 
@@ -158,10 +166,13 @@ Born in Tokyo Digital LLC has no parent, no subsidiary, and no other corporate a
 
 The Pace app is an iOS app, not a website. The app does not use traditional web browser cookies. The app does use software development kits (SDKs) for analytics and crash reporting:
 
-- **PostHog** records product-usage events (which screens are opened, which buttons are pressed) tied to a random identifier associated with your Pace account. These events are pseudonymous, not anonymous; we do not associate them with your name, email, or health data.
-- **Sentry** records app crashes with personally identifying information scrubbed before transmission, so we can find and fix bugs.
+- **PostHog** records product-usage events (which screens are opened, which buttons are pressed), only if you turn on "Help improve Pace," tied to your Pace account identifier. PostHog receives which screens and features you use, tied to your Pace account ID, not your name or email. These events are pseudonymous, not anonymous; we do not associate them with your name or email, and they do not include the health, food, or goal values you log.
+- **Sentry** records app crashes, only if you turn on "Help improve Pace," with messages, free-text values, user fields, and device names removed before transmission, so we can find and fix bugs. Sentry receives technical crash and error details from the app, with no name, email address, or account ID, but with a number that identifies this installation of the app. Pace's servers also send technical error reports, with names, email addresses, account IDs, and message text removed, to Sentry for every account, so Pace can find and fix faults.
+
+Pace does not send the contents of your health or food logs to PostHog or Sentry, and this data is never used for advertising.
 
 The Pace app does **not** use:
+
 - The iOS Advertising Identifier (IDFA)
 - App Tracking Transparency (ATT) — Pace does not perform cross-app or cross-website tracking
 - Tracking pixels of any kind
@@ -171,6 +182,8 @@ The Pace app does **not** use:
 
 If you visit our website at usepace.fit, the website is currently a static informational site and does not set marketing or analytics cookies. If we add web analytics later, we will update this policy.
 
+**Do Not Track.** Some web browsers can send a "Do Not Track" signal. The website at usepace.fit sets no marketing or analytics cookies and does not track visitors across other websites, so it does not respond differently when it receives that signal. The Pace app is not a web browser and does not track you across other companies' apps or websites.
+
 ---
 
 ## 6. Data retention
@@ -179,16 +192,16 @@ We retain personal information only as long as we need it for the purposes descr
 
 | Category | Retention |
 |---|---|
-| Account profile, food logs, exercise logs, coaching messages, HealthKit snapshots, embeddings, saved meals | Until you delete the data through the app or delete your account |
-| Consent records (for legal evidence of consent) | Until you delete your account, then for the period required to defend against legal claims; backup deletion within the ordinary backup cycle |
+| Account profile, food logs, exercise logs, coaching messages, HealthKit snapshots, embeddings, saved meals | Until you delete your account. In the app you can also delete individual food logs, saved meals, and exercise sessions. If you delete a workout in Apple Health, Pace removes it from your account the next time it syncs. The app does not currently offer a way to delete coach conversations or the coach's memory notes one by one; they are deleted when you delete your account. |
+| Consent records (for legal evidence of consent) | Until you delete your account. Consent records are deleted with your account. |
 | Subscription records | As required to administer your subscription and meet tax and accounting obligations |
-| Crash reports (Sentry) | Per Sentry's standard retention; PII scrubbed before transmission |
-| Product-usage events (PostHog) | Per PostHog's standard retention; linked to a random account identifier, not to your name or email |
-| Server access logs (Render) | Standard log rotation by Render; not stored persistently by Pace |
+| Crash and error reports (Sentry) | Per the retention period of our Sentry plan (Sentry's published periods are 30 days on its free plan and 90 days on its Team and Business plans, and it states that backups can be kept for up to 90 days); names, email addresses, account IDs, and message text removed before transmission |
+| Product-usage events (PostHog) | Per the event retention period that applies to our PostHog plan (PostHog's published periods run from 1 year to 7 years, depending on the plan); linked to your Pace account identifier, not to your name or email |
+| Server access logs (Render) | Kept by Render for a period set by our Render workspace plan (Render's published log retention periods are 7, 14, or 30 days, depending on the plan). Some log lines can contain an account identifier, and request logs can contain the connection's IP address. Pace does not store these logs itself, other than the hashed deletion-ledger lines described below. |
 
-When you delete your Pace account, we delete your account, your profile, your food logs, your exercise logs, your coaching messages, your stored embeddings, and your HealthKit snapshots from our active production database systems. We initiate provider deletion requests where the provider's contract supports it. We delete or overwrite archived and backup copies in the ordinary backup cycle, in any case within the period required by applicable state law (for Washington consumer health data, see our Consumer Health Data Privacy Policy).
+When you delete your Pace account, we delete your account, your profile, your food logs, your exercise logs, your coaching messages, your stored embeddings, and your HealthKit snapshots from our active production database systems. When you delete your account, our server revokes your Sign in with Apple refresh token and asks RevenueCat and PostHog to delete the records they hold under your account identifier. We do not send deletion requests to our AI service providers or to Sentry. We do not send AI providers your account identifier, and each keeps requests for its own retention period (see Section 3), so content you shared with the coach, such as your name, ages out on their schedule, not ours. Deleting your Pace account does not delete the providers' copies. Sentry error reports carry no account identifier. Deleting your account does not change database backups. Backups held by our database provider, Supabase, expire on the provider's schedule (Supabase's published backup periods run from 7 to 30 days, depending on the plan and options). If a backup is ever restored, we plan to delete again any account that was deleted before the restore. For Washington consumer health data, see our Consumer Health Data Privacy Policy.
 
-We may retain a minimal record that an account previously existed (a hashed identifier with no underlying personal information) for fraud prevention.
+After you delete your account, we keep a deletion record that includes your account identifier, the time and result of each deletion step, technical error details, and, where Apple notifies us about your Sign in with Apple account, Apple's identifier for that account, so that we can show the deletion happened. We also keep a one-way hashed version of your account identifier in server logs and a deletion ledger, so that we can delete your account again if a database backup is ever restored. Usage and cost records are kept without your account identifier.
 
 ---
 
@@ -200,8 +213,8 @@ We use the following security measures:
 - Encryption at rest in our Supabase database
 - PostgreSQL row-level security policies that restrict your data to your account and authorized Pace systems
 - Sign in with Apple — Pace never sees or stores your Apple ID password
-- Personal information stored in iOS Keychain, not iOS UserDefaults, where Keychain is appropriate
-- Written agreements with each processor that bind them to use the information only as we instruct
+- Sign-in tokens and a copy of your profile details (such as your name, age, sex, height, weight, and activity level) are stored in the iOS Keychain. Your answers to the onboarding questions are held in the app's local preferences storage on your device (iOS UserDefaults, not the Keychain) until you have signed in and consented, and are then sent to your account.
+- Service providers used under their published terms and, for Sentry and PostHog, the data processing agreements we have signed; where those terms include data processing terms, they set out how the provider may use the information we send it (see Section 4.2)
 - No tracking pixels, no advertising SDKs, no cross-context behavioral advertising tooling
 
 We honestly disclose what we are not:
@@ -248,7 +261,7 @@ We will not deny you services, charge you a different price, or provide you a di
 
 ### 8.8 Right to withdraw consent
 
-For processing based on your consent (including consumer health data — see our Consumer Health Data Privacy Policy), you may withdraw your consent at any time. Withdrawal does not affect the lawfulness of processing before withdrawal, and it may limit your ability to use Pace because some processing is necessary to provide the Services.
+For processing based on your consent (including consumer health data — see our Consumer Health Data Privacy Policy), you may withdraw your consent at any time. You can withdraw your permission for Pace to collect and process your data, and your separate permission for Pace to share it with the AI service providers named in Section 4.1, in Settings, under Privacy, with Withdraw consent. Pace cannot coach you without these permissions. Withdrawal does not affect the lawfulness of processing before withdrawal. To erase the data stored in your Pace account, delete your account in Settings (see Section 8.4). You can turn "Help improve Pace" on or off at any time with the matching setting under Privacy in the app's Settings.
 
 ### 8.9 Right to appeal
 
@@ -332,28 +345,9 @@ The Nevada Consumer Health Data Privacy Law (Nev. Rev. Stat., as enacted by SB 3
 
 ---
 
-## 10. International users (GDPR / UK GDPR)
+## 10. Children's privacy
 
-Pace markets and supports the app in US English and is operated from the United States. We do not actively offer goods or services to data subjects in the European Economic Area or the United Kingdom. The Pace app is, however, available through the global Apple App Store, and EEA and UK residents may install and use Pace. If you do, the following applies.
-
-**Lawful bases.** Where the EU General Data Protection Regulation or UK General Data Protection Regulation applies, our lawful bases for processing are:
-
-- **Performance of a contract** (Article 6(1)(b)): processing necessary to provide the Pace Services to you.
-- **Consent** (Article 6(1)(a) and Article 9(2)(a)): processing of health data and processing for purposes you have consented to through the consent screen described in our Consumer Health Data Privacy Policy.
-- **Legal obligation** (Article 6(1)(c)): processing required by applicable law.
-- **Legitimate interests** (Article 6(1)(f)): processing necessary for security, fraud prevention, and the operational stability of Pace.
-
-**EU/UK rights.** You have the rights under GDPR / UK GDPR to access, rectification, erasure, restriction of processing, data portability, objection, and not to be subject to solely automated decisions producing legal or similarly significant effects (see Section 14). To exercise: email legal@usepace.fit. You also have the right to lodge a complaint with your national data protection authority.
-
-**International data transfers.** Where EEA or UK personal data is transferred to the United States, transfers are made on the basis of (a) your explicit consent (Article 49(1)(a)) and/or (b) where applicable, the EU-US Data Privacy Framework or UK Extension where the recipient is certified, and/or (c) Standard Contractual Clauses where Pace and a recipient have agreed to them. As Pace scales, we will adopt SCCs across the processor stack.
-
-**EU representative under GDPR Article 27 / UK representative.** Pace does not actively target EEA or UK users. To the extent any EEA or UK user nonetheless uses Pace, we will appoint an Article 27 representative in the EEA, and a UK representative under the UK GDPR, if and when our processing of EEA or UK residents' personal data ceases to be incidental — for example, if we begin marketing to EEA or UK users, or if our EEA or UK user base becomes substantial. We will update this section when that occurs.
-
----
-
-## 11. Children's privacy
-
-Pace is intended for adults. The Pace consent screen requires you to affirm that you are 18 years of age or older before any data collection begins.
+Pace is intended for adults. You must be 18 or older to use Pace. The Pace consent screen asks you to confirm that you are 18 years of age or older. That screen comes after the onboarding questions, the subscription step, Sign in with Apple (which gives Pace the name and email address Apple provides), and the Apple Health permission prompt. Pace does not read your Apple Health data or send any of your information to an AI service provider before you give your consent on that screen.
 
 We do not knowingly collect personal information from children under 13. The Children's Online Privacy Protection Act (COPPA) and corresponding rules apply to operators of online services directed to children under 13 or those with actual knowledge of collecting personal information from children under 13. Pace is not directed to children under 13.
 
@@ -361,43 +355,41 @@ If we learn that personal information of a child under 13 has been collected —
 
 ---
 
-## 12. Data breach notification
+## 11. Data breach notification
 
 If we experience a security breach affecting your personal information, we will notify you, regulators, and (if required) the media in accordance with applicable law.
 
-**FTC Health Breach Notification Rule (16 CFR Part 318).** Pace handles personal health information in a way that, in our analysis, makes Pace a vendor of personal health records under the FTC's amended Health Breach Notification Rule effective July 29, 2024. We will comply with the Rule's notification requirements for any qualifying breach of PHR identifiable health information, including notification to affected individuals, the FTC, and (for breaches of 500 or more records) the media, within the timelines the Rule requires (in no case later than 60 calendar days after discovery).
+**FTC Health Breach Notification Rule (16 CFR Part 318).** Pace handles personal health information in a way that, in our analysis, makes Pace a vendor of personal health records under the FTC's amended Health Breach Notification Rule effective July 29, 2024. We will comply with the Rule's notification requirements for any qualifying breach of PHR identifiable health information, including notification to affected individuals, the FTC, and (for breaches involving 500 or more residents of a State or jurisdiction) the media, within the timelines the Rule requires (in no case later than 60 calendar days after discovery).
 
 **State breach notification laws.** We will also notify you and applicable state regulators in accordance with the breach notification laws of your state of residence. Where state law and the FTC Rule both apply, we will follow the most stringent applicable timeline.
 
 ---
 
-## 13. Changes to this policy
+## 12. Changes to this policy
 
 We may update this policy. When we do:
 
 - For non-material changes (clarifications, contact information updates, typo corrections), we will update the "Last updated" date and the version number at the top of the policy.
-- For material changes (changes to categories of personal information collected, purposes of processing, recipients, retention, or your rights), we will provide notice through the Pace app and through email to your account email at least 30 days before the change takes effect.
+- For material changes (changes to categories of personal information collected, purposes of processing, recipients, retention, or your rights), we will provide notice on usepace.fit at least 30 days before the change takes effect.
 - For material changes to our handling of consumer health data, our Consumer Health Data Privacy Policy describes how we will obtain new affirmative consent before applying the change.
 
 ---
 
-## 14. Automated decision-making and AI processing
+## 13. Automated decision-making and AI processing
 
-The Pace coach is an AI feature that generates personalized wellness guidance. Pace uses Claude (Anthropic), Gemini (Google), and OpenAI text-embedding-3-small to power Pace features as described in our Consumer Health Data Privacy Policy.
+The Pace coach is an AI feature that generates personalized wellness guidance. Pace uses Claude (Anthropic), Gemini (Google, through OpenRouter), and OpenAI text-embedding-3-small to power Pace features as described in our Consumer Health Data Privacy Policy.
 
-**Pace's AI does not make decisions producing legal or similarly significant effects.** Specifically, Pace's AI coach does not determine, and is not a basis for the determination of, your access to financial services, lending, housing, insurance, education enrollment, employment opportunities, healthcare services, or access to essential goods or services. Pace's coach is informational and offers general wellness guidance, not medical diagnosis, prescription, or treatment.
+**Pace's AI does not make decisions producing legal or similarly significant effects.** Specifically, Pace's AI coach does not determine, and is not a basis for the determination of, your access to financial services, lending, housing, insurance, education enrollment, employment opportunities, healthcare services, or access to essential goods or services. Pace's coach is informational and offers general wellness guidance, not medical diagnosis, prescription, or treatment. Pace offers general wellness guidance and is not a medical professional; decisions about your health and physical limits are your own.
 
-**Human review.** All AI-generated coaching guidance is informational and is not implemented automatically against your account or your data — you decide what to do with it. Pace's founder reviews user feedback about coaching outputs and uses that review to adjust system behavior.
+**Human review.** AI-generated coaching guidance is informational. When the coach proposes to log a meal or an exercise, the entry is saved to your log only after you confirm it. Pace also saves some AI-generated content without a confirmation step: your coaching conversation, the notes the coach keeps to remember context, and short summaries of your days. These notes and summaries shape later coach replies. You decide what to do with the guidance itself. Pace's founder may review feedback that you email to us about coaching outputs, and may use it to adjust system behavior.
 
 **Right to know about AI processing.** If you want to know what data was sent to which AI provider in connection with a specific coach response, email legal@usepace.fit and we will provide the information we are able to provide.
 
 **California ADMT regulations.** The CCPA's ADMT regulations effective January 1, 2026 apply to businesses meeting the CCPA's applicability thresholds, and apply ADMT-specific consumer notice, opt-out, and access rights effective January 1, 2027 to ADMT used for "significant decisions." As described above, Pace does not currently meet the CCPA thresholds and Pace's AI coaching is not used for "significant decisions" under that regulation. We will update this section as our position evolves.
 
-**GDPR Article 22.** Article 22 limits decisions based solely on automated processing that produce legal or similarly significant effects. Pace's AI coaching is informational guidance and does not produce such decisions, so Article 22 does not apply to it. If you nonetheless want a human to review any specific Pace AI output, email legal@usepace.fit.
-
 ---
 
-## 15. Contact
+## 14. Contact
 
 For privacy questions, to exercise your rights, or to file a complaint:
 
@@ -412,12 +404,12 @@ Minnetrista, MN 55331
 **For Washington consumer health data:** see our Consumer Health Data Privacy Policy at <https://usepace.fit/health-privacy>.
 
 **Regulatory complaints by state:**
+
 - California: California Privacy Protection Agency, www.cppa.ca.gov; California Attorney General, oag.ca.gov
 - Minnesota: Office of the Minnesota Attorney General, www.ag.state.mn.us; PrivacyMN.com
 - Texas: Office of the Texas Attorney General, www.texasattorneygeneral.gov
 - Washington: Office of the Washington Attorney General, www.atg.wa.gov/file-complaint
 - Other states: your state Attorney General's office
-- EEA / UK: your national data protection authority
 
 To report a privacy concern with Pace specifically, please email us first so we have the opportunity to address it.
 
