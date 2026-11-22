@@ -6,7 +6,7 @@ Static site and legal documents for Pace (https://usepace.fit), deployed by Clou
 
 - `index.html`, `styles.css`, `assets/`: the home page, shared styling, fonts and images
 - `source/`: canonical policy Markdown sources (the source of truth for the legal pages)
-- `build.py` and `template.html`: generate `privacy.html`, `health-privacy.html` and `terms.html` from `source/`
+- `build.py` and `template.html`: generate `privacy.html`, `health-privacy.html`, `terms.html` and `safety.html` from `source/`
 - `.assetsignore`: the allowlist of files Cloudflare uploads. Nothing else in this repository is served.
 
 ## Updating policies
@@ -25,4 +25,4 @@ Add a `!/path/to/file` line to `.assetsignore`. A file that is not listed there 
 
 ## Operator
 
-Born in Tokyo Digital LLC · EIN 42-2068679
+Born in Tokyo Digital LLC
