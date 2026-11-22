@@ -9,7 +9,7 @@
 
 ## What this policy is
 
-This Privacy Policy describes how Pace handles personal information. Pace is operated by **Born in Tokyo Digital LLC** (EIN 42-2068679), a Minnesota limited liability company. We refer to ourselves below as "Pace" or "we."
+This Privacy Policy describes how Pace handles personal information. Pace is operated by **Born in Tokyo Digital LLC**, a Minnesota limited liability company. We refer to ourselves below as "Pace" or "we."
 
 This policy applies to:
 
@@ -56,7 +56,7 @@ When you create an account and use Pace, we collect:
 - **Coaching conversation content:** every message you send to the Pace coach, any photo you attach to a message (which Pace does not store), every coach response, the notes the coach keeps to remember context (which can include goals, injuries, routines, and preferences you mention), and short summaries of your days (which can include food names and calories).
 - **Exercise records:** workout entries you log through the coach (exercise name, sets, reps, weight, weight unit, RPE, duration, distance, notes).
 - **Account and feature preferences:** notification preferences, units of measurement, app theme.
-- **Consent and acknowledgment records:** the consent state recorded by the consent screen described in our Consumer Health Data Privacy Policy.
+- **Consent and acknowledgment records:** records of your permission for Pace to collect and process your data, your separate permission for Pace to share it with the AI service providers named in Section 4.1, and your choice on the optional "Help improve Pace" setting, as recorded by the consent screen described in our Consumer Health Data Privacy Policy.
 
 ### 2.2 Information from your iOS device, with your authorization
 
@@ -115,8 +115,8 @@ We share with each recipient the information described in this section so that i
 
 Pace's coaching runs on AI services from other companies. To coach you, Pace shares data with them:
 
-- **Anthropic** generates your coaching, including the daily briefing Pace prepares when you open the Home or Coach screen, reads nutrition labels, and picks out notes for the coach to remember. It receives your messages and any photo you attach to one, your profile (including the name you entered, age, height, weight, activity level, goals, and preferences), what you log in Pace, summaries of your Apple Health data, and food photos when Google is unavailable. It also receives your eating pattern, the notes the coach keeps, and the nutrition label photos you submit.
-- **Google** (Gemini, through OpenRouter) estimates the nutrition in the food photos you take and the meals you describe in words. It receives those photos and descriptions and no other information from your account. OpenRouter, the service that routes these requests, handles them too. If Google is unavailable for a food photo, Anthropic estimates it instead.
+- **Anthropic** generates your coaching, including the daily briefing Pace prepares when you open the Home or Coach screen, reads nutrition labels, and picks out notes for the coach to remember. It receives your messages and any photo you attach to one, your profile (including the name you entered, age, height, weight, activity level, goals, and preferences), what you log in Pace, summaries of your Apple Health data, and food photos when Google is unavailable (for example, when the request through OpenRouter fails). It also receives your eating pattern, the notes the coach keeps, and the nutrition label photos you submit.
+- **Google** (Gemini, through OpenRouter) estimates the nutrition in the food photos you take and the meals you describe in words. It receives those photos and descriptions and no other information from your account. OpenRouter, the service that routes these requests, handles them too. When Google is unavailable (for example, when the request through OpenRouter fails), Anthropic estimates the nutrition in the food photo instead.
 - **OpenAI** turns your text into numerical representations (embeddings) so Pace can recall relevant context. It receives each message you send the coach, the coach's memory notes, and short summaries of your days that can include food names and calories.
 
 We do not send these providers your account identifier, but the content can include things you tell the coach, such as your name. These providers may keep requests for a limited time, under their own terms, to detect and investigate abuse and keep the service secure, and for longer if their safety systems flag the content (see Section 3). Our Consumer Health Data Privacy Policy at <https://usepace.fit/health-privacy> gives more detail. The same flows are governed by this policy where they involve information that is not consumer health data.
@@ -140,9 +140,9 @@ When you authorize Pace to read HealthKit data through iOS, Pace uses that data 
 
 **What we transmit to Anthropic, PBC.** As part of providing AI-driven coaching responses, Pace transmits to Anthropic processed contextual summaries derived from your HealthKit data — for example, recent sleep summaries (typical hours of sleep for the past several days), recent activity summaries (steps and active calories trends), and recent recovery markers (such as resting heart rate range and HRV range) relevant to the coaching you receive. **We do not transmit raw, full-history HealthKit exports.** Pace sends summaries of your Apple Health data to Anthropic when you message the coach and when you open the Home or Coach screen and Pace prepares a briefing. After you message the coach, Pace's servers also process that conversation to save notes and summaries. Pace does not send Apple Health data to an AI provider while the app is closed.
 
-**What we never do with HealthKit data.** We do not use HealthKit data for: advertising, marketing, profiling for any purpose unrelated to providing the Services to you, training AI models (ours or third parties'), sale, sharing for cross-context behavioral advertising, or any purpose other than the AI processing described in this Section. We do not transmit HealthKit data to any third party other than the processors identified in Section 4.1 and our Consumer Health Data Privacy Policy.
+**What we never do with HealthKit data.** We do not use HealthKit data for: advertising, marketing, profiling for any purpose unrelated to providing the Services to you, training AI models (ours or third parties'), sale, sharing for cross-context behavioral advertising, or any purpose other than the AI processing described in this Section. We do not transmit HealthKit data to any third party other than the service providers identified in Sections 4.1 and 4.2 and in our Consumer Health Data Privacy Policy.
 
-**How Pace uses HealthKit data.** Apple's App Review Guideline 5.1.3 sets rules for how apps may use and share health and fitness data from HealthKit. Pace uses HealthKit-derived data to give you personalized, informed coaching responses about your training, recovery, and nutrition, and sends summaries of it to Anthropic for that purpose. Anthropic's Commercial Terms of Service, which govern use of its API, incorporate its data processing addendum, under which Anthropic acts as a processor of the content its customers send; under its business terms and the settings Pace has chosen, Anthropic does not use your data to train its AI models.
+**How Pace uses HealthKit data.** Apple's App Review Guideline 5.1.3 sets rules for how apps may use and share health and fitness data from HealthKit. Pace uses HealthKit-derived data to give you personalized, informed coaching responses about your training, recovery, and nutrition, and sends summaries of it to Anthropic for that purpose. Anthropic's Commercial Terms of Service, which govern use of its API, incorporate its data processing addendum, under which Anthropic processes the content its customers send on their behalf; under its business terms and the settings Pace has chosen, Anthropic does not use your data to train its AI models.
 
 **Your affirmative consent.** Pace's consent screen during onboarding asks for two separate permissions. By tapping Agree & Continue, you confirm you are 18 or older and you give your explicit permission for Pace to collect and process your data so Pace can coach you. By turning on the AI-sharing permission on that screen, you give your explicit permission for Pace to share this data with Anthropic, Google (through OpenRouter), and OpenAI for the purposes described in Section 4.1. This permission covers the HealthKit-derived summaries that Pace sends to Anthropic, as described in this Section. This permission is separate from your permission for Pace to collect your data. You can withdraw these permissions at any time in Settings, under Privacy, with Withdraw consent. Pace cannot coach you without them. You may revoke specific HealthKit permissions at any time in iOS Settings → Privacy & Security → Health.
 
@@ -209,7 +209,7 @@ After you delete your account, we keep a deletion record that includes your acco
 
 We use the following security measures:
 
-- TLS encryption for all data in transit between the Pace app, our backend, and our processors
+- TLS encryption for all data in transit between the Pace app, our backend, and our service providers
 - Encryption at rest in our Supabase database
 - PostgreSQL row-level security policies that restrict your data to your account and authorized Pace systems
 - Sign in with Apple — Pace never sees or stores your Apple ID password
@@ -227,7 +227,7 @@ We honestly disclose what we are not:
 
 ## 8. Your universal rights
 
-The rights in this section are available to all Pace users to the extent we can operationally provide them. Section 9 below describes additional rights available under specific state laws.
+The rights in this section are available to all Pace users to the extent we can operationally provide them. Section 9 below summarizes these rights and points to our Consumer Health Data Privacy Policy for consumer health data.
 
 ### 8.1 Right to know what we collect and why
 
@@ -279,75 +279,31 @@ We will not charge you to exercise these rights, except where applicable law per
 
 ## 9. State-specific privacy notices
 
-This section describes additional rights and disclosures for residents of states with comprehensive privacy laws. The state-specific rights below supplement (and do not limit) the universal rights in Section 8.
+### 9.1 Your privacy rights
 
-### 9.1 California
+Wherever you live in the United States, you can ask Pace to tell you what personal information it holds about you, to give you a copy, to correct it, or to delete it, and you can withdraw a consent you gave. To make a request, email legal@usepace.fit. We will give you a copy of your data within 45 days of receiving a verified request; if the request is complex, we may take up to 45 more days and will tell you (Section 8.2). We will complete a verified deletion request within 45 days (Section 8.4). If Pace declines a request, you can reply to ask for a second look (see Section 8.9).
 
-If you are a California resident, the California Consumer Privacy Act, as amended by the California Privacy Rights Act ("CCPA"), gives you the rights below. Currently Pace's processing volume and revenue are below the CCPA's applicability thresholds (Cal. Civ. Code § 1798.140(d)). We honor these rights anyway as a matter of operational policy, and we will be required to honor them once Pace meets the thresholds.
+Pace does not sell personal information and does not use it for targeted advertising.
 
-**Categories of personal information collected, sold, and shared.** Sections 2 and 4 of this policy describe the categories collected and the categories of recipients. We do not sell personal information and do not share it for cross-context behavioral advertising.
+Some state laws give their residents further rights. If one of those rights applies to you, Pace honors it.
 
-**Sensitive personal information.** Cal. Civ. Code § 1798.140(ae) defines sensitive personal information to include health information. Pace collects sensitive personal information (specifically, health-related information). We use it only for the purposes described in Section 3 — operating the Services, providing AI coaching, and the other purposes described — and not for any purpose to which California's right to limit use of sensitive personal information would attach.
-
-**California-specific consumer rights.** Right to know, right to delete, right to correct, right to know about sale/sharing (we don't sell or share for behavioral advertising — see Section 4.5), right to opt out of sale/sharing (see Section 8.6), right to limit use of sensitive personal information (not applicable because we do not use sensitive personal information for any purpose beyond providing the Service), right to non-discrimination, right to data portability. To exercise: email legal@usepace.fit.
-
-**Authorized agent.** You may designate an authorized agent to make a request on your behalf. We may require the agent to provide proof of authorization and require you to verify your identity.
-
-**Shine the Light (Cal. Civ. Code § 1798.83).** California residents may request a notice describing categories of personal information shared with third parties for those third parties' direct marketing purposes. Pace does not share personal information with third parties for those parties' direct marketing purposes.
-
-**Automated decision-making (CCPA ADMT regulations effective January 1, 2026).** The CCPA's automated decision-making technology regulations apply to "significant decisions" about consumers — such as the provision or denial of financial services, lending, housing, insurance, education enrollment, employment opportunities, healthcare services, or access to essential goods or services. Pace's AI coach provides general wellness guidance. It does not make significant decisions of any of those types. The Pace coach is not a healthcare provider and does not determine your access to healthcare services. If you have questions about how the coach generates a particular response, email legal@usepace.fit.
-
-### 9.2 Colorado
-
-If you are a Colorado resident, the Colorado Privacy Act gives you rights to access, correct, delete, data portability, opt-out of sale, opt-out of targeted advertising, opt-out of profiling for decisions producing legal or significant effects, and to revoke consent. Colorado requires controllers to honor universal opt-out signals. Pace does not engage in sales, targeted advertising, or significant-effect profiling — see Section 8.6 for the consequence of that fact for your opt-out rights. For other rights, email legal@usepace.fit.
-
-### 9.3 Connecticut
-
-If you are a Connecticut resident, the Connecticut Data Privacy Act, as amended (Conn. Gen. Stat. § 42-526), treats consumer health data as sensitive data requiring opt-in consent. The consent screen described in our Consumer Health Data Privacy Policy obtains that opt-in. Connecticut also gives you rights to access, correct, delete, data portability, and opt-out as described for Colorado above.
-
-**Geofencing.** Conn. Gen. Stat. § 42-526(a)(1)(C) prohibits geofencing within 1,750 feet of any mental health facility or reproductive or sexual health facility. Pace does not implement any geofence and does not use geofencing technology in the app.
-
-### 9.4 Virginia, Utah, Indiana, Iowa, Kentucky, Tennessee, Montana, Delaware, New Hampshire, New Jersey, Oregon, Rhode Island
-
-If you are a resident of any of these states, your state's comprehensive privacy law gives you rights to access, delete, data portability, opt-out of sale, opt-out of targeted advertising, and (in most states) opt-out of profiling for significant-effect decisions, plus a right to appeal denials. Most of these states also give you a right to correct your personal information; Iowa's law currently does not. Pace does not engage in sale, targeted advertising, or significant-effect profiling — see Section 8.6 for the consequence of that fact for your opt-out rights. For other rights, email legal@usepace.fit.
-
-### 9.5 Texas
-
-If you are a Texas resident, the Texas Data Privacy and Security Act (Tex. Bus. & Com. Code Ch. 541) gives you rights to access, correct, delete, data portability, and opt-out of sale, targeted advertising, and profiling. Born in Tokyo Digital LLC currently meets the U.S. Small Business Administration definition of a small business and is therefore exempt from most of the TDPSA's substantive requirements under the small-business exemption that the Texas statute provides. Pace remains prohibited from selling sensitive personal data without consent regardless of that exemption, and Pace does not sell any personal data. We honor the rights above operationally as a matter of policy. To exercise: email legal@usepace.fit.
-
-### 9.6 Maryland
-
-If you are a Maryland resident, the Maryland Online Data Privacy Act (effective October 1, 2025) gives you rights similar to those described above, with stricter limits on the processing of sensitive data and a more demanding data-minimization standard than the Virginia template. Pace's processing limits described in Sections 3 and 4 are designed to satisfy these stricter limits. To exercise rights: email legal@usepace.fit.
-
-### 9.7 Minnesota (Pace's home state)
-
-If you are a Minnesota resident, the Minnesota Consumer Data Privacy Act (Minn. Stat. Ch. 325M) gives you rights to access, correct, delete, data portability, and opt-out of sale, targeted advertising, and profiling. Born in Tokyo Digital LLC currently meets the U.S. Small Business Administration small-business definition and is exempt from most substantive provisions of the MCDPA. Even as an exempt small business, we may not sell sensitive personal data without consent, and we do not sell any personal data.
-
-**Right to question profiling decisions.** Minnesota uniquely gives you the right to question results of profiling that produces legal or similarly significant effects, including the right to be informed of the reason for a particular outcome and to review the data used. Pace's AI coach does not produce decisions with legal or similarly significant effects. If you have questions about how the coach generated a particular response, email legal@usepace.fit and we will explain to the extent we can.
-
-**Contact for Minnesota AG complaints:** Office of the Minnesota Attorney General, 445 Minnesota Street, Suite 600, St. Paul, MN 55101; (651) 296-3353; PrivacyMN.com.
-
-### 9.8 Nebraska
-
-If you are a Nebraska resident, the Nebraska Data Privacy Act provides rights to access, correct, delete, data portability, and opt-out of sale, targeted advertising, and profiling. Pace does not engage in these activities. To exercise other rights, email legal@usepace.fit.
-
-### 9.9 Florida
-
-The Florida Digital Bill of Rights applies primarily to controllers with $1 billion or more in global gross annual revenue. Pace is well below that threshold and is not a covered controller under the FDBR.
-
-### 9.10 Washington — see standalone policy
+### 9.2 Washington (see standalone policy)
 
 Consumer health data of Washington residents is governed by our **Consumer Health Data Privacy Policy** at <https://usepace.fit/health-privacy>, which implements the Washington My Health My Data Act. If you are a Washington consumer, that document is the controlling document for your consumer health data.
 
-### 9.11 Nevada
+### 9.3 Nevada
 
 The Nevada Consumer Health Data Privacy Law (Nev. Rev. Stat., as enacted by SB 370) governs consumer health data of Nevada consumers. Pace does not currently maintain a separate Nevada consumer health data privacy policy. For Nevada-specific consumer health data inquiries, including questions about access, deletion, withdrawal of consent, or appeal, email legal@usepace.fit. We will respond consistent with the Nevada law's requirements as we operationally apply them. Nevada consumers also retain the rights described in this Section 9 to the extent operationally applicable.
+
+### 9.4 Connecticut
+
+If you are a Connecticut resident, our **Consumer Health Data Privacy Policy** at <https://usepace.fit/health-privacy> describes how Pace handles consumer health data.
 
 ---
 
 ## 10. Children's privacy
 
-Pace is intended for adults. You must be 18 or older to use Pace. The Pace consent screen asks you to confirm that you are 18 years of age or older. That screen comes after the onboarding questions, the subscription step, Sign in with Apple (which gives Pace the name and email address Apple provides), and the Apple Health permission prompt. Pace does not read your Apple Health data or send any of your information to an AI service provider before you give your consent on that screen.
+Pace is intended for adults. You must be 18 or older to use Pace. The Pace consent screen asks you to confirm that you are 18 years of age or older. That screen comes after the onboarding questions, the subscription step, Sign in with Apple (which gives Pace the name and email address Apple provides), and the Apple Health permission prompt. Pace does not read your Apple Health data or send any of your information to an AI service provider before you give both permissions on that screen.
 
 We do not knowingly collect personal information from children under 13. The Children's Online Privacy Protection Act (COPPA) and corresponding rules apply to operators of online services directed to children under 13 or those with actual knowledge of collecting personal information from children under 13. Pace is not directed to children under 13.
 
@@ -371,6 +327,7 @@ We may update this policy. When we do:
 
 - For non-material changes (clarifications, contact information updates, typo corrections), we will update the "Last updated" date and the version number at the top of the policy.
 - For material changes (changes to categories of personal information collected, purposes of processing, recipients, retention, or your rights), we will provide notice on usepace.fit at least 30 days before the change takes effect.
+- When a change affects what you consented to, the Pace app shows you a new consent screen before the change applies.
 - For material changes to our handling of consumer health data, our Consumer Health Data Privacy Policy describes how we will obtain new affirmative consent before applying the change.
 
 ---
@@ -381,11 +338,11 @@ The Pace coach is an AI feature that generates personalized wellness guidance. P
 
 **Pace's AI does not make decisions producing legal or similarly significant effects.** Specifically, Pace's AI coach does not determine, and is not a basis for the determination of, your access to financial services, lending, housing, insurance, education enrollment, employment opportunities, healthcare services, or access to essential goods or services. Pace's coach is informational and offers general wellness guidance, not medical diagnosis, prescription, or treatment. Pace offers general wellness guidance and is not a medical professional; decisions about your health and physical limits are your own.
 
-**Human review.** AI-generated coaching guidance is informational. When the coach proposes to log a meal or an exercise, the entry is saved to your log only after you confirm it. Pace also saves some AI-generated content without a confirmation step: your coaching conversation, the notes the coach keeps to remember context, and short summaries of your days. These notes and summaries shape later coach replies. You decide what to do with the guidance itself. Pace's founder may review feedback that you email to us about coaching outputs, and may use it to adjust system behavior.
+**Human review.** AI-generated coaching guidance is informational. When the coach proposes to log a meal or an exercise, the entry is saved to your log only after you confirm it. Pace also saves some AI-generated content without a confirmation step: your coaching conversation, the notes the coach keeps to remember context, and short summaries of your days. These notes and summaries shape later coach replies. You decide what to do with the guidance itself. Pace's founder may review feedback that you email to us about coaching outputs, and may use it to adjust system behavior. If you think an AI-generated reply or estimate is wrong or unsafe, email legal@usepace.fit and a person will review it.
 
 **Right to know about AI processing.** If you want to know what data was sent to which AI provider in connection with a specific coach response, email legal@usepace.fit and we will provide the information we are able to provide.
 
-**California ADMT regulations.** The CCPA's ADMT regulations effective January 1, 2026 apply to businesses meeting the CCPA's applicability thresholds, and apply ADMT-specific consumer notice, opt-out, and access rights effective January 1, 2027 to ADMT used for "significant decisions." As described above, Pace does not currently meet the CCPA thresholds and Pace's AI coaching is not used for "significant decisions" under that regulation. We will update this section as our position evolves.
+**California ADMT regulations.** The CCPA's ADMT regulations effective January 1, 2026 apply to businesses meeting the CCPA's applicability thresholds, and apply ADMT-specific consumer notice, opt-out, and access rights effective January 1, 2027 to ADMT used for "significant decisions." As described above, Pace's AI coaching is not used for "significant decisions" under that regulation. We will update this section as our position evolves.
 
 ---
 
@@ -415,4 +372,4 @@ To report a privacy concern with Pace specifically, please email us first so we 
 
 ---
 
-*Born in Tokyo Digital LLC, EIN 42-2068679. D-U-N-S 145W007149.*
+*Born in Tokyo Digital LLC. D-U-N-S 145007149.*
