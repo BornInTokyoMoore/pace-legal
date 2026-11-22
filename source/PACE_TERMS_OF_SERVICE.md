@@ -2,14 +2,14 @@
 
 **Effective date:** May 3, 2026
 **Last updated:** June 17, 2026
-**Version:** 1.1
+**Version:** 1.2
 **Operator:** Born in Tokyo Digital LLC, a Minnesota limited liability company
 
 ---
 
 ## What this is
 
-These Terms of Service (these "**Terms**") are a contract between you and **Born in Tokyo Digital LLC**, a Minnesota limited liability company (EIN 42-2068679) that operates the Pace iOS app and the related backend services and the website at usepace.fit. We refer to ourselves below as "**Pace**," "**we**," "**us**," or "**our**." We refer to you as "**you**" or "**your**."
+These Terms of Service (these "**Terms**") are a contract between you and **Born in Tokyo Digital LLC**, a Minnesota limited liability company that operates the Pace iOS app and the related backend services and the website at usepace.fit. We refer to ourselves below as "**Pace**," "**we**," "**us**," or "**our**." We refer to you as "**you**" or "**your**."
 
 These Terms govern your use of the Pace app, the Pace backend services, and the Pace website (collectively, the "**Services**"). They contain important provisions about subscription billing, automatic renewal, AI features, health and fitness disclaimers, limitation of liability, dispute resolution by arbitration, a class action waiver, and your right to opt out of arbitration. **Please read them carefully.**
 
@@ -48,7 +48,7 @@ The Pace app is intended for personal, non-commercial use. You may not use the S
 
 ### 2.3 Geographic scope
 
-Pace is operated from the United States and is targeted to U.S. residents. The Pace app is distributed through the Apple App Store, which makes it available in App Store regions globally. If you access the Services from outside the United States, you do so on your own initiative and you are responsible for compliance with the laws of your location.
+Pace is operated from the United States and is targeted to U.S. residents. The Pace app is distributed through the Apple App Store and is offered in the United States only. If you access the Services from outside the United States, you do so on your own initiative and you are responsible for compliance with the laws of your location.
 
 ---
 
@@ -72,7 +72,7 @@ In these Terms:
 
 ### 4.1 Account creation
 
-You create your Pace account using **Sign in with Apple**. We do not see, store, or process your Apple ID password — Apple handles authentication. We receive a Sign in with Apple identifier and the email address you authorize Apple to share with us (which may be Apple's relay address).
+You create your Pace account using **Sign in with Apple**. We do not see, store, or process your Apple ID password — Apple handles authentication. We receive a Sign in with Apple identifier and the name and email address you authorize Apple to share with us (the email address may be Apple's relay address).
 
 ### 4.2 Account security
 
@@ -84,7 +84,7 @@ Each Pace account is for an individual person. You may not share your account wi
 
 ### 4.4 Account deletion
 
-You can delete your Pace account at any time from in-app Settings. When you delete your account, we delete your account data from our active production database systems and revoke your Apple Sign In refresh token, and we instruct our processors to delete data associated with your account, all as further described in our Privacy Policy. **Deleting your Pace account does not by itself cancel your Subscription** — see Section 5.7 below for how to cancel your Subscription.
+You can delete your Pace account at any time from in-app Settings. When you delete your account, we delete your account data from our active production database systems and revoke your Apple Sign In refresh token, and we ask RevenueCat and PostHog to delete the records they hold under your account identifier. We do not send deletion requests to our AI service providers or to Sentry, and the AI service providers keep requests under their own retention periods, all as further described in our Privacy Policy. Deleting your Pace account does not delete the AI service providers' copies. **Deleting your Pace account does not by itself cancel your Subscription** — see Section 5.7 below for how to cancel your Subscription.
 
 ---
 
@@ -103,7 +103,7 @@ Subscription pricing is, for U.S. customers as of the effective date of these Te
 - **$2.99 per week**, billed weekly through Apple, with a 3-day free trial available to first-time subscribers; or
 - **$119.99 per year**, billed annually through Apple, with a 3-day free trial available to first-time subscribers.
 
-Pricing in other countries and regions may differ and is set by Apple based on Apple's pricing tiers. The exact price you will be charged in your region is displayed by Apple before you complete the in-app purchase.
+The Pace app is currently offered for sale only in the United States. The exact price you will be charged is displayed by Apple before you complete the in-app purchase.
 
 ### 5.3 Apple is the payment processor and merchant of record
 
@@ -123,7 +123,7 @@ You can review the trial end date and the date you will first be charged in your
 
 **Your Subscription will automatically renew at the end of each billing period at the then-current price**, charged by Apple, unless you cancel before the renewal date. **Weekly Subscriptions renew weekly. Annual Subscriptions renew annually.** To avoid being charged at the next renewal, you must cancel through Apple at least 24 hours before the renewal date.
 
-Apple sends pre-renewal notifications in accordance with Apple's standard practice. As of the effective date of these Terms, Apple's standard practice is to notify subscribers approximately 30 days before annual renewals, approximately 24 hours before trial-to-paid conversions, and (in some cases) before other renewals.
+Apple may send renewal notices and receipts under its own policies, and Pace does not control whether or when Apple sends them. The Pace paywall shows the price before you subscribe, and the app may remind you before a free trial ends if you allow notifications.
 
 We may also send additional in-app or email reminders.
 
@@ -156,7 +156,7 @@ Deleting your Pace account does not cancel your Subscription. To cancel your Sub
 
 ### 5.10 State autorenewal law compliance
 
-We design our Subscription disclosures, paywall flow, and cancellation paths to comply with the U.S. federal Restore Online Shoppers' Confidence Act (15 U.S.C. § 8401 et seq.) and state automatic renewal laws (including the California Automatic Renewal Law, Cal. Bus. & Prof. Code §§ 17600 et seq., as amended). The Apple in-app purchase system handles billing, renewal notification, and cancellation in a manner designed to satisfy those requirements.
+We design our Subscription disclosures, paywall flow, and cancellation paths to comply with the U.S. federal Restore Online Shoppers' Confidence Act (15 U.S.C. § 8401 et seq.) and state automatic renewal laws (including the California Automatic Renewal Law, Cal. Bus. & Prof. Code §§ 17600 et seq., as amended). Apple's in-app purchase system handles billing and cancellation under Apple's own rules.
 
 ---
 
@@ -242,7 +242,7 @@ You acknowledge and agree that:
 
 ### 9.3 You are the affirmative actor — confirmation cards and review
 
-Pace's design requires you to review and confirm AI-generated entries before they are saved to your account. When the Coach proposes to log an exercise, update your daily targets, or take any other action that writes data to your account, the app presents a confirmation card. **No data is written to your account from an AI Feature without your affirmative confirmation through the in-app interface.**
+Pace's design requires you to review and confirm the meals and exercises the Coach proposes before they are saved to your food or exercise log. When the Coach proposes to log a meal or an exercise, the app presents a confirmation card, and the entry is saved only after you tap Confirm. Pace also stores some AI-generated content without a confirmation step, including your coaching conversation and the short memory notes and daily summaries the Coach keeps to personalize later replies.
 
 By tapping "Confirm" on a confirmation card — or by accepting an AI-generated food log, nutrition entry, or exercise entry presented to you for review — you take responsibility for the accuracy of the resulting record.
 
@@ -277,7 +277,7 @@ Pace is a general wellness and lifestyle service. **Pace is not a doctor, dietit
 
 ### 10.2 The Coach is not a medical professional
 
-The Coach is an AI assistant. It is not a licensed medical, nutritional, fitness, or mental health professional. It does not know your full medical history, medications, allergies, conditions, or circumstances. **The Coach does not, and cannot, diagnose, treat, prescribe for, or counsel you about any health condition.** Statements the Coach makes that sound like advice are general wellness information, not medical advice.
+The Coach is an AI assistant. It is not a licensed medical, nutritional, fitness, or mental health professional. It does not know your full medical history, medications, allergies, conditions, or circumstances. **The Coach is not designed to diagnose, treat, prescribe for, or counsel you about any health condition, and you should not use it for that purpose.** Statements the Coach makes that sound like advice are general wellness information, not medical advice.
 
 ### 10.3 Consult a professional before changing diet, training, or sleep
 
@@ -301,7 +301,7 @@ Calorie tracking, macro tracking, and goal-driven nutrition apps can be harmful 
 
 If you are using Pace and notice that the experience is contributing to anxiety about food, restrictive patterns, compulsive behavior, or other distress, stop using Pace and speak with a qualified professional.
 
-If you or someone you know is struggling with an eating disorder, contact the **National Alliance for Eating Disorders Helpline at 1-866-662-1235** (U.S.) or visit <https://www.allianceforeatingdisorders.com/find-help> to find support.
+If you or someone you know is struggling with an eating disorder, contact the **National Alliance for Eating Disorders Helpline at 1-866-662-1235** (U.S., Monday to Friday, 9:00 am to 7:00 pm EST) or visit <https://www.allianceforeatingdisorders.com/find-treatment/> to find support. For help at any hour, call or text **988**.
 
 ### 10.6 In an emergency
 
@@ -317,18 +317,20 @@ Pace provides the Services for general wellness purposes only. We do not warrant
 
 The Services depend on third-party services. As of the effective date of these Terms, our principal third-party providers include:
 
-- **AI service providers:** Anthropic PBC (Claude), Google LLC (Gemini, accessed via OpenRouter, Inc.), OpenRouter, Inc., and OpenAI, OpC. (text embeddings)
+- **AI service providers:** Anthropic, PBC (Claude), Google LLC (Gemini, accessed via OpenRouter, Inc.), OpenRouter, Inc., and OpenAI OpCo, LLC (text embeddings)
 - **Infrastructure providers:** Supabase, Inc. (database and authentication), Render Services, Inc. (backend hosting)
 - **Subscription state aggregator:** RevenueCat, Inc.
-- **Analytics:** PostHog Inc. (product-usage events, pseudonymous; tied to a random account identifier, never health data)
-- **Crash reporting:** Functional Software, Inc. d/b/a Sentry
+- **Analytics:** PostHog, Inc. (product-usage events, pseudonymous; sent only if you turn on "Help improve Pace", which is optional and off by default; PostHog receives which screens and features you use, tied to your Pace account ID, not your name or email)
+- **Crash and error reporting:** Functional Software, Inc. (Sentry) (Pace's servers send technical error reports, with names, email addresses, account IDs, and message text removed, to Sentry for every account, so Pace can find and fix faults; and, only if you turn on "Help improve Pace", Sentry receives technical crash and error details from the app, with no name, email address, or account ID, but with a number that identifies your installation of the app)
 - **Apple, Inc.** for App Store distribution, Sign in with Apple, in-app purchase, and HealthKit
+
+Pace uses infrastructure providers (a database, app hosting, subscription billing, and error reporting) under their business terms to operate the app. Under their business terms and the settings Pace has chosen, the AI service providers do not use your data to train their AI models. Pace works fully whether or not you turn on "Help improve Pace", and you can turn it on or off anytime in Settings > Privacy. Pace does not send the contents of your health or food logs to PostHog or Sentry, and this data is never used for advertising.
 
 Our Privacy Policy and Consumer Health Data Privacy Policy describe these third parties and what data they receive.
 
 Your use of any third-party service in connection with Pace may be subject to that third party's terms. We are not responsible for third-party services, their availability, their accuracy, their performance, or their handling of your data beyond what we have described in our Privacy Policy and Consumer Health Data Privacy Policy.
 
-**HealthKit data flows to Anthropic for AI coaching.** When you authorize Pace to read HealthKit data and you interact with the Pace coach, Pace transmits to Anthropic, PBC processed contextual summaries derived from your HealthKit data (for example, recent sleep summaries, recent activity summaries, and recent recovery markers) so the coach can provide you with personalized responses. **Pace does not transmit raw, full-history HealthKit exports, and does not transmit HealthKit-derived context to Anthropic passively or in the background.** Pace does not use HealthKit data for advertising, marketing, profiling unrelated to the Services, training AI models, sale, sharing for cross-context behavioral advertising, or any purpose other than providing the Services to you. This use is consistent with Apple's App Review Guideline 5.1.3, which permits the use of HealthKit data to "[improve] health, medical, and fitness management." Anthropic operates as Pace's processor under a written agreement; Anthropic's commercial API terms state that customer API content is not used to train Anthropic's models by default. Your acceptance of these Terms (and the Pace consent screen referenced in Section 1) constitutes your agreement to this transmission. Our Privacy Policy and Consumer Health Data Privacy Policy describe these flows in detail.
+**HealthKit data flows to Anthropic for AI coaching.** If you authorize Pace to read HealthKit data, Pace transmits to Anthropic, PBC processed contextual summaries derived from your HealthKit data (for example, recent sleep summaries, recent activity summaries, and recent recovery markers) so the coach can provide you with personalized responses and briefings. **Pace does not transmit raw, full-history HealthKit exports.** Pace sends summaries of your Apple Health data to Anthropic when you message the coach and when you open the Home or Coach screen and Pace prepares a briefing. After you message the coach, Pace's servers also process that conversation to save notes and summaries. Pace does not send Apple Health data to an AI provider while the app is closed. Pace does not use HealthKit data for advertising, marketing, profiling unrelated to the Services, training AI models, sale, sharing for cross-context behavioral advertising, or any purpose other than providing the Services to you. This use is consistent with Apple's App Review Guideline 5.1.3, which permits the use of HealthKit data to "[improve] health, medical, and fitness management." Pace uses Anthropic's API, and Anthropic's published commercial terms for that API incorporate Anthropic's data processing addendum. Under its business terms and the settings Pace has chosen, Anthropic does not use your data to train its AI models. Your permission for Pace to share data with Anthropic, Google (through OpenRouter), and OpenAI, described in Section 13, covers this transmission. Our Privacy Policy and Consumer Health Data Privacy Policy describe these flows in detail.
 
 Apple HealthKit data flows are governed by Apple's HealthKit framework on your device. You control HealthKit permissions through iOS Settings → Privacy & Security → Health.
 
@@ -342,7 +344,7 @@ The Services — including the Pace app, the Pace backend, the website at usepac
 
 ### 12.2 Open-source and licensed third-party content
 
-The Services include content licensed from third parties. Pace uses U.S. Department of Agriculture FoodData Central data, which is in the public domain in the United States. Pace uses Open Food Facts data, licensed under the Open Database License (ODbL). Pace uses third-party software libraries under their respective open-source licenses. Use of these components in connection with the Services is permitted under their respective licenses.
+The Services include content licensed from third parties. Pace uses U.S. Department of Agriculture FoodData Central data, which is in the public domain in the United States. Pace uses data from Open Food Facts (<https://openfoodfacts.org>), made available under the Open Database License (ODbL), with individual contents under the Database Contents License. Pace uses third-party software libraries under their respective open-source licenses. Use of these components in connection with the Services is permitted under their respective licenses.
 
 ### 12.3 Copyright complaints
 
@@ -353,6 +355,8 @@ If you believe content in the Services infringes your copyright, send a notice t
 ## 13. Privacy
 
 Your privacy is governed by our **Privacy Policy** at <https://usepace.fit/privacy> and, for consumer health data of Washington residents and consumers whose consumer health data is collected in Washington, by our **Consumer Health Data Privacy Policy** at <https://usepace.fit/health-privacy>. Both documents are incorporated into these Terms by reference.
+
+The Pace app asks you for two separate permissions: your explicit permission for Pace to collect and process your data so Pace can coach you, and, as its own affirmative act, your explicit permission for Pace to share data with Anthropic, Google (through OpenRouter), and OpenAI for the purposes described in our Privacy Policy and Consumer Health Data Privacy Policy. The permission to share is separate from your permission for Pace to collect your data. You can withdraw these permissions at any time in Settings, under Privacy, with Withdraw consent. Pace cannot coach you without them. Pace never uses your health data for advertising, and never sells it.
 
 If there is a conflict between these Terms and our Privacy Policy or Consumer Health Data Privacy Policy with respect to the handling of personal information, the privacy documents control.
 
@@ -586,7 +590,7 @@ Pace is solely responsible for any product warranties for the Pace app, whether 
 
 ### 21.5 Product claims
 
-**Pace, not Apple, is responsible for addressing any claim by you or any third party relating to the Pace app or your possession or use of the Pace app**, including but not limited to: (i) product liability claims; (ii) any claim that the Pace app fails to conform to any applicable legal or regulatory requirement; and (iii) claims arising under consumer protection, privacy, or similar legislation. These Terms do not limit Pace's liability beyond what is permitted by applicable law.
+**Pace, not Apple, is responsible for addressing any claim by you or any third party relating to the Pace app or your possession or use of the Pace app**, including but not limited to: (i) product liability claims; (ii) any claim that the Pace app fails to conform to any applicable legal or regulatory requirement; and (iii) claims arising under consumer protection, privacy, or similar legislation, including in connection with the Pace app's use of the HealthKit framework. These Terms do not limit Pace's liability beyond what is permitted by applicable law.
 
 ### 21.6 Intellectual property rights
 
@@ -598,7 +602,7 @@ You represent and warrant that: (i) you are not located in a country that is sub
 
 ### 21.8 Developer name and address
 
-The "Application Provider" of the Pace app is Born in Tokyo Digital LLC, EIN 42-2068679, at the address listed in Section 23 of these Terms. You may contact Pace by email at legal@usepace.fit for any matter relating to the Pace app, including legal, privacy, and support inquiries.
+The "Application Provider" of the Pace app is Born in Tokyo Digital LLC, at the address listed in Section 23 of these Terms. You may direct support requests about the Pace app to support@usepace.fit, and questions, complaints, claims, legal notices, and privacy inquiries to legal@usepace.fit.
 
 ### 21.9 Third-party terms
 
@@ -666,11 +670,11 @@ Except for Apple's status as a third-party beneficiary under Section 21.10, thes
 
 ## 23. Contact
 
-For legal notices, questions about these Terms, privacy questions, support requests, and to opt out of arbitration:
+For support requests, email support@usepace.fit. For legal notices, claims, questions about these Terms, privacy questions, and to opt out of arbitration:
 
 **Email:** legal@usepace.fit
 
-We do not currently provide phone support. For all matters covered by these Terms, please use the email address above.
+We do not currently provide phone support. For all matters covered by these Terms, please use the email addresses above.
 
 **Mail:**
 Born in Tokyo Digital LLC
@@ -680,4 +684,4 @@ Minnetrista, MN 55331
 
 ---
 
-*Born in Tokyo Digital LLC, EIN 42-2068679. D-U-N-S 145W007149.*
+*Born in Tokyo Digital LLC. D-U-N-S 145W007149.*
