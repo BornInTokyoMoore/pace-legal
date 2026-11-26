@@ -1,7 +1,7 @@
 # Pace Consumer Health Data Privacy Policy
 
 **Effective date:** May 3, 2026
-**Last updated:** June 12, 2026
+**Last updated:** November 25, 2026
 **Version:** 1.2
 **Applies to:** Washington State residents and consumers whose consumer health data is collected in Washington
 

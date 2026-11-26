@@ -8,6 +8,9 @@
 !/health-privacy.html
 !/terms.html
 !/safety.html
+!/support.html
+!/robots.txt
+!/sitemap.xml
 !/assets/
 /assets/*
 !/assets/pace-app-icon.svg
@@ -19,7 +22,13 @@
 !/assets/fonts/Inter-latin.woff2
 !/assets/fonts/InterVariable.woff2
 !/assets/fonts/OFL.txt
-# Real app captures, when they exist: uncomment the next three lines and list each file.
-# !/assets/captures/
-# /assets/captures/*
-# !/assets/captures/score-home.webp
+# Real app captures, placed by place_captures.py: the folder exception first, then one line per approved file.
+!/assets/captures/
+/assets/captures/*
+!/assets/captures/score-home.webp
+# Illustrations (r10): generated food photo for the labelled example. Not app captures. Listed by hand.
+!/assets/illustrations/
+/assets/illustrations/*
+!/assets/illustrations/lunch-overhead-960.avif
+!/assets/illustrations/lunch-overhead-960.webp
+!/assets/illustrations/lunch-overhead-480.webp

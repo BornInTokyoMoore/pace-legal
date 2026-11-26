@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pace for iPhone | One score. One coach.</title>
-  <meta name="description" content="Pace reads sleep, workouts and weight from Apple Health. Log food in Pace, see your score for the previous day and ask the coach about your day.">
+  <title>Pace for iPhone | Apple Health and food logging in one score</title>
+  <meta name="description" content="Log meals in Pace and read sleep and workouts from Apple Health. See a Pace Score for the previous day and ask the AI coach about your day.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://usepace.fit/">
   <meta name="theme-color" content="#FAF8F5" media="(prefers-color-scheme: light)">
@@ -14,16 +14,16 @@
   <link rel="icon" type="image/svg+xml" href="/assets/pace-app-icon.svg">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Pace for iPhone | One score. One coach.">
-  <meta property="og:description" content="Pace reads sleep, workouts and weight from Apple Health. Log food in Pace, see your score for the previous day and ask the coach about your day.">
+  <meta property="og:title" content="Pace for iPhone | Apple Health and food logging in one score">
+  <meta property="og:description" content="Log meals in Pace and read sleep and workouts from Apple Health. See a Pace Score for the previous day and ask the AI coach about your day.">
   <meta property="og:url" content="https://usepace.fit/">
   <meta property="og:image" content="https://usepace.fit/assets/pace-share.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Pace icon and the line: All your fitness data. One score. One coach. For iPhone.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Pace for iPhone | One score. One coach.">
-  <meta name="twitter:description" content="Pace reads sleep, workouts and weight from Apple Health. Log food in Pace, see your score for the previous day and ask the coach about your day.">
+  <meta name="twitter:title" content="Pace for iPhone | Apple Health and food logging in one score">
+  <meta name="twitter:description" content="Log meals in Pace and read sleep and workouts from Apple Health. See a Pace Score for the previous day and ask the AI coach about your day.">
   <meta name="twitter:image" content="https://usepace.fit/assets/pace-share.png">
   <meta name="twitter:image:alt" content="Pace icon and the line: All your fitness data. One score. One coach. For iPhone.">
   <script>
@@ -57,9 +57,8 @@
       <a class="brand" href="/">Pace</a>
       <nav class="home-nav" aria-label="Main navigation">
         <a class="nav-how" href="#how-it-works">How it works</a>
-        <a class="nav-optional nav-limits" href="#limits">Limits</a>
         <a class="nav-optional nav-price" href="#price">Price</a>
-        <a href="#support">Support</a>
+        <a href="/support">Support</a>
         <a class="nav-download" id="header-download" hidden>Download</a>
       </nav>
     </div>
@@ -67,71 +66,74 @@
 
   <main id="main">
 
-    <section class="hero frame" aria-labelledby="hero-title">
-      <img class="hero-icon" src="/assets/pace-app-icon.svg" width="104" height="104" alt="Pace app icon">
+    <section class="hero frame hero-with-capture" aria-labelledby="hero-title">
+      <img class="hero-icon" src="/assets/pace-app-icon.svg" width="96" height="96" alt="Pace app icon">
       <h1 id="hero-title">
         <span class="h1-line"><span class="nb">All your</span> <span class="nb">fitness data.</span></span>
-        <span class="h1-line"><span class="nb">One score.</span> <span class="nb">One <em>coach.</em></span></span>
+        <span class="h1-line"><span class="nb">One <em>score.</em></span> <span class="nb">One coach.</span></span>
       </h1>
-      <p class="hero-sub">Your watch has your sleep and training. Tell Pace what you ate. <span class="nb">Get one score for your day.</span></p>
-      <p class="hero-compat">Works with data from WHOOP, Oura and Garmin through Apple Health.</p>
-      <p class="hero-status"><span id="hero-availability">Coming soon to iPhone®</span><span id="hero-region">, <span class="nb">in the United States.</span></span></p>
-      <p class="hero-terms" id="hero-terms" hidden></p>
-      <a class="story-link" href="#how-it-works">See how it works</a>
-      <!-- CAPTURE SLOT H. Screen needed: the home screen showing yesterday's Pace Score and the four pillar names.
-           To switch it on:
-           1. Save the real capture as /assets/captures/score-home.webp (780 px wide, under 200 KB).
-           2. Add the class hero-with-capture to the hero section that contains this comment.
-           3. In .assetsignore, uncomment the captures lines and list the file.
-           4. Delete this comment's first six lines and its last line so the figure below becomes live, set height to the image's real height, and write the alt text. Keep it eager: this image is never lazy loaded.
+      <p class="hero-sub">Log your meals in Pace. Bring in sleep, workouts and weight from Apple Health. Ask the coach about the day ahead.</p>
+      <div class="hero-facts">
+        <div class="hero-cta">
+          <p class="hero-status"><span id="hero-availability">Coming soon to iPhone®</span><span id="hero-region">, <span class="nb">in the United States.</span></span></p>
+          <a class="story-link" href="#how-it-works">See how it works</a>
+        </div>
+        <p class="hero-terms" id="hero-terms" hidden></p>
+        <p class="hero-deadline" hidden>The free trial is for first-time subscribers. To avoid being charged, cancel at least 24 hours before the trial or the current period ends. <a href="/terms#section-5">Trial, renewal and cancellation terms</a></p>
+        <p class="hero-compat">Works with data from any device synced to Apple Health.</p>
+      </div>
+      <!-- CAPTURE SLOT H placed: score-home.webp, sha256 14f75a73 -->
       <figure class="capture">
-        <img src="/assets/captures/score-home.webp" width="780" height="1695" decoding="async" fetchpriority="high" alt="WRITE ONE SENTENCE DESCRIBING THE SCREEN">
+        <img src="/assets/captures/score-home.webp" width="780" height="594" decoding="async" fetchpriority="high" alt="Pace Score 83, On pace, for Monday, November 16. Nutrition 75, Energy 100, Training 66 and Sleep 96.">
+        <figcaption>Example day in Pace.</figcaption>
       </figure>
-      END CAPTURE SLOT H -->
+      <!-- END CAPTURE SLOT H -->
+      <!-- Score replica for dark mode (hand-written, r9, founder allowance 25 Nov 2026). Same example day as slot H. Not owned by place_captures.py. -->
+      <figure class="capture score-replica" hidden>
+        <svg viewBox="0 0 440 335" role="img" aria-label="Pace Score 83, On pace, for Monday, November 16. Nutrition 75, Energy 100, Training 66 and Sleep 96.">
+          <g aria-hidden="true">
+            <circle class="sr-track" cx="220" cy="123.5" r="100" fill="none" stroke-width="15"/>
+            <circle class="sr-fill-stroke" cx="220" cy="123.5" r="100" fill="none" stroke-width="15" stroke-linecap="round" stroke-dasharray="521.5 628.32" transform="rotate(-90 220 123.5)"/>
+            <text class="sr-number" x="220" y="130">83</text>
+            <text class="sr-status" x="220" y="159.7">On pace</text>
+            <text class="sr-date" x="220" y="245.8">Mon, Nov 16</text>
+            <!-- four pillars: column x 20, 123, 226, 329; width 91; centers 65.5, 168.5, 271.5, 374.5 -->
+            <text class="sr-name" x="65.5" y="281.4">Nutrition</text>
+            <text class="sr-value" x="65.5" y="305.3">75</text>
+            <rect class="sr-track-fill" x="20" y="313.33" width="91" height="6" rx="3"/>
+            <rect class="sr-fill" x="20" y="313.33" width="68.25" height="6" rx="3"/>
+            <text class="sr-name" x="168.5" y="281.4">Energy</text>
+            <text class="sr-value" x="168.5" y="305.3">100</text>
+            <rect class="sr-track-fill" x="123" y="313.33" width="91" height="6" rx="3"/>
+            <rect class="sr-fill" x="123" y="313.33" width="91" height="6" rx="3"/>
+            <text class="sr-name" x="271.5" y="281.4">Training</text>
+            <text class="sr-value" x="271.5" y="305.3">66</text>
+            <rect class="sr-track-fill" x="226" y="313.33" width="91" height="6" rx="3"/>
+            <rect class="sr-fill" x="226" y="313.33" width="60.06" height="6" rx="3"/>
+            <text class="sr-name" x="374.5" y="281.4">Sleep</text>
+            <text class="sr-value" x="374.5" y="305.3">96</text>
+            <rect class="sr-track-fill" x="329" y="313.33" width="91" height="6" rx="3"/>
+            <rect class="sr-fill" x="329" y="313.33" width="87.36" height="6" rx="3"/>
+          </g>
+        </svg>
+        <figcaption>Example day in Pace.</figcaption>
+      </figure>
     </section>
 
     <section id="how-it-works" class="day" aria-labelledby="day-title">
-      <h2 id="day-title" class="section-title frame">One day with Pace</h2>
-
-      <article class="band band-day">
-        <div class="band-inner frame">
-          <p class="band-label">During the day</p>
-          <h3>Log food in a sentence.</h3>
-          <p class="band-text">Or use a photo, a label or a barcode. Photo estimates are estimates, and you can correct one in a tap.</p>
-          <!-- CAPTURE SLOT A. Screen needed: food entry by sentence, showing the typed sentence and the logged meal name, cropped above any nutrient figures.
-               To switch it on:
-               1. Save the real capture as /assets/captures/food-sentence.webp (780 px wide, under 200 KB).
-               2. Add the class band-with-capture to the article that contains this comment.
-               3. In .assetsignore, uncomment the captures lines and list the file.
-               4. Delete this comment's first six lines and its last line so the figure below becomes live, set height to the image's real height, and write the alt text.
-          <figure class="capture">
-            <img src="/assets/captures/food-sentence.webp" width="780" height="1695" loading="lazy" decoding="async" alt="WRITE ONE SENTENCE DESCRIBING THE SCREEN">
-          </figure>
-          END CAPTURE SLOT A -->
-        </div>
-      </article>
-
-      <article class="band band-night">
-        <div class="band-inner frame">
-          <p class="band-label">Overnight</p>
-          <h3>Your watch records your sleep.</h3>
-          <p class="band-text">Your watch, ring or strap records your sleep as usual. Apple Health keeps it with your workouts and weight, and Pace reads all three from there.</p>
-        </div>
-      </article>
-
-      <div class="dawn" aria-hidden="true">
-        <svg class="dawn-mark" viewBox="0 0 1024 1024" width="160" height="160" aria-hidden="true" focusable="false">
-          <path d="M 252,710 C 303,631 361,542 455,542 H 481 C 549,542 598,494 647,426"
-                fill="none" stroke="#FFFFFF" stroke-width="73" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="734" cy="312" r="73" fill="#FFFFFF"/>
-        </svg>
+      <div class="day-head frame">
+        <h2 id="day-title" class="section-title">One day with Pace</h2>
       </div>
 
       <article class="band band-morning">
         <div class="band-inner frame">
-          <p class="band-label">The next morning</p>
-          <h3>One score for yesterday.</h3>
-          <p class="band-text">Your Pace Score runs from 0 to 100, across four pillars: Nutrition, Energy, Training and Sleep.</p>
+          <p class="band-label">In the morning</p>
+          <div class="band-copy">
+            <h3>One score to start your day.</h3>
+            <p class="band-text">Your Pace Score covers the day before and last night’s sleep. It runs from <span class="nb">0 to 100</span>, and a status word such as <span class="nb">“On pace”</span> comes with it.</p>
+            <p class="band-text">Four pillars show what shaped it.</p>
+          </div>
+          <!-- CAPTURE SLOT D retired, 25 Nov 2026: the no-score note was removed at the founder's request. Never filled (place_captures.py lists D under NEVER). -->
           <!-- CAPTURE SLOT B. Screen needed: score detail with the four pillars, Energy shown by name with no intake or burn numbers visible.
                To switch it on:
                1. Save the real capture as /assets/captures/score-pillars.webp (780 px wide, under 200 KB).
@@ -142,111 +144,234 @@
             <img src="/assets/captures/score-pillars.webp" width="780" height="1695" loading="lazy" decoding="async" alt="WRITE ONE SENTENCE DESCRIBING THE SCREEN">
           </figure>
           END CAPTURE SLOT B -->
+          <!-- r11: score example (hand-written). The score ring and the four pillar bars of the hero score view, same geometry and the same example day as slot H: score 83, "On pace". Not an app capture and not owned by place_captures.py. -->
+          <figure class="score-example">
+            <div class="score-ring">
+              <svg viewBox="112.5 16 215 215" role="img" aria-label="Pace Score 83, On pace.">
+                <g aria-hidden="true">
+                  <circle class="sx-track" cx="220" cy="123.5" r="100" fill="none" stroke-width="15"/>
+                  <circle class="sx-arc" cx="220" cy="123.5" r="100" fill="none" stroke-width="15" stroke-linecap="round" stroke-dasharray="521.5 628.32" transform="rotate(-90 220 123.5)"/>
+                  <text class="sx-number" x="220" y="130">83</text>
+                  <text class="sx-status" x="220" y="159.7">On pace</text>
+                </g>
+              </svg>
+            </div>
+            <div class="pillar-strip">
+              <svg viewBox="20 0 400 53.33" role="img" aria-label="The four pillars for the example day: Nutrition 75, Energy 100, Training 66 and Sleep 96.">
+                <g aria-hidden="true">
+                  <text class="ps-name" x="65.5" y="15.4">Nutrition</text>
+                  <text class="ps-value" x="65.5" y="39.3">75</text>
+                  <rect class="ps-track" x="20" y="47.33" width="91" height="6" rx="3"/>
+                  <rect class="ps-fill" x="20" y="47.33" width="68.25" height="6" rx="3"/>
+                  <text class="ps-name" x="168.5" y="15.4">Energy</text>
+                  <text class="ps-value" x="168.5" y="39.3">100</text>
+                  <rect class="ps-track" x="123" y="47.33" width="91" height="6" rx="3"/>
+                  <rect class="ps-fill" x="123" y="47.33" width="91" height="6" rx="3"/>
+                  <text class="ps-name" x="271.5" y="15.4">Training</text>
+                  <text class="ps-value" x="271.5" y="39.3">66</text>
+                  <rect class="ps-track" x="226" y="47.33" width="91" height="6" rx="3"/>
+                  <rect class="ps-fill" x="226" y="47.33" width="60.06" height="6" rx="3"/>
+                  <text class="ps-name" x="374.5" y="15.4">Sleep</text>
+                  <text class="ps-value" x="374.5" y="39.3">96</text>
+                  <rect class="ps-track" x="329" y="47.33" width="91" height="6" rx="3"/>
+                  <rect class="ps-fill" x="329" y="47.33" width="87.36" height="6" rx="3"/>
+                </g>
+              </svg>
+            </div>
+            <figcaption>Example day in Pace.</figcaption>
+          </figure>
         </div>
       </article>
 
-      <article class="band band-coach">
+      <article class="band band-day band-with-example">
         <div class="band-inner frame">
-          <p class="band-label">Any time</p>
-          <h3>Ask the coach about your day.</h3>
-          <p class="band-text">The coach is an AI assistant. It answers questions about your own day from the data in your account. It can also log a workout from a sentence, and the workout is saved after you confirm it.</p>
-          <!-- CAPTURE SLOT C. Screen needed: one real question and the real answer from the same seeded day.
-               To switch it on:
-               1. Save the real capture as /assets/captures/coach-answer.webp (780 px wide, under 200 KB).
-               2. Add the class band-with-capture to the article that contains this comment.
-               3. In .assetsignore, uncomment the captures lines and list the file.
-               4. Delete this comment's first six lines and its last line so the figure below becomes live, set height to the image's real height, and write the alt text.
-          <figure class="capture">
-            <img src="/assets/captures/coach-answer.webp" width="780" height="1695" loading="lazy" decoding="async" alt="WRITE ONE SENTENCE DESCRIBING THE SCREEN">
+          <p class="band-label">When you eat</p>
+          <div class="band-copy">
+            <h3>Log food with a picture.</h3>
+            <p class="band-text">Or describe it in natural language. Pace estimates the nutrition, and you check it before it is saved.</p>
+            <p class="band-text">Protein, carbs and fat add up against your daily targets.</p>
+          </div>
+          <!-- CAPTURE SLOT A retired, r10, 25 Nov 2026: the food sentence screenshot is replaced by the illustration below. food-sentence.webp stays approved for the Store only. -->
+          <!-- r10: photo to macros illustration (hand-written). Not an app capture: no phone frame, no app screen, a generated food photo and example numbers.
+               Keep the label above it and the caution line under it. Its images live in /assets/illustrations/, never in /assets/captures/. -->
+          <figure class="food-example">
+            <figcaption class="food-example-label">Illustrative example. Estimates vary.</figcaption>
+            <ol class="food-steps" role="list">
+              <li class="food-step food-step-photo">
+                <p class="food-step-name">Photo</p>
+                <picture>
+                  <source type="image/avif" srcset="/assets/illustrations/lunch-overhead-960.avif">
+                  <source type="image/webp" srcset="/assets/illustrations/lunch-overhead-480.webp 480w, /assets/illustrations/lunch-overhead-960.webp 960w" sizes="(min-width: 60rem) 416px, (min-width: 44rem) 352px, calc(100vw - 40px)">
+                  <img src="/assets/illustrations/lunch-overhead-960.webp" width="960" height="720" loading="lazy" decoding="async" alt="Overhead photo of a plate of grilled chicken, brown rice, broccoli and tomatoes. Illustrative example.">
+                </picture>
+              </li>
+              <li class="food-step food-step-estimate">
+                <p class="food-step-name">Estimate</p>
+                <p class="food-meal">Chicken, brown rice and broccoli</p>
+                <dl class="food-macros">
+                  <div><dt>Calories</dt><dd>560</dd></div>
+                  <div><dt>Protein</dt><dd>45 g</dd></div>
+                  <div><dt>Carbs</dt><dd>55 g</dd></div>
+                  <div><dt>Fat</dt><dd>18 g</dd></div>
+                </dl>
+              </li>
+              <li class="food-step food-step-check">
+                <p class="food-step-name">You check it</p>
+              </li>
+              <li class="food-step food-step-saved">
+                <p class="food-step-name">Saved</p>
+              </li>
+            </ol>
+            <p class="food-caution">Example numbers. Estimates can be wrong, so check them before you save.</p>
           </figure>
-          END CAPTURE SLOT C -->
         </div>
       </article>
-    </section>
 
-    <section id="limits" class="limits frame" aria-labelledby="limits-title">
-      <h2 id="limits-title" class="section-title">What Pace does not do</h2>
-      <ul class="limit-list" role="list">
-        <li>
-          <h3>No made-up scores</h3>
-          <p>A day gets a score once enough food is logged for it, and the score arrives the next morning, so there is no score to see on install day. A day without enough food logged stays blank. An honest blank beats a <span class="nb">made-up</span> number.</p>
-          <!-- CAPTURE SLOT D (optional). Screen needed: a day with no score, showing the app's own blank state.
-               To switch it on:
-               1. Save the real capture as /assets/captures/no-score-day.webp (780 px wide, under 200 KB).
-               2. Add the class limit-with-capture to the list item that contains this comment.
-               3. In .assetsignore, uncomment the captures lines and list the file.
-               4. Delete this comment's first six lines and its last line so the figure below becomes live, set height to the image's real height, and write the alt text.
-          <figure class="capture">
-            <img src="/assets/captures/no-score-day.webp" width="780" height="1695" loading="lazy" decoding="async" alt="WRITE ONE SENTENCE DESCRIBING THE SCREEN">
+      <article class="band band-coach band-with-example">
+        <div class="band-inner frame">
+          <p class="band-label">Before you train</p>
+          <div class="band-copy">
+            <h3>Ask the coach about today.</h3>
+            <p class="band-text">The coach is an AI assistant. It answers from the sleep, training and food in your account.</p>
+            <p class="band-text">Ask if today suits a hard session or an easier one. It can be wrong, so use your judgment.</p>
+          </div>
+          <!-- CAPTURE SLOT C. Filled by an illustration, not an app capture (founder decision, 25 Nov 2026).
+               The messages are written examples, checked against the coach's instructions and the data it receives.
+               Compare them with a real coach reply before publishing. Keep the label above them and the caution line under them.
+               No phone frame, no image, no names. The article that contains this comment carries the class band-with-example;
+               its styles are in styles.css between the COACH EXAMPLE markers.
+          END CAPTURE SLOT C -->
+          <figure class="coach-example">
+            <figcaption class="coach-example-label">Illustrative example. Coach replies vary.</figcaption>
+            <ol class="coach-thread" role="list">
+              <li class="coach-turn coach-turn-you">
+                <p class="coach-who">You</p>
+                <p class="coach-bubble">What helps me stay on pace?</p>
+              </li>
+              <li class="coach-turn coach-turn-coach">
+                <p class="coach-who"><span class="coach-dot" aria-hidden="true"></span>Pace coach</p>
+                <p class="coach-bubble">Good news: you slept <span class="nb">8.2 hours</span> last night and you’re already at <span class="nb">7,000 steps</span>. Today looks like a good day for a harder session, like <span class="nb">45 minutes</span> of strength. Want to go with that, or something else?</p>
+              </li>
+            </ol>
+            <p class="coach-caution">Not medical advice. The AI coach can make mistakes.</p>
           </figure>
-          END CAPTURE SLOT D -->
-        </li>
-        <li>
-          <h3>Does not read other food apps</h3>
-          <p>You log food in Pace. Pace does not read food logged in other apps.</p>
-        </li>
-        <li>
-          <h3>No watch app, no Android app</h3>
-          <p>Pace runs on iPhone and does not measure anything itself. It works with data from any device that writes to Apple Health.</p>
-        </li>
-        <li>
-          <h3>Not a medical device</h3>
-          <p>Pace does not diagnose or treat anything. The coach’s answers are general wellness information, and they can be wrong.</p>
-        </li>
-        <li>
-          <h3>For adults</h3>
-          <p>Pace is for adults 18 and over, or older where your state sets a higher age. It is not built to manage a medical condition or to guide pregnancy. <a href="/terms#section-10">Health and safety in the Terms</a></p>
-        </li>
-      </ul>
+        </div>
+      </article>
+
+      <article class="band band-night">
+        <div class="band-inner frame">
+          <p class="band-label">In the evening</p>
+          <div class="band-copy">
+            <h3>Today becomes tomorrow’s score.</h3>
+            <p class="band-text">Your watch, ring or bed records the night, and Pace reads your sleep, workouts and weight from Apple Health. With food logged, a new score arrives in the morning.</p>
+          </div>
+          <!-- r10: night line (hand-written illustration). It repeats the order of events in the copy beside it. No times, hours, sleep stages or scores. -->
+          <figure class="night-line">
+            <figcaption class="night-line-label">Illustrative example.</figcaption>
+            <ol class="night-steps" role="list">
+              <li>
+                <p class="night-when">Today</p>
+                <p class="night-what">You log your meals in Pace.</p>
+              </li>
+              <li>
+                <p class="night-when">Tonight</p>
+                <p class="night-what">Your watch, ring or bed records the night.</p>
+              </li>
+              <li class="night-step-score">
+                <p class="night-when">Tomorrow morning</p>
+                <p class="night-what">A new score logged.</p>
+              </li>
+            </ol>
+          </figure>
+        </div>
+      </article>
+
+      <div class="dawn" aria-hidden="true"></div>
+
     </section>
 
-    <section id="your-data" class="data frame" aria-labelledby="data-title">
-      <h2 id="data-title" class="section-title">Your data</h2>
-      <ul class="data-list" role="list">
-        <li>Pace asks your permission before it reads Apple Health data, and you choose which types.</li>
-        <li>When you ask the coach, your message and the context it needs from your account, including summaries of your Apple Health data, go to the AI providers named in the Health Privacy Policy. Food and label photos you submit go to them too.</li>
-        <li>You can delete your account and data in the app’s Settings.</li>
-      </ul>
-      <p class="data-links"><a href="/health-privacy">Health Privacy Policy</a> <a href="/privacy">Privacy Policy</a></p>
-      <p class="site-note">This website sets no marketing or analytics cookies.</p>
-    </section>
-
-    <section id="price" class="price frame" aria-labelledby="price-title">
-      <h2 id="price-title" class="section-title">Price and availability</h2>
-      <div class="price-panel">
-        <p class="price-label">Price in the United States</p>
-        <p class="price-line" id="price-line">3-day free trial, then $119.99 per year or $2.99 per week.</p>
-        <p class="price-renewal" id="price-renewal"><span id="price-renewal-short">Billed by Apple. Renews automatically until you cancel in your Apple subscription settings.</span> The free trial is for first-time subscribers. To avoid being charged, cancel at least 24 hours before the trial or the current period ends. Deleting your account does not cancel your subscription.</p>
-        <p class="price-terms"><a href="/terms#section-5">Trial, renewal and cancellation terms</a></p>
+    <section id="price" class="price" aria-labelledby="price-title">
+      <div class="ledger frame">
+        <h2 id="price-title" class="section-title">Price and availability</h2>
+        <div class="price-panel ledger-body">
+          <p class="price-label">Price in the United States</p>
+          <div class="price-offer">
+            <p class="price-line" id="price-line"><span class="price-lead">3-day free trial, then</span> <span class="price-plans"><span class="price-plan price-plan-year"><span class="price-amount">$119.99</span> <span class="price-per">per year</span></span> <span class="price-or">or</span> <span class="price-plan price-plan-week"><span class="price-amount">$2.99</span> <span class="price-per">per week.</span></span></span></p>
+            <p class="price-plan-name price-plan-name-year">Yearly</p>
+            <p class="price-plan-note price-plan-note-year">Billed once a year.</p>
+            <p class="price-plan-name price-plan-name-week">Weekly</p>
+            <p class="price-plan-note price-plan-note-week">Billed every week.</p>
+          </div>
+          <ul class="price-renewal" id="price-renewal" role="list">
+            <li><span id="price-renewal-short">Billed by Apple. Renews automatically until you cancel in your Apple subscription settings.</span></li>
+            <li>The free trial is for first-time subscribers.</li>
+            <li>To avoid being charged, cancel at least 24 hours before the trial or the current period ends.</li>
+            <li>Deleting your account does not cancel your subscription.</li>
+          </ul>
+          <p class="price-terms"><a href="/terms#section-5">Trial, renewal and cancellation terms</a></p>
+        </div>
       </div>
-      <p class="price-availability" id="price-availability">When it is live, look for <span class="nb">Pace: AI Fitness Coach</span> on the App Store®.</p>
     </section>
 
-    <section class="endcard frame" aria-label="Pace for iPhone">
-      <img src="/assets/pace-app-icon.svg" width="64" height="64" alt="" loading="lazy">
-      <p class="endcard-slogan">Get on pace.</p>
-      <p class="endcard-platform">For iPhone.</p>
-    </section>
+    <div class="endcard">
+      <div class="frame endcard-inner">
+        <img class="endcard-icon" src="/assets/pace-app-icon.svg" width="56" height="56" alt="" loading="lazy">
+        <p class="endcard-slogan">Get on pace.</p>
+        <div class="endcard-facts">
+          <p class="endcard-platform">For iPhone.</p>
+          <p class="price-availability" id="price-availability">When it is live, look for <span class="nb">Pace: AI Fitness Coach</span> on the App Store®.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="data-limits frame">
+      <section id="your-data" class="data" aria-labelledby="data-title">
+        <h2 id="data-title" class="row-title">Your data</h2>
+        <ul class="data-list" role="list">
+          <li>Pace asks your permission before it reads Apple Health data, and you choose which types.</li>
+          <li>When you ask the coach, your message and the context it needs from your account go to the AI providers named in the Health Privacy Policy. That context includes the name you entered in the app, your profile and summaries of your Apple Health data. Pace also sends those summaries, with totals of the food you have logged, to an AI provider to prepare the daily briefing when you open the Home or Coach screen. Food and label photos you submit, and meals you describe in words, go to them too. None of this is sent to an AI provider until you agree on the consent screen.</li>
+          <li>You can delete your account in the app’s Settings. That erases the health, food and coach data stored in your Pace account. It does not delete copies that AI providers keep for a limited time, and Pace keeps a record that the deletion took place. Copies in database backups are not removed at once. They expire in our database provider’s ordinary backup cycle.</li>
+        </ul>
+        <p class="data-links"><a href="/health-privacy">Health Privacy Policy</a> <a href="/privacy">Privacy Policy</a></p>
+      </section>
+
+      <section id="limits" class="limits" aria-labelledby="limits-title">
+        <h2 id="limits-title" class="row-title">What Pace does not do</h2>
+        <ul class="limit-list" role="list">
+          <li><p><strong>Does not read other food apps.</strong> You log food in Pace.</p></li>
+          <li><p><strong>No watch app, no Android app.</strong> Pace runs on iPhone and does not measure anything itself.</p></li>
+          <li><p><strong>Not a medical device.</strong> Pace does not diagnose or treat anything. The coach’s answers are general wellness information, and they can be wrong.</p></li>
+          <li><p><strong>For adults.</strong> Pace is for adults 18 and over, or older where your state sets a higher age. It is not built to manage a medical condition or to guide pregnancy. <a href="/terms#section-10">Health and safety in the Terms</a></p></li>
+        </ul>
+      </section>
+    </div>
 
   </main>
 
   <footer class="home-footer">
     <div class="frame footer-inner">
-      <section id="support" class="support-block" aria-labelledby="support-title">
+      <section id="support" class="support-block footer-col" aria-labelledby="support-title">
         <h2 id="support-title">Support</h2>
         <p>Questions or problems: <a href="mailto:support@usepace.fit">support@usepace.fit</a></p>
+        <p><a href="/support">Pace support</a></p>
       </section>
-      <div class="footer-identity">
-        <span>Born in Tokyo Digital LLC</span>
-        <a href="mailto:legal@usepace.fit">legal@usepace.fit</a>
-      </div>
-      <nav class="footer-nav" aria-label="Legal navigation">
+      <nav class="footer-nav footer-col" aria-labelledby="footer-legal-title">
+        <h2 id="footer-legal-title">Legal and safety</h2>
+        <a href="#limits">What Pace does not do</a>
         <a href="/privacy">Privacy Policy</a>
         <a href="/health-privacy">Health Privacy Policy</a>
         <a href="/terms">Terms of Service</a>
         <a href="/safety">Safety and Crisis Resources</a>
       </nav>
-      <p class="credit"><span id="apple-credit">Apple and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions.</span> App Store is a service mark of Apple Inc. WHOOP, Oura and Garmin are trademarks of their respective owners.</p>
+      <div class="footer-identity footer-col">
+        <h2>Company</h2>
+        <span>Born in Tokyo Digital LLC</span>
+        <a href="mailto:legal@usepace.fit">legal@usepace.fit</a>
+      </div>
+      <div class="footer-strip">
+        <p class="credit"><span id="apple-credit">Apple and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions.</span> <span class="nb-wide">App Store is a service mark of Apple Inc.</span></p>
+        <p class="site-note">This website sets no marketing or analytics cookies.</p>
+      </div>
     </div>
   </footer>
 

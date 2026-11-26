@@ -1,7 +1,7 @@
 # Pace Privacy Policy
 
 **Effective date:** May 3, 2026
-**Last updated:** June 17, 2026
+**Last updated:** November 25, 2026
 **Version:** 1.2
 **Operator:** Born in Tokyo Digital LLC, a Minnesota limited liability company
 
