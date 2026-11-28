@@ -1,9 +1,11 @@
 # Pace Terms of Service
 
 **Effective date:** May 3, 2026
-**Last updated:** November 25, 2026
-**Version:** 1.2
+**Last updated:** November 28, 2026
+**Version:** 1.3
 **Operator:** Born in Tokyo Digital LLC, a Minnesota limited liability company
+
+**What changed in version 1.3:** Section 2.1 and the summary below now state one minimum age: 18. Section 2.1 also says we will delete the account of a user we learn is under 18. Section 5.5 says the trial reminder is a notification on your phone and that Pace does not send reminders by email. Section 5.9 says that ending your Subscription does not delete your data. Section 11 names the "Share usage & crash data" switch, says PostHog also receives a number that identifies this installation of the app, and states the terms under which Pace uses Anthropic's API. Section 4.4 says you can also delete your account by emailing legal@usepace.fit. Section 11 also says which steps can still run on Pace's servers after you leave the app. Section 12.1 says the Services are owned by or licensed to Pace. These changes describe how Pace already works.
 
 ---
 
@@ -15,7 +17,7 @@ These Terms govern your use of the Pace app, the Pace backend services, and the 
 
 > **Quick summary of the key things in these Terms (the full text below is the contract):**
 >
-> - **Eligibility.** You must be at least 18 years old (or older if your jurisdiction has a higher age of legal majority).
+> - **Eligibility.** You must be at least 18 years old.
 > - **Subscription.** Pace is a paid subscription. After a 3-day free trial, Apple will charge you $2.99 per week or $119.99 per year (depending on the plan you choose), automatically, until you cancel through your Apple subscription settings. **To avoid being charged at the end of the trial, you must cancel through Apple at least 24 hours before the trial period ends.**
 > - **Cancellation.** You cancel through Apple. We cannot cancel your Subscription for you. We tell you exactly how to cancel in Section 5.
 > - **AI is informational only.** Pace's AI coach and AI food features are informational. They are not medical, nutritional, fitness, legal, or financial advice. They can be wrong. You decide what to do with them.
@@ -38,9 +40,9 @@ If you have already accepted a prior version of these Terms, your continued use 
 
 ### 2.1 Age requirement
 
-You must be at least **18 years of age**, or the age of legal majority in the jurisdiction where you reside, whichever is greater, to use the Services. By accepting these Terms, you represent and warrant that you meet this age requirement.
+You must be at least **18 years of age** to use the Services. By accepting these Terms, you represent and warrant that you meet this age requirement.
 
-If we become aware that a user does not meet the age requirement, we may suspend or terminate that user's account and delete that user's data, as further described in our Privacy Policy.
+If we learn that a user does not meet the age requirement, we will delete that user's account and its personal information, as described in Sections 6 and 10 of our Privacy Policy.
 
 ### 2.2 Personal use only
 
@@ -84,7 +86,7 @@ Each Pace account is for an individual person. You may not share your account wi
 
 ### 4.4 Account deletion
 
-You can delete your Pace account at any time from in-app Settings. When you delete your account, we delete your account data from our active production database systems and revoke your Apple Sign In refresh token, and we ask RevenueCat and PostHog to delete the records they hold under your account identifier. We do not send deletion requests to our AI service providers or to Sentry, and the AI service providers keep requests under their own retention periods, all as further described in our Privacy Policy. Deleting your Pace account does not delete the AI service providers' copies. **Deleting your Pace account does not by itself cancel your Subscription** — see Section 5.7 below for how to cancel your Subscription.
+You can delete your Pace account from in-app Settings, or at any time by emailing legal@usepace.fit. When you delete your account, we delete your account data from our active production database systems and revoke your Apple Sign In refresh token, and we ask RevenueCat and PostHog to delete the records they hold under your account identifier. We do not send deletion requests to our AI service providers or to Sentry, and the AI service providers keep requests under their own retention periods, all as further described in our Privacy Policy. Deleting your Pace account does not delete the AI service providers' copies. **Deleting your Pace account does not by itself cancel your Subscription** — see Section 5.7 below for how to cancel your Subscription.
 
 ---
 
@@ -94,7 +96,7 @@ This section is important. Please read all of it.
 
 ### 5.1 Subscription is required
 
-Use of the Services beyond initial onboarding requires a paid Subscription. After completing onboarding, you will be presented with the subscription paywall.
+Use of the Services beyond initial onboarding requires a paid Subscription. During onboarding, after the setup questions, you will be presented with the subscription paywall.
 
 ### 5.2 Subscription pricing and billing
 
@@ -123,9 +125,7 @@ You can review the trial end date and the date you will first be charged in your
 
 **Your Subscription will automatically renew at the end of each billing period at the then-current price**, charged by Apple, unless you cancel before the renewal date. **Weekly Subscriptions renew weekly. Annual Subscriptions renew annually.** To avoid being charged at the next renewal, you must cancel through Apple at least 24 hours before the renewal date.
 
-Apple may send renewal notices and receipts under its own policies, and Pace does not control whether or when Apple sends them. The Pace paywall shows the price before you subscribe, and the app may remind you before a free trial ends if you allow notifications.
-
-We may also send additional in-app or email reminders.
+Apple may send renewal notices and receipts under its own policies, and Pace does not control whether or when Apple sends them. The Pace paywall shows the price before you subscribe, and the app may remind you before a free trial ends if you allow notifications. Any such reminder is a notification on your phone, at least 24 hours before the trial ends. Pace does not send trial or renewal reminders by email.
 
 ### 5.6 Price changes
 
@@ -153,6 +153,8 @@ Nothing in this Section 5.8 limits any non-waivable refund or cancellation right
 ### 5.9 If you delete your Pace account
 
 Deleting your Pace account does not cancel your Subscription. To cancel your Subscription, follow the steps in Section 5.7. If you delete your Pace account without canceling your Subscription, Apple will continue to charge you until you cancel through Apple's system.
+
+Ending or canceling your Subscription does not delete your Pace account or your data. While you have no active Subscription, the app shows the subscription screen instead of your data, and your data stays in your account until you delete your account. The gear button on that screen lets you delete your account or withdraw your consent. Our Privacy Policy explains how to ask for a copy of your data.
 
 ### 5.10 Automatic renewal
 
@@ -320,17 +322,17 @@ The Services depend on third-party services. As of the effective date of these T
 - **AI service providers:** Anthropic, PBC (Claude), Google LLC (Gemini, accessed via OpenRouter, Inc.), OpenRouter, Inc., and OpenAI OpCo, LLC (text embeddings)
 - **Infrastructure providers:** Supabase, Inc. (database and authentication), Render Services, Inc. (backend hosting)
 - **Subscription state aggregator:** RevenueCat, Inc.
-- **Analytics:** PostHog, Inc. (product-usage events, pseudonymous; sent only if you turn on "Help improve Pace", which is optional and off by default; PostHog receives which screens and features you use, tied to your Pace account ID, not your name or email)
-- **Crash and error reporting:** Functional Software, Inc. (Sentry) (Pace's servers send technical error reports, with names, email addresses, account IDs, and message text removed, to Sentry for every account, so Pace can find and fix faults; and, only if you turn on "Help improve Pace", Sentry receives technical crash and error details from the app, with no name, email address, or account ID, but with a number that identifies your installation of the app)
+- **Analytics:** PostHog, Inc. (product-usage events, pseudonymous; sent only if you turn on "Help improve Pace" (optional and off by default) on the consent screen, or the matching "Share usage & crash data" switch under Privacy in the app's Settings; PostHog receives which screens and features you use, tied to your Pace account ID, not your name or email, and a number that identifies this installation of the app)
+- **Crash and error reporting:** Functional Software, Inc. (Sentry) (Pace's servers send technical error reports, with names, email addresses, account IDs, and message text removed, to Sentry for every account, so Pace can find and fix faults; and, only if you turn on "Help improve Pace" (the "Share usage & crash data" switch in Settings), Sentry receives technical crash and error details from the app, with no name, email address, or account ID, but with a number that identifies your installation of the app)
 - **Apple, Inc.** for App Store distribution, Sign in with Apple, in-app purchase, and HealthKit
 
-Pace uses infrastructure providers (a database, app hosting, subscription billing, and error reporting) under their business terms to operate the app. Under their business terms and the settings Pace has chosen, the AI service providers do not use your data to train their AI models. Pace works fully whether or not you turn on "Help improve Pace", and you can turn it on or off anytime in Settings > Privacy. Pace does not send the contents of your health or food logs to PostHog or Sentry, and this data is never used for advertising.
+Pace uses infrastructure providers (a database, app hosting, subscription billing, and error reporting) under their business terms to operate the app. Under their business terms and the settings Pace has chosen, the AI service providers do not use your data to train their AI models. Pace works fully whether or not you turn on "Help improve Pace", and you can turn it on or off anytime with the "Share usage & crash data" switch in Settings, under Privacy. Pace does not send the contents of your health or food logs to PostHog or Sentry, and this data is never used for advertising.
 
 Our Privacy Policy and Consumer Health Data Privacy Policy describe these third parties and what data they receive.
 
 Your use of any third-party service in connection with Pace may be subject to that third party's terms. We are not responsible for third-party services, their availability, their accuracy, their performance, or their handling of your data beyond what we have described in our Privacy Policy and Consumer Health Data Privacy Policy.
 
-**HealthKit data flows to Anthropic for AI coaching.** If you authorize Pace to read HealthKit data, Pace transmits to Anthropic, PBC processed contextual summaries derived from your HealthKit data (for example, recent sleep summaries, recent activity summaries, and recent recovery markers) so the coach can provide you with personalized responses and briefings. **Pace does not transmit raw, full-history HealthKit exports.** Pace sends summaries of your Apple Health data to Anthropic when you message the coach and when you open the Home or Coach screen and Pace prepares a briefing. After you message the coach, Pace's servers also process that conversation to save notes and summaries. Pace does not send Apple Health data to an AI provider while the app is closed. Pace does not use HealthKit data for advertising, marketing, profiling unrelated to the Services, training AI models, sale, sharing for cross-context behavioral advertising, or any purpose other than providing the Services to you. This use is consistent with Apple's App Review Guideline 5.1.3, which permits the use of HealthKit data to "[improve] health, medical, and fitness management." Pace uses Anthropic's API, and Anthropic's published commercial terms for that API incorporate Anthropic's data processing addendum. Under its business terms and the settings Pace has chosen, Anthropic does not use your data to train its AI models. Your permission for Pace to share data with Anthropic, Google (through OpenRouter), and OpenAI, described in Section 13, covers this transmission. Our Privacy Policy and Consumer Health Data Privacy Policy describe these flows in detail.
+**HealthKit data flows to Anthropic for AI coaching.** If you authorize Pace to read HealthKit data, Pace transmits to Anthropic, PBC processed contextual summaries derived from your HealthKit data (for example, recent sleep summaries, recent activity summaries, and recent recovery markers) so the coach can provide you with personalized responses and briefings. **Pace does not transmit raw, full-history HealthKit exports.** Pace sends summaries of your Apple Health data to Anthropic when you message the coach and when you open the Home or Coach screen and Pace prepares a briefing. After you message the coach, Pace's servers also process that conversation to save notes and summaries. Pace's servers do not send Apple Health data to an AI provider on a schedule of their own. A request the app has already sent, such as a coach message or a briefing, can still reach Anthropic if you leave the app before the reply arrives. The steps that save notes and summaries run on Pace's servers after the reply, even if the app is closed, and can include Apple Health information that appears in your message or in the coach's reply. Pace does not use HealthKit data for advertising, marketing, profiling unrelated to the Services, training AI models, sale, sharing for cross-context behavioral advertising, or any purpose other than providing the Services to you. This use is consistent with Apple's App Review Guideline 5.1.3, which permits the use of HealthKit data to "[improve] health, medical, and fitness management." Pace uses Anthropic's API under Anthropic's Commercial Terms of Service. Under its business terms and the settings Pace has chosen, Anthropic does not use your data to train its AI models. Your permission for Pace to share data with Anthropic, Google (through OpenRouter), and OpenAI, described in Section 13, covers this transmission. Our Privacy Policy and Consumer Health Data Privacy Policy describe these flows in detail.
 
 Apple HealthKit data flows are governed by Apple's HealthKit framework on your device. You control HealthKit permissions through iOS Settings → Privacy & Security → Health.
 
@@ -340,7 +342,7 @@ Apple HealthKit data flows are governed by Apple's HealthKit framework on your d
 
 ### 12.1 Pace's intellectual property
 
-The Services — including the Pace app, the Pace backend, the website at usepace.fit, and the Pace name, logos, branding, and design elements — are owned by Pace and are protected by U.S. and international intellectual property laws. We grant you only the limited license described in Section 6. We reserve all other rights.
+The Services — including the Pace app, the Pace backend, the website at usepace.fit, and the Pace name, logos, branding, and design elements — are owned by or licensed to Pace and are protected by U.S. and international intellectual property laws. We grant you only the limited license described in Section 6. We reserve all other rights.
 
 ### 12.2 Open-source and licensed third-party content
 
