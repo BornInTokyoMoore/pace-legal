@@ -1,8 +1,8 @@
 # Pace Privacy Policy
 
 **Effective date:** May 3, 2026
-**Last updated:** November 28, 2026
-**Version:** 1.3
+**Last updated:** November 29, 2026
+**Version:** 1.4
 **Operator:** Born in Tokyo Digital LLC, a Minnesota limited liability company
 
 ---
@@ -32,6 +32,18 @@ We are a small startup, not a large company. Several sections of this policy ref
 > - **We are not a HIPAA-covered entity** and do not display HIPAA-related seals or claim HIPAA compliance.
 >
 > The full policy below explains the details, your rights, and exactly which third parties receive what data and why.
+
+---
+
+## What changed in version 1.4
+
+Version 1.4 adds one section and corrects some details about OpenRouter and Google. In short:
+
+- New Section 4.7 confirms how the companies we share personal information with protect it, what that rests on for OpenRouter and Google, and what it does not cover.
+- Section 4.1 says what OpenRouter states about sorting requests into categories for its own reports and model rankings.
+- Section 3 says which statements about OpenRouter and Google come from OpenRouter, and that the period of up to 90 days for flagged prompts is Google's.
+- Section 2.1 lists the emails you send us, and Section 4.2 lists email among the services Pace uses.
+- Our Consumer Health Data Privacy Policy, now version 1.4, makes the same corrections about OpenRouter and Google. It also says that Pace's settings limit where OpenRouter routes food photos and meal descriptions, no longer says that OpenRouter acts only as the routing layer, and lists email among the services Pace uses.
 
 ---
 
@@ -79,6 +91,7 @@ When you create an account and use Pace, we collect:
 - **Pace Score:** when you open the app's Home screen, Pace's servers calculate a daily Pace Score from what you log and your Apple Health summaries, and store each day's score and sub-scores in your account. They do this even while the app does not show you a score. Pace does not send your Pace Score or sub-scores to an AI provider. When the app shows scores and Pace judges a day's food log too incomplete to score, the coach's context tells Anthropic that yesterday's log looks incomplete, with no figures.
 - **Account and feature preferences:** your preferred coaching tone. The units you choose (metric or imperial) stay on your phone. If you allow notifications and your free trial is set to renew, the app may set a reminder on your phone, usually for the day before the trial turns into a paid subscription; the reminder is made on your phone, and the app does not send this choice to Pace.
 - **Consent and acknowledgment records:** records of your permission for Pace to collect and process your data, your separate permission for Pace to share it with the AI service providers named in Section 4.1, and your choice on the optional "Help improve Pace" setting, as recorded by the consent screen described in our Consumer Health Data Privacy Policy.
+- **Emails you send us:** if you email legal@usepace.fit, support@usepace.fit, or beta@usepace.fit, we receive your email address, the name your email account shows, what you write, and anything you attach. We also receive the other details that come with an email, such as the time you sent it, any other addresses you include, and technical details your email service adds.
 
 ### 2.2 Information from your iOS device, with your authorization
 
@@ -126,7 +139,7 @@ We do **not**:
 - Share your personal information for cross-context behavioral advertising.
 - Use your personal information for targeted advertising.
 - Use your personal information for profiling that produces legal or similarly significant effects (decisions about credit, employment, housing, insurance, education enrollment, healthcare services, or access to essential goods or services).
-- Use your personal information to train AI models. Under the terms that govern Pace's use of these services and the settings Pace has chosen, the AI service providers named in Section 4.1 do not use your data to train their AI models. Pace reaches Google only through OpenRouter and is not Google's direct customer for this service; Google handles these requests under its terms with OpenRouter and the settings Pace has chosen in OpenRouter. All of these providers may keep requests for a limited time, under their own terms, to detect and investigate abuse and keep the service secure, and for longer if their safety systems flag the content. Anthropic states that it deletes API inputs and outputs within 30 days by default, but may keep inputs and outputs of sessions that its safety systems flag for up to 2 years, and safety scores for up to 7 years. OpenAI states that it keeps abuse-monitoring logs for up to 30 days by default, or longer where the law requires or where needed to protect its services. Food photos and the meals you describe in words go to Google through OpenRouter. Google and OpenRouter may keep these requests for a limited time to detect and investigate abuse, and for longer if their safety systems flag the content. They do not use them to train AI models. Pace does not keep your food photos after your meal is logged. The app deletes its copy from your phone once the meal is saved, and Pace's servers do not store it. OpenRouter states that flagged prompts can be kept for up to 90 days.
+- Use your personal information to train AI models. Under the terms that govern Pace's use of these services and the settings Pace has chosen, the AI service providers named in Section 4.1 do not use your data to train their AI models. Pace reaches Google only through OpenRouter and is not Google's direct customer for this service; Google handles these requests under its terms with OpenRouter and the settings Pace has chosen in OpenRouter. All of these providers may keep requests for a limited time, under their own terms, to detect and investigate abuse and keep the service secure, and for longer if their safety systems flag the content. Anthropic states that it deletes API inputs and outputs within 30 days by default, but may keep inputs and outputs of sessions that its safety systems flag for up to 2 years, and safety scores for up to 7 years. OpenAI states that it keeps abuse-monitoring logs for up to 30 days by default, or longer where the law requires or where needed to protect its services. Food photos and the meals you describe in words go to Google through OpenRouter. Google and OpenRouter may keep these requests for a limited time to detect and investigate abuse, and for longer if their safety systems flag the content. OpenRouter states that it does not use them to train AI models, and that Google does not use the prompts it keeps for training. Pace does not keep your food photos after your meal is logged. The app deletes its copy from your phone once the meal is saved, and Pace's servers do not store it. OpenRouter states that Google can keep prompts that Google's safety systems flag for up to 90 days.
 
 ---
 
@@ -139,7 +152,7 @@ We share with each recipient the information described in this section so that i
 Pace's coaching runs on AI services from other companies. To coach you, Pace shares data with them:
 
 - **Anthropic** generates your coaching, including the daily briefing Pace prepares when you open the Home or Coach screen, reads nutrition labels, and picks out notes for the coach to remember. It receives your messages and any photo you attach to one, your profile (including the name you entered, age, height, weight, activity level, goals, and preferences), what you log in Pace, summaries of your Apple Health data, and food photos when Google is unavailable (for example, when the request through OpenRouter fails). It also receives your eating pattern (or, for an older account with no eating pattern, the dietary restrictions typed into an earlier version of the app), the notes the coach keeps, and the nutrition label photos you submit.
-- **Google** (Gemini, through OpenRouter) estimates the nutrition in the food photos you take and the meals you describe in words. It receives those photos and descriptions and no other information from your account. OpenRouter, the service that routes these requests, handles them too. When Google is unavailable (for example, when the request through OpenRouter fails), Anthropic estimates the nutrition in the food photo instead.
+- **Google** (Gemini, through OpenRouter) estimates the nutrition in the food photos you take and the meals you describe in words. It receives those photos and descriptions and no other information from your account. OpenRouter, the service that routes these requests, handles them too. OpenRouter states that it also sorts requests into categories for its own reports and model rankings, and that, with the settings Pace has chosen, it stores the results anonymously. When Google is unavailable (for example, when the request through OpenRouter fails), Anthropic estimates the nutrition in the food photo instead.
 - **OpenAI** turns your text into numerical representations (embeddings) so Pace can recall relevant context. It receives each message you send the coach, the coach's memory notes, and short summaries of your days that can include food names and calories.
 
 We do not send these providers your account identifier or your email address. Requests to Anthropic include the name you entered in the app, and any request can include other things you tell the coach. These providers may keep requests for a limited time, under their own terms, to detect and investigate abuse and keep the service secure, and for longer if their safety systems flag the content (see Section 3). Our Consumer Health Data Privacy Policy at <https://usepace.fit/health-privacy> gives more detail. The same flows are governed by this policy where they involve information that is not consumer health data.
@@ -156,7 +169,7 @@ We do not send these providers your account identifier or your email address. Re
 | **Functional Software, Inc. (Sentry)** | App crash and error details (only if you turn on "Help improve Pace"), with no name, email address, or account ID, but with a number that identifies this installation of the app; technical error reports from Pace's servers for every account, with names, email addresses, account IDs, and message text removed | Crash and error diagnostics |
 | **Google LLC (Google Workspace)** | The emails you send to legal@usepace.fit, support@usepace.fit, or beta@usepace.fit (the address for beta testers), and our replies. This is separate from the Google AI service in Section 4.1, and the app does not send data to it | Email for support, beta feedback, and privacy requests |
 
-Pace uses infrastructure providers (a database, app hosting, subscription billing, and error reporting) under their business terms to operate the app. Pace uses PostHog, also under its business terms, for the optional product analytics described in Section 2.3. We have signed the data processing agreements that Sentry and PostHog offer. Each provider's terms set out how it may use the personal information we send it, and some allow the provider to use information for its own purposes, such as improving its service. Apple acts under its own terms as the operator of Sign in with Apple, HealthKit, and the App Store.
+Pace uses infrastructure providers (a database, app hosting, subscription billing, error reporting, and email) under their business terms to run Pace. Pace uses PostHog, also under its business terms, for the optional product analytics described in Section 2.3. We have signed the data processing agreements that Sentry and PostHog offer. Each provider's terms set out how it may use the personal information we send it, and some allow the provider to use information for its own purposes, such as improving its service. Apple acts under its own terms as the operator of Sign in with Apple, HealthKit, and the App Store.
 
 ### 4.3 HealthKit data flows — disclosure required by Apple
 
@@ -183,6 +196,10 @@ We do not sell your personal information for monetary or other valuable consider
 ### 4.6 Pace has no affiliates
 
 Born in Tokyo Digital LLC has no parent, no subsidiary, and no other corporate affiliate. We share no personal information with affiliates because we have none.
+
+### 4.7 How these companies protect your information
+
+Pace confirms that the companies named in Sections 4.1 and 4.2 give the personal information we share with them the same protection that this policy describes and that Apple's App Review Guidelines require. This rests on the terms that govern Pace's use of these services and the settings Pace has chosen. It includes the companies whose software is built into the app, and it includes consumer health data, which our Consumer Health Data Privacy Policy also describes. Cloudflare, which provides the network edge for Render, is covered through Render's terms. For OpenRouter and Google, which handle the food photos and meal descriptions you send for nutrition estimates, it rests on OpenRouter's terms, the settings Pace has chosen in OpenRouter, and what OpenRouter publishes about itself and about Google (see Sections 3 and 4.1). Pace relies on what OpenRouter publishes about Google because Pace is not Google's direct customer. Pace's confirmation does not cover Apple, which acts under its own terms, or OpenRouter's sorting of requests into categories for its own reports and model rankings (see Section 4.1). Born in Tokyo Digital LLC, which operates Pace, has no parent, subsidiary, or other related company (see Section 4.6). If that changes, Pace will share your personal information with a related company only if that company protects it in the way this policy describes. Section 4.4 covers a sale or merger. If Born in Tokyo Digital LLC offers other products, it will use your personal information from Pace only as this policy describes.
 
 ---
 
