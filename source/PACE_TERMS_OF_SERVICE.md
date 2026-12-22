@@ -1,9 +1,11 @@
 # Pace Terms of Service
 
 **Effective date:** May 3, 2026
-**Last updated:** November 28, 2026
-**Version:** 1.3
+**Last updated:** December 21, 2026
+**Version:** 1.4
 **Operator:** Born in Tokyo Digital LLC, a Minnesota limited liability company
+
+**What changed in version 1.4:** Section 4.4 now says that deleting your account tries to revoke your Sign in with Apple token, and that if this does not succeed we still delete your account and you can remove Pace from your Apple Account yourself, as our Privacy Policy explains.
 
 **What changed in version 1.3:** Section 2.1 and the summary below now state one minimum age: 18. Section 2.1 also says we will delete the account of a user we learn is under 18. Section 5.5 says the trial reminder is a notification on your phone and that Pace does not send reminders by email. Section 5.9 says that ending your Subscription does not delete your data. Section 11 names the "Share usage & crash data" switch, says PostHog also receives a number that identifies this installation of the app, and states the terms under which Pace uses Anthropic's API. Section 4.4 says you can also delete your account by emailing legal@usepace.fit. Section 11 also says which steps can still run on Pace's servers after you leave the app. Section 12.1 says the Services are owned by or licensed to Pace. These changes describe how Pace already works.
 
@@ -86,7 +88,7 @@ Each Pace account is for an individual person. You may not share your account wi
 
 ### 4.4 Account deletion
 
-You can delete your Pace account from in-app Settings, or at any time by emailing legal@usepace.fit. When you delete your account, we delete your account data from our active production database systems and revoke your Apple Sign In refresh token, and we ask RevenueCat and PostHog to delete the records they hold under your account identifier. We do not send deletion requests to our AI service providers or to Sentry, and the AI service providers keep requests under their own retention periods, all as further described in our Privacy Policy. Deleting your Pace account does not delete the AI service providers' copies. **Deleting your Pace account does not by itself cancel your Subscription** — see Section 5.7 below for how to cancel your Subscription.
+You can delete your Pace account from in-app Settings, or at any time by emailing legal@usepace.fit. When you delete your account, we delete your account data from our active production database systems and try to revoke your Sign in with Apple token, and we ask RevenueCat and PostHog to delete the records they hold under your account identifier. If the revocation does not succeed, we still delete your account, and you can remove Pace from your Apple Account yourself, as our Privacy Policy explains. We do not send deletion requests to our AI service providers or to Sentry, and the AI service providers keep requests under their own retention periods, all as further described in our Privacy Policy. Deleting your Pace account does not delete the AI service providers' copies. **Deleting your Pace account does not by itself cancel your Subscription** — see Section 5.7 below for how to cancel your Subscription.
 
 ---
 
