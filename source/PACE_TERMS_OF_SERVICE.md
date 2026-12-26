@@ -1,7 +1,7 @@
 # Pace Terms of Service
 
 **Effective date:** May 3, 2026
-**Last updated:** December 21, 2026
+**Last updated:** December 26, 2026
 **Version:** 1.4
 **Operator:** Born in Tokyo Digital LLC, a Minnesota limited liability company
 
