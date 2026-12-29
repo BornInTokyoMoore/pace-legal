@@ -1,11 +1,13 @@
 # Pace Terms of Service
 
 **Effective date:** May 3, 2026
-**Last updated:** December 26, 2026
-**Version:** 1.4
+**Last updated:** December 29, 2026
+**Version:** 1.5
 **Operator:** Born in Tokyo Digital LLC, a Minnesota limited liability company
 
-**What changed in version 1.4:** Section 4.4 now says that deleting your account tries to revoke your Sign in with Apple token, and that if this does not succeed we still delete your account and you can remove Pace from your Apple Account yourself, as our Privacy Policy explains.
+**What changed in version 1.5:** Section 2.3 says that Pace is not offered in New York State. Section 3 says that the app may show the Coach under the name "Pace". Section 5.1 says that newer versions of the app can estimate up to 30 meals for you during setup, before you subscribe and at no charge. Section 4.4 says what to do if Apple does not confirm the end of Sign in with Apple. Sections 5 and 6 are clearer about who gets the free trial, price increases, canceling at least 24 hours ahead, and using the app without a Subscription. Section 9.4 asks you to check facts in AI answers. Sections 19 and 20 give you more room: a clear start for the 30 days to opt out of arbitration, small claims court where you live, and a one-year limit that pauses during informal resolution. The changes in Sections 19 and 20 only add to your rights and apply at once.
+
+**What changed in version 1.4 (corrected in version 1.5):** Section 4.4 now says that deleting your account tries to revoke your Sign in with Apple token, and that you can remove Pace from your Apple Account yourself, as our Privacy Policy explains.
 
 **What changed in version 1.3:** Section 2.1 and the summary below now state one minimum age: 18. Section 2.1 also says we will delete the account of a user we learn is under 18. Section 5.5 says the trial reminder is a notification on your phone and that Pace does not send reminders by email. Section 5.9 says that ending your Subscription does not delete your data. Section 11 names the "Share usage & crash data" switch, says PostHog also receives a number that identifies this installation of the app, and states the terms under which Pace uses Anthropic's API. Section 4.4 says you can also delete your account by emailing legal@usepace.fit. Section 11 also says which steps can still run on Pace's servers after you leave the app. Section 12.1 says the Services are owned by or licensed to Pace. These changes describe how Pace already works.
 
@@ -20,11 +22,11 @@ These Terms govern your use of the Pace app, the Pace backend services, and the 
 > **Quick summary of the key things in these Terms (the full text below is the contract):**
 >
 > - **Eligibility.** You must be at least 18 years old.
-> - **Subscription.** Pace is a paid subscription. After a 3-day free trial, Apple will charge you $2.99 per week or $119.99 per year (depending on the plan you choose), automatically, until you cancel through your Apple subscription settings. **To avoid being charged at the end of the trial, you must cancel through Apple at least 24 hours before the trial period ends.**
+> - **Subscription.** Pace is a paid subscription. Apple will charge you $2.99 per week or $119.99 per year (depending on the plan you choose), automatically, until you cancel through your Apple subscription settings. If you are eligible for the 3-day free trial, the first charge comes when it ends; otherwise Apple charges you when you subscribe. **To avoid being charged at the end of the trial, you must cancel through Apple at least 24 hours before the trial period ends.**
 > - **Cancellation.** You cancel through Apple. We cannot cancel your Subscription for you. We tell you exactly how to cancel in Section 5.
 > - **AI is informational only.** Pace's AI coach and AI food features are informational. They are not medical, nutritional, fitness, legal, or financial advice. They can be wrong. You decide what to do with them.
 > - **Health is your responsibility.** Pace is not a doctor, dietitian, trainer, or therapist. Talk to a licensed professional about your health.
-> - **Disputes go to arbitration.** Disputes between you and Pace are resolved through individual arbitration administered by the American Arbitration Association, not through class action or jury trial. **You may opt out of arbitration within 30 days** of accepting these Terms by emailing legal@usepace.fit. Section 19 explains exactly how.
+> - **Disputes go to arbitration.** Disputes between you and Pace are resolved through individual arbitration administered by the American Arbitration Association, not through class action or jury trial. **You may opt out of arbitration within 30 days** of first accepting these Terms by emailing legal@usepace.fit. Section 19 explains exactly how.
 
 ---
 
@@ -54,6 +56,8 @@ The Pace app is intended for personal, non-commercial use. You may not use the S
 
 Pace is operated from the United States and is targeted to U.S. residents. The Pace app is distributed through the Apple App Store and is offered in the United States only. If you access the Services from outside the United States, you do so on your own initiative and you are responsible for compliance with the laws of your location.
 
+**New York State.** Pace is not offered in New York State. Do not use Pace while you are in New York State, including during a visit. If you move there or spend time there regularly, set New York State to Yes in Settings, if your version of the app offers it, or email support@usepace.fit. Setting it to Yes stops your access to Pace. It does not stop Apple's billing: cancel through Apple as described in Section 5.7, and email us about paid time you could not use. If you accepted an earlier version of these Terms, the duties in this paragraph apply to you from 30 days after the "Last updated" date above. You can cancel your Subscription at any time.
+
 ---
 
 ## 3. Definitions
@@ -63,7 +67,7 @@ In these Terms:
 - "**Pace**," "**we**," "**us**," and "**our**" refer to Born in Tokyo Digital LLC.
 - "**You**" and "**your**" refer to the individual user accepting these Terms.
 - "**Services**" means the Pace iOS app, the Pace backend services, the website at usepace.fit, and any related services we provide.
-- "**Coach**" means Pace's AI-driven coaching feature.
+- "**Coach**" means Pace's AI-driven coaching feature, which may appear in the app under the name "Pace."
 - "**AI Features**" means the Coach, food-photo analysis, nutrition-label scanning, exercise log parsing, AI-generated daily briefings, and any other Pace feature whose output is generated in whole or in part by an artificial intelligence model (whether operated by Pace or by a third-party AI service provider).
 - "**Content**" means food logs, exercise logs, photographs, coach messages, and any other text, images, or data you submit to or generate within the Services.
 - "**Subscription**" means a paid subscription to the Services purchased through Apple's in-app purchase system.
@@ -88,7 +92,7 @@ Each Pace account is for an individual person. You may not share your account wi
 
 ### 4.4 Account deletion
 
-You can delete your Pace account from in-app Settings, or at any time by emailing legal@usepace.fit. When you delete your account, we delete your account data from our active production database systems and try to revoke your Sign in with Apple token, and we ask RevenueCat and PostHog to delete the records they hold under your account identifier. If the revocation does not succeed, we still delete your account, and you can remove Pace from your Apple Account yourself, as our Privacy Policy explains. We do not send deletion requests to our AI service providers or to Sentry, and the AI service providers keep requests under their own retention periods, all as further described in our Privacy Policy. Deleting your Pace account does not delete the AI service providers' copies. **Deleting your Pace account does not by itself cancel your Subscription** — see Section 5.7 below for how to cancel your Subscription.
+You can delete your Pace account from in-app Settings, or at any time by emailing legal@usepace.fit. When you delete your account, we delete your account data from our active production database systems and try to revoke your Sign in with Apple token, and we ask RevenueCat and PostHog to delete the records they hold under your account identifier. If the revocation does not succeed, the app may ask you to try again. If the app does not confirm that your account was deleted, try again or email legal@usepace.fit. If your account was deleted all the same, you can remove Pace from your Apple Account yourself, as our Privacy Policy explains. When you delete your account in the app, we do not send deletion requests to our AI service providers or to Sentry, and the AI service providers keep requests under their own retention periods, all as further described in our Privacy Policy. Deleting your Pace account does not delete the AI service providers' copies. **Deleting your Pace account does not by itself cancel your Subscription** — see Section 5.7 below for how to cancel your Subscription.
 
 ---
 
@@ -98,7 +102,7 @@ This section is important. Please read all of it.
 
 ### 5.1 Subscription is required
 
-Use of the Services beyond initial onboarding requires a paid Subscription. During onboarding, after the setup questions, you will be presented with the subscription paywall.
+Use of the Services beyond initial onboarding requires a paid Subscription. During onboarding, after the setup questions, you will be presented with the subscription paywall. If your version of the app offers it, Pace can estimate up to 30 meals for you during onboarding, by photo or in words, before you subscribe and at no charge. This can be limited or unavailable at times. It is separate from the free trial in Section 5.2 and does not start a Subscription.
 
 ### 5.2 Subscription pricing and billing
 
@@ -131,7 +135,7 @@ Apple may send renewal notices and receipts under its own policies, and Pace doe
 
 ### 5.6 Price changes
 
-If Apple or Pace changes the price of your Subscription, Apple will notify you in advance and (depending on the change and your jurisdiction) may require your express consent to continue the Subscription at the new price. If you do not consent to a price increase, your Subscription will be canceled at the end of the then-current billing period.
+If Apple or Pace changes the price of your Subscription, Apple will notify you in advance and (depending on the change and your jurisdiction) may require your express consent to continue the Subscription at the new price. If your consent to a price increase is required and you do not give it, your Subscription will be canceled at the end of the then-current billing period.
 
 ### 5.7 Cancellation — how to cancel your Subscription
 
@@ -142,7 +146,7 @@ To cancel your Subscription:
 1. **In iOS Settings:** Open the Settings app on your iPhone or iPad → tap your name (Apple ID) at the top → tap **Subscriptions** → tap **Pace** → tap **Cancel Subscription**; or
 2. **Direct link:** Open <https://apps.apple.com/account/subscriptions> on your device.
 
-Cancellation takes effect at the end of your current billing period. You will continue to have access to the Services until the end of that period, and you will not be charged for the next renewal.
+Cancellation takes effect at the end of your current billing period. You will continue to have access to the Services until the end of that period, and you will not be charged for the next renewal if you cancel at least 24 hours before it.
 
 ### 5.8 Refunds
 
@@ -166,9 +170,9 @@ Before you buy, the Pace paywall shows the price of each plan, its billing perio
 
 ## 6. License grant
 
-Subject to your compliance with these Terms (including continued payment of any applicable Subscription fees), Pace grants you a **limited, nontransferable, non-exclusive, revocable, non-sublicensable license** to download, install, and use the Pace app on Apple-branded devices that you own or control, solely for your personal, non-commercial use, and only for as long as your account and Subscription remain in good standing.
+Subject to your compliance with these Terms, Pace grants you a **limited, nontransferable, non-exclusive, revocable, non-sublicensable license** to download, install, and use the Pace app on Apple-branded devices that you own or control, solely for your personal, non-commercial use, and only for as long as you follow these Terms. Features that need a Subscription are available only while your Subscription is active.
 
-This license terminates automatically when your Pace account is deleted, when your Subscription expires or is canceled, when these Terms are terminated, or when you fail to comply with these Terms. Termination of the license does not entitle you to a refund, except as provided in Section 5.8 or as applicable law requires.
+This license terminates automatically when your Pace account is deleted, when these Terms are terminated, or when you fail to comply with these Terms. Termination of the license does not entitle you to a refund, except as provided in Section 5.8 or as applicable law requires.
 
 You may not: (a) reverse engineer, decompile, disassemble, or attempt to derive the source code of the Pace app, except to the extent applicable law permits this notwithstanding any contractual restriction; (b) modify the Pace app or create derivative works of it; (c) sublicense, sell, rent, lease, distribute, or otherwise transfer the Pace app or your rights to use it; (d) circumvent or attempt to circumvent any access restriction, rate limit, or security control; or (e) use the Services in any way that violates applicable law.
 
@@ -256,6 +260,7 @@ We strongly recommend that you:
 
 - Review every AI-generated food, nutrition, and exercise entry before confirming it
 - Verify nutrition information against the package label or another reliable source if accuracy matters to you
+- Check factual statements in AI answers yourself before you rely on them
 - Treat coach responses as a starting point for your own thinking, not as authoritative advice
 - Consult a qualified professional (physician, registered dietitian, certified trainer, licensed therapist) for any decision with meaningful health, performance, or wellbeing consequences
 
@@ -493,7 +498,7 @@ Before filing arbitration, **the party raising the Dispute must give the other p
 
 The recipient of the notice has **sixty (60) days** from the date of receipt to resolve the Dispute. During this 60-day period, both parties agree to negotiate in good faith. **Neither party may commence arbitration before this 60-day period has expired** (unless the Dispute concerns a request for emergency injunctive relief described in Section 19.6).
 
-If the Dispute is not resolved within 60 days, either party may commence arbitration as described in Section 19.3.
+If the Dispute is not resolved within 60 days, either party may commence arbitration as described in Section 19.3. The one-year period in Section 19.9 pauses during these 60 days.
 
 ### 19.3 Binding individual arbitration
 
@@ -519,7 +524,7 @@ If 25 or more similar Demands for Arbitration are filed against Pace by or with 
 
 The following are excluded from the arbitration requirement, and either party may bring them in court:
 
-- A claim brought in **small claims court** in a venue that has personal jurisdiction over both parties, so long as the claim is brought on an individual basis, remains in small claims court, and is not removed to or transferred to a court of general jurisdiction;
+- A claim brought in **small claims court** where you live, or in another small claims court that has jurisdiction, so long as the claim is brought on an individual basis, remains in small claims court, and is not removed to or transferred to a court of general jurisdiction;
 - A claim for **emergency injunctive relief** (a temporary restraining order or preliminary injunction) to prevent imminent and irreparable harm, including unauthorized use of, or threatened harm to, the other party's intellectual property, trade secrets, or confidential information.
 
 These carve-outs are mutual — they are available to both you and Pace on the same terms.
@@ -529,8 +534,8 @@ These carve-outs are mutual — they are available to both you and Pace on the s
 **You have the right to opt out of the arbitration requirement in Section 19.3 and the class action waiver in Section 19.4.** To opt out:
 
 - Send an email to **legal@usepace.fit** with the subject line "**Arbitration Opt-Out.**"
-- Include in the email: your name, the email address associated with your Pace account, the date you accepted these Terms, and a clear statement that you elect to opt out of arbitration with Pace.
-- Send the email **within thirty (30) days of the date you first accepted these Terms** (which is the date you tapped the agreement control on the Pace consent screen, the date you first started a Subscription after these Terms were presented to you, or the date you first used the Services after these Terms were presented to you, whichever is earliest).
+- Include in the email: your name, the email address associated with your Pace account, the date you accepted these Terms (an approximate date is enough), and a clear statement that you elect to opt out of arbitration with Pace.
+- Send the email **within thirty (30) days of the date you first accepted these Terms** in one of the ways described in Section 1.
 
 We will acknowledge receipt of a properly formatted opt-out within five (5) business days of receipt by reply email. If you do not receive an acknowledgment, please re-send your opt-out email and notify us by separate email or postal mail to the address in Section 23.
 
@@ -544,7 +549,7 @@ The class action waiver in Section 19.4 is an essential and non-severable part o
 
 ### 19.9 One-year limitations period
 
-Any claim or cause of action you have arising out of or relating to these Terms or the Services must be filed within **one (1) year** after the claim or cause of action arose, or be forever barred, except to the extent applicable law prohibits a shorter limitations period than the statutory default.
+Any claim or cause of action you have arising out of or relating to these Terms or the Services must be filed within **one (1) year** after the claim or cause of action arose, not counting the 60 days of informal resolution under Section 19.2, or be forever barred, except to the extent applicable law prohibits a shorter limitations period than the statutory default.
 
 ### 19.10 Federal Arbitration Act governs
 
@@ -564,7 +569,7 @@ These Terms and any Dispute between you and Pace are governed by the **laws of t
 
 ### 20.2 Venue
 
-For any Dispute not subject to arbitration under Section 19 (including Disputes brought in small claims court under Section 19.6, Disputes brought after a successful opt-out under Section 19.7, and Disputes for which the arbitration agreement falls under Section 19.8), the parties consent to the exclusive jurisdiction and venue of the state and federal courts located in **Hennepin County, Minnesota**, and waive any objection to that venue based on inconvenience or otherwise.
+Small claims under Section 19.6 may be brought where you live. For any other Dispute not subject to arbitration under Section 19 (including Disputes brought after a successful opt-out under Section 19.7, and Disputes for which the arbitration agreement falls under Section 19.8), the parties consent to the exclusive jurisdiction and venue of the state and federal courts located in **Hennepin County, Minnesota**, and waive any objection to that venue based on inconvenience or otherwise.
 
 ### 20.3 Mandatory consumer protection law
 
@@ -582,7 +587,7 @@ These Terms are concluded between you and Pace only, and not with Apple. **Pace,
 
 ### 21.2 Scope of license
 
-Your license to use the Pace app is described in Section 6 above, and is a nontransferable license to use the Pace app on any Apple-branded products that you own or control and as permitted by the Usage Rules in the Apple Media Services Terms and Conditions, except that the Pace app may be accessed and used by other accounts associated with you via Apple's Family Sharing or volume purchasing only as Apple permits and these Terms permit.
+Your license to use the Pace app is described in Section 6 above, and is a nontransferable license to use the Pace app on any Apple-branded products that you own or control and as permitted by the Usage Rules in the Apple Media Services Terms and Conditions, except that the Pace app may be accessed and used by other accounts associated with you via Apple's Family Sharing, volume purchasing, or Legacy Contacts only as Apple permits and these Terms permit.
 
 ### 21.3 Maintenance and support
 
