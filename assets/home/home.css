@@ -1,0 +1,652 @@
+@font-face {
+  font-family: 'Inter';
+  src: url('/assets/fonts/Inter-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: optional;
+}
+
+@font-face {
+  font-family: 'Inter Fallback';
+  src: local('Arial');
+  size-adjust: 107%;
+  ascent-override: 90%;
+  descent-override: 22.5%;
+  line-gap-override: 0%;
+}
+
+:root {
+  color-scheme:light;
+  --canvas:#FAF8F5; --ink:#1A1A1E; --night:var(--ink);
+  --amber:#F0A040; --amber-ink:#854F0B; --open:#F5C995; --done-night:#F7BD75;
+  --quiet:color-mix(in srgb,var(--ink) 72%,var(--canvas));
+  --rule:color-mix(in srgb,var(--ink) 18%,var(--canvas));
+  --type:'Inter','Inter Fallback',system-ui,sans-serif;
+  --strip:clamp(188px,calc(30svh + 19px),220px);
+  --diameter:calc(var(--strip) * .86);
+  --heading:clamp(1.94rem,9.35vw,2.85rem);
+  --mast:clamp(52px,9.2svh,72px);
+  --perch:calc(.90 * var(--diameter));
+}
+@supports not (color:color-mix(in srgb,black,white)) {
+  :root {--quiet:#59585A;--rule:#D2D0CE}
+}
+*,*::before,*::after {box-sizing:border-box}
+html {background:var(--canvas);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,h1,h2,p,ul,blockquote,figure {margin:0;padding:0}
+body {
+  background:var(--canvas);color:var(--ink);
+  font:1rem/1.5 var(--type);font-optical-sizing:auto;
+  -webkit-font-smoothing:antialiased;overflow-wrap:anywhere
+}
+ul {list-style:none}
+img {display:block;max-width:100%;height:auto}
+strong {font-weight:650}
+a {color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+a:hover {text-decoration-thickness:2px}
+:focus-visible {outline:2px solid var(--ink);outline-offset:4px}
+.skip-link {position:absolute;top:8px;left:20px;z-index:12;background:var(--canvas);padding:10px;transform:translateY(-200%)}
+.skip-link:focus {transform:none}
+::selection {background:var(--open);color:var(--ink)}
+.frame {width:min(100% - 40px,1120px);margin-inline:auto}
+.home-header-inner,.home-nav {display:flex;align-items:center}
+.home-header-inner {min-height:var(--mast);justify-content:space-between;gap:4px 12px;flex-wrap:wrap}
+.home-header a {text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.brand {font-weight:740;font-size:1.55rem;line-height:1;letter-spacing:-.058em}
+.home-nav {font-size:.875rem;font-weight:570;letter-spacing:-.022em;gap:clamp(13px,4vw,30px);flex-wrap:wrap}
+.home-nav a:hover {text-decoration:underline}
+[data-state="soon"] .home .soon {display:block}
+.nb {display:inline-block}
+.story {position:relative}
+h1,h2 {font-weight:685;line-height:1.06;letter-spacing:-.043em;text-wrap:balance}
+h2 {font-size:var(--heading)}
+.dawn,.endcard,.finish,.final-score {text-align:center}
+.dawn .spread-inner,.words {width:min(100% - 40px,32rem);margin-inline:auto}
+.dawn .spread-inner {width:100%;padding-bottom:38px;min-height:0}
+.picture {height:var(--strip);display:flex;justify-content:center;pointer-events:none}
+.picture img {width:auto;height:100%}
+.dawn .picture {height:calc(1.066 * var(--diameter) + 35px);margin-bottom:29px}
+h1 {font-size:clamp(2.45rem,min(12.4vw,7.31svh),4rem);line-height:1.005;letter-spacing:-.052em}
+.dawn .dek {font-size:clamp(1.1875rem,5.05vw,1.5rem);line-height:1.26;letter-spacing:-.029em;margin-top:12px}
+.overview {max-width:21em;margin:10px auto 0;font-size:1rem;line-height:1.4375;text-wrap:balance;letter-spacing:-.012em}
+.actions,.last-action {display:flex;align-items:center;flex-direction:column;gap:9px;font-size:.9375rem;line-height:1.45;color:var(--quiet);text-wrap:balance}
+.actions {margin-top:20px}
+[data-state=soon] .dawn .actions {min-height:78px;justify-content:flex-end}
+.store {display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;text-decoration:none;border-radius:9px}
+.store img {width:auto;height:48px}
+.store .store-icon {border-radius:22.37%;overflow:hidden}
+span.soon {font-size:1.0625rem;font-weight:600;color:var(--ink)}
+.spread:not(.dawn,.morning) {padding:32px 0}
+.spread:not(.dawn) .picture {margin:0 auto 24px}
+.when {font-size:1rem;line-height:1.375;letter-spacing:-.024em;font-weight:625;margin-bottom:10px}
+.breakfast .when,.lift .when {color:var(--amber-ink)}
+.spread:not(.dawn) .dek {font-size:1.125rem;line-height:1.445;letter-spacing:-.019em;margin-top:16px;text-wrap:pretty}
+.explain {font-size:1.0625rem;line-height:1.47;letter-spacing:-.012em;color:var(--quiet);margin-top:10px;text-wrap:pretty}
+figcaption,.warning,.day-reply .fine {font-size:.875rem;line-height:1.5;letter-spacing:0;color:var(--quiet)}
+.food-piece {display:grid;grid-template-columns:100%;gap:12px;margin:24px auto 0}
+.food-piece figcaption {display:contents}
+.example {grid-row:1;font-weight:550}
+.warning {grid-row:2;text-wrap:pretty}
+.day-reply {margin-top:23px;border-top:1px solid var(--rule);padding-top:16px;text-align:left}
+.day-reply .fine {margin-top:12px;letter-spacing:-.013em}
+.moon {color:var(--canvas);background:var(--night)}
+.moon .words,.morning .words {text-align:center}
+.moon .when {color:var(--amber)}
+.moon h2 {font-size:calc(var(--heading) * 1.09)}
+.moon .dek {max-width:24em;margin-inline:auto;color:color-mix(in srgb,var(--canvas) 85%,var(--ink));text-wrap:balance}
+/* The last illustration, its explanation and the real dial read down
+   one axis. Let the type carry the distance between the two scores. */
+.morning {--handoff:calc(100svh - .61 * var(--diameter) - 135px - min(45.5vw - 18.2px,182px))}
+/* On a phone the bars can retract without changing the stage. Reserve
+   the larger sightline between the two printed numbers, once at layout. */
+@media(max-width:759.98px){
+  @supports (height:100lvh){
+    .morning {--handoff:calc(100lvh - .61 * var(--diameter) - 122px - min(45.5vw - 18.2px,182px))}
+  }
+}
+.morning .words {padding-top:16px;min-height:var(--handoff);display:flex;flex-direction:column;justify-content:flex-start;gap:16px}
+.reading {margin-inline:auto;width:min(100%,21rem);display:flex;flex-direction:column;gap:14px;flex:1;justify-content:space-evenly;padding-top:clamp(0px,18svh - 120px,60px)}
+.morning.spread .reading .dek {font-size:clamp(1.3125rem,3.32svh,1.75rem);letter-spacing:-.032em;font-weight:520;line-height:1.27;margin:0;text-wrap:balance}
+.reading .explain {margin:0;line-height:1.45;font-size:clamp(1.0625rem,2.52svh,1.25rem);text-wrap:balance}
+.morning .score-track {padding-top:32px}
+.final-score {position:relative;margin:auto;padding-top:var(--perch)}
+.mount {position:absolute;inset:0 0 auto;height:calc(var(--perch) + var(--diameter));pointer-events:none}
+.mount img {height:100%;width:var(--diameter);margin:auto}
+.dial {width:var(--diameter);aspect-ratio:1;margin:auto;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.dial strong {font-size:calc(.303 * var(--diameter));letter-spacing:-.038em;line-height:1;font-weight:650}
+.dial span {font-size:calc(.085 * var(--diameter));line-height:1.25;font-weight:600;letter-spacing:-.02em;margin-top:5px;color:var(--amber-ink)}
+.final-score figcaption {margin-top:16px}
+.finish {padding-top:42px}
+.home-peek {display:none}
+@media(max-width:759.98px){
+  .home-demo {position:relative}
+  .home-peek {position:absolute;display:block;width:76px;top:-37px;left:50%;transform:translateX(-50%)}
+}
+.home-demo {width:min(100% - 40px,400px);margin:auto}
+.home-demo figcaption {margin-top:12px}
+
+/* The same left edge carries the offer from the trial through the terms. */
+.price {scroll-margin-top:20px;margin-top:56px}
+.ledger {max-width:760px}
+.price-label {margin-top:12px;color:var(--quiet);font-size:.9375rem;line-height:1.47}
+.price-offer {
+  display:grid;grid-template-columns:auto minmax(0,1fr);
+  grid-template-areas:"trial trial" "year year" "ya ya" "yn yn" "or or" "week week" "wa wa" "wn wn";
+  font-size:.9375rem;line-height:1.46667;position:relative;border-bottom:1px solid var(--rule)
+}
+.price-line,.price-plans {display:contents}
+.price-lead {grid-area:trial;font-size:1.375rem;line-height:1.24;letter-spacing:-.04em;font-weight:620;margin-top:5px;padding-bottom:16px;border-bottom:1px solid var(--rule)}
+.price-plan-name {padding-top:14px;font-weight:640;font-size:1rem;letter-spacing:-.016em}
+.price-plan-name-year {grid-area:year}
+.price-plan-name-week {grid-area:week}
+.price-plan {display:flex;gap:0 8px;flex-wrap:wrap;align-items:baseline;line-height:1.15;letter-spacing:-.025em;padding-block:3px}
+.price-amount {font-variant-numeric:tabular-nums;font-size:2.1875rem;line-height:1.12;letter-spacing:-.055em;font-weight:660}
+.price-per {font-size:1.0625rem;font-weight:510;letter-spacing:-.016em}
+.price-plan-year {grid-area:ya}
+.price-plan-week {grid-area:wa}
+.price-plan-note {color:var(--quiet);padding-bottom:14px}
+.price-plan-note-year {grid-area:yn}
+.price-plan-note-week {grid-area:wn}
+.price-or {grid-area:or;display:flex;align-items:center;gap:12px;color:var(--quiet)}
+.price-or::before,.price-or::after {content:"";height:1px;background:var(--rule);flex:1}
+:is(.price-renewal,.price-region) {margin-top:19px;color:var(--quiet);font-size:.9375rem;line-height:1.48;text-wrap:pretty}
+.price-renewal li+li {margin-top:9px}
+.price-renewal li:first-child {color:var(--ink);font-size:1rem;font-weight:550;letter-spacing:-.012em}
+.price-terms {margin-top:8px;font-weight:560;letter-spacing:-.019em}
+:is(.price-terms,.footer-col,.data-limits) a {min-height:44px;display:inline-flex;align-items:center;max-width:100%;padding-block:8px}
+.peek {width:auto;height:94px;margin-inline:auto}
+.endcard {padding-block:40px 56px}
+.endcard h2 {font-size:clamp(2.625rem,6vw,4.25rem);margin-block:17px 18px;line-height:1.02;letter-spacing:-.059em}
+.data-limits,.footer-inner {border-top:1px solid var(--rule);padding-block:36px;display:grid;gap:28px}
+.data-limits,.footer-col {font-size:1rem;line-height:1.5;letter-spacing:-.012em}
+.data-limits h2,.footer-col h2 {font-size:1.5rem;line-height:1.15;letter-spacing:-.041em;font-weight:660;margin-bottom:16px}
+.data-list p+p,.limit-list p+p {margin-top:14px}
+.data-list,.limit-list {color:var(--quiet)}
+.consent,.limit-list strong,.limit-list a {color:var(--ink)}
+.consent {font-weight:620}
+.data-links {display:flex;gap:0 18px;flex-wrap:wrap;margin-top:6px}
+.limits a {display:flex;width:fit-content;margin-top:5px}
+.footer-col {display:flex;flex-direction:column;align-items:flex-start}
+.footer-col h2 {font-size:1.25rem;margin-bottom:11px}
+.footer-col p {margin:0}
+.footer-identity span {line-height:1.5;padding:10px 0}
+.footer-strip {grid-column:1/-1;border-top:1px solid var(--rule);padding-top:24px;font-size:.9375rem;line-height:1.533;color:var(--quiet)}
+.site-note {margin-top:8px}
+
+@media(max-width:599.98px){
+  .breakfast .words .dek,.lift .words .dek {font-size:1.25rem;line-height:1.4;margin-top:19px;text-wrap:balance}
+  .breakfast .words .explain {font-size:1.125rem;line-height:1.5;margin-top:12px;text-wrap:balance}
+  .food-piece {margin-top:20px;gap:10px}
+  .food-piece figcaption,.food-piece .warning {font-size:.9375rem;line-height:1.5}
+  .day-reply {margin-top:20px;padding-top:15px}
+  .fine {text-wrap:balance}
+}
+@media(max-height:629.98px) and (max-width:599.98px){
+  :root {--mast:44px;--strip:clamp(168px,100svh - 372px,196px)}
+  .dawn .picture {margin-bottom:22px}
+  .dawn .dek {margin-top:7px}
+  .overview {margin-top:7px}
+  .dawn .actions {margin-top:10px;gap:5px}
+  [data-state=soon] .dawn .actions {min-height:72px}
+}
+@media(min-width:600px){
+  .price-offer {
+    grid-template-columns:1fr auto 1fr;
+    grid-template-areas:"trial trial trial" "year or week" "ya or wa" "yn or wn";
+    column-gap:30px
+  }
+  .price-or {flex-direction:column;gap:6px;justify-content:center;margin:14px 0}
+  .price-or::before,.price-or::after {width:1px;height:auto}
+  :is(.price-renewal,.price-region) {font-size:1rem}
+  .price-renewal li:first-child {font-size:1.125rem}
+  .footer-inner {grid-template-columns:repeat(3,minmax(0,1fr));column-gap:32px}
+}
+@media(min-width:600px) and (max-width:759.98px){
+  :root {--strip:254px}
+  .spread .words {max-width:440px}
+  .dawn .words {max-width:580px}
+  .morning.spread .reading .dek {font-size:2rem}
+  .reading .explain {font-size:1.375rem}
+  .food-piece {max-width:432px}
+  .frame {max-width:680px}
+  .data-limits {max-width:59ch}
+}
+@media(min-width:760px){
+  :root {
+    --diameter:min(350px,32svh,22vw);
+    --device:max(200px,min(80svh,100svh - 80px,640px,100vw - 320px));
+    --rim:calc(var(--device) * 1350 / 2760);
+    --spread:min(100% - clamp(48px,7vw,112px),1460px);
+    --gutter:clamp(22px,3.4vw,60px);
+    --columns:minmax(0,.95fr) minmax(0,1fr) var(--rim);
+    --heading:clamp(2rem,3.42vw,3rem);
+    --mast:clamp(52px,12svh - 38px,84px);
+    --opening:min(25vw,420px,max(164px,72svh - 243px));
+  }
+  .frame {width:var(--spread);max-width:none}
+  .brand {font-size:1.9375rem}
+  .home-nav {font-size:1rem}
+  .dawn .spread-inner {min-height:0;padding-bottom:38px}
+  .dawn .picture {height:calc(1.066 * var(--opening) + 35px);margin-bottom:22px}
+  .dawn .words {width:100%}
+  h1 {font-size:min(5.75rem,8.3vw,10.95svh);line-height:1}
+  h1 br {display:none}
+  .dawn .dek {font-size:clamp(1.3125rem,3.45svh,1.75rem);margin-top:8px}
+  .overview {max-width:33em;font-size:1.375rem;line-height:1.32;margin-top:8px}
+  .dawn .actions {margin-top:15px;gap:7px}
+  .store img {height:52px}
+  /* All four chapters use the same tracks, even with the script off. */
+  .spread:not(.dawn) .spread-inner,.morning .answer {
+    display:grid;grid-template-columns:var(--columns);column-gap:var(--gutter);align-items:center
+  }
+  .spread:not(.dawn) .spread-inner {width:var(--spread);margin:auto}
+  .spread:not(.dawn) .picture {grid-area:1/1/-1/2;width:100%;height:auto;margin:0}
+  .spread:not(.dawn) .picture img {width:calc(232 / 193.6 * var(--diameter));height:auto}
+  /* The still SVGs have asymmetric viewBoxes. Align their hoop origins. */
+  .spread.breakfast .picture img {transform:translateY(-.64935%)}
+  .spread.lift .picture img {width:calc(272 / 193.6 * var(--diameter));transform:translateY(14.24581%)}
+  .spread.moon .picture img {transform:translateY(1.05485%)}
+  .spread:not(.dawn) .words {grid-area:1/2;width:100%;min-width:0;margin:0;text-align:left}
+  .spread:not(.dawn,.morning) {padding:clamp(40px,6svh,56px) 0}
+  .when {font-size:1.125rem;margin-bottom:12px}
+  .spread:not(.dawn) .dek {font-size:clamp(1.1875rem,1.52vw,1.375rem);line-height:1.38;margin-top:18px}
+  .explain {font-size:1.125rem;line-height:1.5}
+  .moon h2 {font-size:var(--heading)}
+  .spread.breakfast {padding-top:36px}
+  .moon .spread-inner {min-height:min(750px,81svh)}
+  .moon .dek {margin-inline:0}
+  .price {margin-top:72px}
+  .endcard-inner {display:grid;grid-template-columns:1fr 1fr;column-gap:76px;text-align:left}
+  .endcard .peek {margin:0 0 0 clamp(20px,6vw,96px)}
+  .endcard h2 {grid-area:2/1;margin-bottom:0}
+  .last-action {grid-area:1/2/3/3;align-self:center;align-items:flex-start}
+  .data-limits {grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);column-gap:var(--gutter)}
+  .data-list,.limit-list {max-width:68ch}
+  .data-limits,.footer-inner {padding-block:46px}
+}
+@media(max-width:759.98px){
+  .seat-track,.score-notes {display:contents}
+}
+@media(min-width:760px){
+  /* Center the circle itself. The crown above and both captions below
+     don't change the baseline of the phone or the reading block. */
+  .morning {padding:clamp(40px,6svh,56px) 0 33px}
+  .morning .score-track {grid-area:1/1/2/-1;padding:0}
+  .morning .answer {min-height:var(--device)}
+  .seat-track {grid-area:1/1;position:relative;height:var(--diameter)}
+  .final-score {position:absolute;inset:calc(-1 * var(--perch)) 0 auto}
+  .score-notes {grid-area:1/2;min-width:0}
+  .spread.morning .score-notes .words {
+    margin:0;padding:0;width:100%;max-width:none;min-height:0;text-align:left;
+    justify-content:center;gap:14px
+  }
+  .morning .reading {display:grid;grid-template-columns:100%;width:100%;gap:10px;margin:0;padding:0;flex:none}
+  .morning.spread .reading .dek {font-size:clamp(1.3125rem,1.82vw,1.875rem);line-height:1.3;font-weight:500;letter-spacing:-.026em}
+  .reading .explain {font-size:clamp(1.125rem,1.4vw,1.4375rem);line-height:1.45;text-wrap:pretty}
+}
+@media(min-width:760px) and (max-height:699.98px){
+  :root {--mast:52px}
+  .dawn .picture {margin-bottom:18px}
+  .dawn .dek,.overview {margin-top:5px}
+  .overview {max-width:36em;font-size:1.25rem}
+  .dawn .actions {margin-top:12px;gap:6px}
+  .dawn .store img {height:48px}
+}
+@media(max-width:599.98px){
+  /* The period and its billing frequency share one edge. Both amounts
+     end on the other. These are headings and values, never controls. */
+  .price {margin-top:40px}
+  .price-label {margin-top:9px}
+  .price-offer {
+    grid-template-areas:"trial trial" "year ya" "yn ya" "or or" "week wa" "wn wa";
+    grid-template-columns:minmax(0,1fr) auto;column-gap:10px;
+  }
+  .price-lead {padding-bottom:12px}
+  .price-plan-name {padding-top:12px}
+  .price-plan-note {padding-bottom:12px;letter-spacing:-.012em}
+  .price-plan {align-self:center;justify-self:end;gap:5px}
+  .price-amount {font-size:clamp(2rem,8.4vw,2.1875rem)}
+  .price-per {font-size:1rem}
+  :is(.price-renewal,.price-region) {margin-top:14px}
+  .price-renewal li+li {margin-top:7px}
+  .price-terms {margin-top:4px}
+  .endcard {padding-block:32px 48px}
+  .peek {height:86px}
+  .endcard h2 {margin-block:16px}
+
+  .data-limits,.footer-inner {padding-block:22px;gap:18px}
+  .data-limits,.footer-col {font-size:.9375rem;line-height:1.53334}
+  .data-limits h2 {font-size:1.375rem;margin-bottom:12px}
+  .data-list p+p,.limit-list p+p {margin-top:12px}
+  .data-links,.limits a {margin-top:2px}
+  .footer-col {flex-direction:row;align-items:center;flex-wrap:wrap;column-gap:16px}
+  .footer-col h2 {flex-basis:100%;font-size:1.1875rem;margin-bottom:3px}
+  .footer-identity {justify-content:space-between}
+  .footer-identity span {padding:0}
+  .footer-strip {padding-top:16px}
+}
+@media(max-width:22.49em){
+  .price-offer {grid-template-columns:1fr;grid-template-areas:"trial" "year" "ya" "yn" "or" "week" "wa" "wn"}
+  .price-plan {justify-self:start}
+}
+/* The phone never moves. Its outer dimensions are known before decoding. */
+.phone {position:relative;isolation:isolate;pointer-events:none;user-select:none}
+.phone-screen {position:absolute;max-width:none}
+.describe {display:none}
+.reading-window {display:contents}
+.sample-sentence {grid-row:3}
+.meal-line {font-size:1.0625rem;line-height:1.42;letter-spacing:-.012em}
+/* A conversation in reading order, as in version B. The avatar has its own column. */
+.chat {--head:40px;--gutter:calc(var(--head) + 10px);max-width:490px;margin-top:10px}
+.prompt,.day-reply blockquote {padding:10px 16px;border-radius:20px;font-size:1.125rem;line-height:1.36;letter-spacing:-.012em;text-wrap:balance}
+.prompt {width:fit-content;max-width:80%;margin-left:auto;position:relative;color:white;background:var(--amber);font-weight:510;border-bottom-right-radius:5px;letter-spacing:-.016em}
+.prompt strong {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.speaker {display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;margin:10px 0 5px var(--gutter);font-size:.875rem;line-height:1.5;color:var(--quiet)}
+.speaker strong {color:var(--ink)}
+.reply {display:grid;grid-template-columns:var(--gutter) minmax(0,1fr);align-items:end}
+.coach-head {width:var(--head);height:var(--head);border-radius:50%}
+.day-reply blockquote {justify-self:start;max-width:92%;margin:0;color:var(--ink);border:1px solid var(--rule);border-bottom-left-radius:5px;background:white}
+@media(max-width:759.98px){
+  .chat {--head:32px;--gutter:40px;max-width:432px}
+  .prompt,.day-reply blockquote {font-size:1rem;padding:9px 12px}
+  .day-reply blockquote {max-width:100%}
+}
+@media(max-width:759.98px){
+  /* Result rows 672–2326, with their own four corners, and Home
+     below the status bar through the full bottom navigation. */
+  .phone {overflow:hidden}
+  .sample-sentence .phone {width:min(100vw - 16px,432px);aspect-ratio:1134/1654;margin:9px 0 0 calc(50% - min(50vw - 8px,216px))}
+  @media(max-width:349.98px){.sample-sentence .phone {width:100vw;margin-inline:calc(50% - 50vw)}}
+  .sample-sentence .phone-screen {width:106.349206%;left:-3.174603%;top:-40.628779%}
+  .home-screen {aspect-ratio:1140/2472}
+  .home-screen img {width:105.789474%;left:-2.894737%;top:-5.987055%}
+}
+@media(min-width:760px){
+  .phone {height:var(--device);width:var(--rim);justify-self:center}
+  .phone-screen,.describe {position:absolute;inset:0;width:100%;height:100%}
+  .motion .describe.ready {display:block;opacity:1;transition:opacity .2s linear}
+  .motion .result .describe {opacity:0}
+  :is(.breakfast,.lift) .spread-inner {grid-template-rows:1fr auto auto auto 1fr}
+  :is(.breakfast,.lift) :is(.words,.food-piece,.sample-sentence,.day-reply) {display:contents}
+  :is(.breakfast,.lift) .chapter {grid-area:2/2;min-width:0}
+  :is(.breakfast,.lift) .phone {grid-area:1/3/-1/4}
+  .day-reply figcaption {grid-area:3/2;border-top:1px solid var(--rule);margin-top:20px;padding-top:18px}
+  .lift .spread-inner {min-height:var(--device);grid-template-rows:1fr auto auto auto auto 1fr}
+  .chat {grid-area:4/2;margin-top:12px}
+  .day-reply .fine {grid-area:5/2}
+  .food-piece figcaption {display:grid;gap:6px;margin-top:24px;grid-area:3/2;max-width:26rem}
+  .motion .meal-line {position:absolute;overflow:hidden;width:1px;height:1px;clip-path:inset(50%);white-space:nowrap}
+  :root:not(.motion) .meal-line {grid-area:4/2;min-width:0;max-width:26rem;margin-top:12px}
+  .morning .finish {grid-area:1/3;padding:0}
+  .finish .home-demo {position:relative;width:100%}
+  .home-demo figcaption {position:absolute;inset:100% 0 auto;text-align:center}
+  /* A narrow device column can wrap the caption at large text sizes. */
+  @media (max-height:32em) {
+    .morning {padding-bottom:max(33px,6rem - 72px)}
+  }
+}
+@media(min-width:760px) and (max-width:999.98px){
+  .spread:not(.dawn) h2 {font-size:clamp(1.75rem,3.5vw,2rem)}
+  :is(.spread.breakfast,.spread.lift,.spread.moon) .dek {font-size:1.0625rem}
+  .breakfast .explain {font-size:1rem}
+
+}
+/* From tablet width up the offer stands centred in one narrow column, as in version B. */
+@media(min-width:600px){
+  .price .ledger {width:min(100% - 40px,760px);max-width:760px;margin-inline:auto;text-align:center}
+  .price-label {margin-top:0}
+  .price .section-title {margin-bottom:24px}
+  .price-offer {column-gap:0}
+  .price-lead {font-size:1.5rem;padding-bottom:20px}
+  .price-plan-name {padding-top:16px}
+  .price-plan {justify-content:center;margin-block:4px;padding-block:0}
+  .price-plan-note {padding-bottom:16px}
+  .price-or {display:block;align-self:center;margin:0}
+  .price-or::before,.price-or::after {content:none}
+  :is(.price-renewal,.price-region) {margin:24px auto 14px;max-width:62ch;font-size:.9375rem;text-wrap:balance}
+  .price-renewal li:first-child {font-size:1rem}
+  .price-terms {margin-top:0;padding-top:6px;border-top:1px solid var(--rule)}
+  .endcard-inner {display:block;text-align:center}
+  .endcard .peek {margin-inline:auto}
+  .endcard h2 {margin-bottom:18px}
+  .last-action {align-items:center}
+}
+.price-region {margin-bottom:0}
+.price-region + .price-renewal {margin-top:9px}
+@media(max-width:599.98px){.price-region + .price-renewal {margin-top:7px}}
+@media(prefers-contrast:more){:root {--quiet:var(--ink)}}
+@media print {
+  @page {margin:12mm}
+  body {font-size:11pt}
+  .skip-link {display:none}
+  .home-header-inner {min-height:0}
+  .spread,.price,.endcard,figure,.data-list p,.limit-list p,.price-terms,.footer-col {break-inside:avoid}
+  .dawn .spread-inner,.moon .spread-inner,.morning .words,.reading {min-height:0}
+  .reading {padding-block:18px 0}
+  .moon,.moon .when,.moon .dek {color:var(--ink);background:transparent}
+  :root {--device:117mm}
+  .phone {break-inside:avoid}
+  .dawn .picture,.picture {max-height:42mm}
+  h2 {break-after:avoid}
+}
+
+@media(min-width:760px){
+html.motion {scroll-behavior:auto}
+.motion .home-header {position:relative;z-index:5;background:var(--canvas)}
+.motion main,.motion .story {overflow:clip}
+.motion .rider,.motion .pace-live {pointer-events:none}
+.motion .rider {position:sticky;top:0;height:0;z-index:4}
+.motion .shade {position:absolute;inset:0 0 auto;height:100svh;overflow:hidden;background:var(--canvas);will-change:transform}
+/* One canvas under the entire document. No edge or filter over the type. */
+.motion body {isolation:isolate}
+.motion .night-sky {position:fixed;inset:0;background:var(--night);pointer-events:none;z-index:-1;opacity:0}
+.motion .moon {position:relative;isolation:isolate;background:transparent}
+.motion .moon .words {color:var(--ink)}
+.motion .moon .words .dek {color:inherit}
+.motion .moon .words .when {color:var(--label,var(--amber-ink))}
+.motion .words[data-ink=black] {color:#000}
+.motion .words[data-ink=white] {color:#fff}
+.motion .words[data-ink=white] :is(figcaption,.fine),
+.motion .words[data-ink=black] :is(figcaption,.fine) {color:inherit}
+.motion .pace-live {position:absolute;top:0;left:0;width:440px;height:440px;overflow:visible;will-change:transform;z-index:1}
+.motion .picture img,.motion .mount img {opacity:0}
+.motion .story:not(.landed) .final-score {opacity:0}
+}
+
+/* The original wide stage and its view meter. */
+.motion .stage-size {position:absolute;width:max(0px,100lvh - 100svh);height:var(--strip);visibility:hidden}
+.motion :is(.breakfast,.lift,.moon) .picture {position:absolute;width:1px;height:1px;overflow:clip}
+
+@media(min-width:760px){
+  .motion .spread:not(.dawn) .picture {display:none}
+}
+/* Keep the static layout when scripting, motion or the viewport rules it out. */
+@media screen and (min-width:760px) and (min-height:540px) and (prefers-reduced-motion:no-preference) and (forced-colors:none) {
+ @media not all and (scripting:none) {
+  /* Reserve the journey before the deferred script paints its first frame. */
+  .home .spread.breakfast {
+    --air:max(clamp(0px,25vw - 200px,min(17svh,138px)),clamp(0px,100svh - 100vw,26svh));
+    padding-block:calc(26px + var(--air)) calc(clamp(40px,6svh,56px) + var(--air))
+  }
+  /* Leave room to put down the plate before the next device arrives. */
+  .home .spread.lift {padding-top:calc(clamp(40px,6svh,56px) + min(21svh,184px))}
+  /* The two half-gaps keep the fixed sky off both neighboring phones.
+     The text and the complete score row always travel with the page. */
+  .home .moon .spread-inner {min-height:150svh}
+}
+
+}
+
+/* The phone uses the actual page as the stage. The same rows work as
+   stills. No scrolling layer sits between the reader and the examples. */
+@media screen and (max-width:759.98px) {
+  .story {
+    --rail:min(38vw,11rem);
+    --inset:-5px;
+    --side:min(100% - 40px,27.5rem);
+    --hook:12px;
+    --cue:clamp(40px,720px - 100svh,72px);
+    --lead:clamp(1.65rem,8.25vw,2.35rem);
+  }
+  /* The image and its stationary suspension share a drawing origin.
+     The no-script page is the rest pose. The whole story clips only at
+     its outer edges, never at the inside of a ring or a screen. */
+  .story {overflow:clip;container-type:inline-size}
+  .stage-size {position:absolute;top:0;width:0;height:100svh;visibility:hidden}
+  .story .picture,.story .mount {
+    display:block;pointer-events:none;background:no-repeat center top / 100% auto
+  }
+  .story :is(.picture,.mount) img {
+    position:absolute;top:0;left:0;width:100%;height:auto;max-width:none;margin:0
+  }
+  .story .dawn .picture {background-image:url(/assets/home/ring-wake.svg)}
+  .story :is(.breakfast,.lift) .picture {background-image:url(/assets/home/ring-eat.svg)}
+  .story .moon .picture {background-image:url(/assets/home/ring-doze.svg)}
+  .story .mount {width:var(--diameter);margin-inline:auto;background-image:url(/assets/home/ring-crown.svg)}
+  .story .lift .picture img {width:132.231405%;left:-16.115702%}
+  #how-it-works,#limits {scroll-margin-top:12px}
+
+  /* The proposition precedes the first gesture, even before script loads. */
+  .dawn .spread-inner {
+    display:grid;justify-items:center;align-content:center;
+    min-height:calc(min(100svh,700px) - var(--mast));padding:14px 20px 24px;
+    grid-template-columns:100%
+  }
+  .dawn .words {display:contents}
+  .dawn .picture {
+    grid-row:3;position:relative;width:clamp(150px,min(57vw,32svh),250px);
+    height:auto;aspect-ratio:232/241;margin:clamp(8px,2svh,16px) auto 0
+  }
+  .dawn .dek {font-weight:550;margin-top:10px}
+  .dawn .overview {font-size:1.0625rem;line-height:1.4;margin-top:15px;max-width:20em}
+  .dawn .actions {margin-top:18px}
+  [data-state=soon] .dawn .actions {justify-content:center;min-height:50px}
+  .story .spread:is(.breakfast,.lift) {padding:0}
+  .story :is(.breakfast,.lift) .spread-inner {
+    width:var(--side);margin:auto;position:relative
+  }
+  .story .breakfast .spread-inner {padding-top:var(--cue)}
+  .story .lift {--rail:min(35.8vw,10.25rem);--inset:12px}
+  .story .lift .spread-inner {padding-top:40px;padding-bottom:14px}
+  .story :is(.breakfast,.lift) .words {width:100%;max-width:none}
+  .story :is(.breakfast,.lift) .chapter {position:relative}
+  .story .when {font-size:1.0625rem;font-weight:660;line-height:max(24px,1.4em);margin-bottom:0}
+  /* The suspension continues the line from the chapter cue. */
+  .story :is(.breakfast,.lift) .when {
+    display:flex;align-items:center;gap:13px;margin-right:calc(var(--rail) / 2 + var(--inset))
+  }
+  .story :is(.breakfast,.lift) .when::after {
+    content:"";background:var(--open);height:3px;flex:1;border-radius:2px 0 0 2px
+  }
+  .story :is(.breakfast,.lift) .picture {
+    position:absolute;right:var(--inset);top:calc(40px + var(--hook));margin:0;
+    width:var(--rail);height:auto;aspect-ratio:193.6/234;overflow:visible
+  }
+  .story .breakfast .picture {top:calc(var(--cue) + var(--hook))}
+  .story .lift .picture {aspect-ratio:193.6/268}
+  .story :is(.breakfast,.lift) h2 {
+    margin-top:12px;width:calc(100% - var(--rail) - var(--inset) - 13px);
+    min-height:calc(var(--rail) * 1.209 - 24px);
+    font-size:var(--lead);letter-spacing:-.046em;line-height:1.07;
+    display:flex;align-items:center
+  }
+  .story .lift h2 {min-height:calc(var(--rail) * 1.385 - 24px);text-wrap:balance}
+  .story :is(.breakfast,.lift) .chapter .dek {
+    font-size:1.1875rem;line-height:1.37;font-weight:530;letter-spacing:-.024em;
+    margin-top:18px;text-wrap:balance
+  }
+  .story .breakfast .chapter .explain {font-size:1.0625rem;line-height:1.43;margin-top:8px}
+  .story .food-piece {margin-top:20px;gap:7px}
+  .story .example {color:var(--ink);font-weight:610}
+  .story .meal-line {font-weight:510;margin-top:5px}
+  .story .lift .chapter .dek {margin-top:14px}
+  .story .day-reply {margin-top:16px;padding-top:11px}
+  .story .prompt {color:var(--ink)}
+  .story .fine {margin-top:12px}
+
+  /* The light changes in the margins. Both text colours and the inside
+     of the opening crescent always have their full, flat background. */
+  .story .spread.moon {
+    --sunset:70px;--sunrise:86px;
+    background:
+      linear-gradient(var(--canvas),#EDD9C4 12%,#CC9A84 34%,#8C6173 56%,#4A3953 77%,var(--night)) top/100% var(--sunset) no-repeat,
+      linear-gradient(to top,var(--canvas),#EDD9C4 12%,#CC9A84 34%,#8C6173 56%,#4A3953 77%,var(--night)) bottom/100% var(--sunrise) no-repeat,
+      var(--night);
+    padding:calc(var(--sunset) + 12px) 0 calc(var(--sunrise) + 12px)
+  }
+  .story .moon .spread-inner {
+    display:grid;grid-template-columns:minmax(0,1fr) clamp(174px,44vw,208px);
+    align-items:center;column-gap:12px;width:var(--side);margin:auto
+  }
+  .story .moon .words {display:contents}
+  .story .spread.moon .words .when {grid-column:1/-1;color:var(--done-night)}
+  .story .moon h2 {grid-column:1/-1;color:var(--canvas);font-size:clamp(1.88rem,9.5vw,2.75rem);margin:8px 0 12px}
+  .story .moon .picture {
+    grid-area:3/2;width:100%;height:auto;aspect-ratio:220/240;
+    position:relative;margin:0;overflow:visible
+  }
+  .story .spread.moon .words .dek {
+    grid-area:3/1;text-align:left;color:var(--canvas);font-size:1.0625rem;
+    margin:0;line-height:1.4;text-wrap:pretty
+  }
+
+  /* The score is real type from the first frame. The rider lands beside
+     the explanation, with no second track or delay before Home. */
+  .story .morning {--diameter:min(40vw,10.875rem);--perch:calc(.90 * var(--diameter))}
+  .story .morning .score-track {width:var(--side);margin:auto;padding-top:18px}
+  .story .answer {display:grid;grid-template-columns:minmax(0,1fr) var(--diameter);gap:21px 16px;align-items:center}
+  .story .morning .words {display:contents}
+  .story #tomorrow {grid-area:1/1/2/-1;text-align:center;line-height:1.06}
+  .story .morning .reading {grid-area:2/1;width:auto;margin:0;padding:8px 0 0;align-self:start;text-align:left;gap:12px}
+  .story .morning .reading .dek {font-size:clamp(1.25rem,5.7vw,1.6rem);font-weight:590;line-height:1.22}
+  .story .morning .explain {font-size:1.0625rem;line-height:1.42;text-wrap:balance}
+  .story .seat-track {display:block;grid-area:2/2}
+  .story .final-score figcaption {margin:9px -10px 0}
+  .story .dial span {font-size:.875rem;margin-top:3px}
+  .story .finish {padding-top:clamp(88px,14svh,98px)}
+  .story .home-demo {width:min(100% - 16px,400px)}
+  .story .home-peek {width:100px;top:-65px}
+  .price {margin-top:clamp(60px,12svh,90px)}
+  /* Font-relative breakpoints also work when only the reader's type
+     grows. Give the illustration a row of its own before a word can
+     intrude into the suspension. The document remains in reading order. */
+  @container (width < 21rem) {
+    .story .spread:is(.breakfast,.lift) .picture {
+      position:relative;inset:auto;width:min(46vw,10rem);margin:0 auto 1rem
+    }
+    .story :is(.breakfast,.lift) .when {margin-right:0}
+    .story :is(.breakfast,.lift) .when::after {display:none}
+    .story :is(.breakfast,.lift) h2 {width:auto;min-height:0}
+    .story .moon .spread-inner,.story .answer {display:flex;flex-direction:column}
+    .story .moon .picture {width:min(50vw,12rem);order:1}
+    .story .spread.moon .words .dek {margin-bottom:1rem}
+    .story .seat-track {order:1;width:100%}
+    .story .morning {--diameter:min(65vw,12rem)}
+    .story .final-score figcaption {margin-inline:0}
+    .story .morning .reading {width:100%}
+    .story .home-peek {display:none}
+    .story .finish {padding-top:2rem}
+  }
+  @media(max-width:359.98px) {
+    .story .breakfast {--rail:36vw}
+    .story .lift {--rail:34vw;--inset:8px}
+    .story .moon .spread-inner {grid-template-columns:minmax(0,1fr) 43vw;column-gap:8px}
+    .story .answer {column-gap:10px}
+    .story .final-score figcaption {margin-inline:-5px}
+  }
+  @media(max-height:610px) {
+    .dawn .spread-inner {padding-block:8px 16px}
+    .dawn .overview {font-size:1rem;margin-top:10px}
+    .dawn .actions {margin-top:12px}
+  }
+  .price .ledger {container-type:inline-size}
+  .footer-col,.footer-col p {min-width:0}
+  .footer-col p,.store,.nb {max-width:100%}
+  @container (width < 19rem) {
+    .price-offer {grid-template-columns:1fr;grid-template-areas:"trial" "year" "ya" "yn" "or" "week" "wa" "wn"}
+    .price-plan {justify-self:start}
+  }
+}
+
+/* At large type let a long word or address wrap inside its own column. */
+.home-nav,.footer-col,.footer-col p,.last-action,.data-links,.nb {min-width:0;max-width:100%}
